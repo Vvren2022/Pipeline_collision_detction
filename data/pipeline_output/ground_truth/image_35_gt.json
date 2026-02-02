@@ -1,0 +1,63 @@
+{
+  "image": "image_35",
+  "width": 720,
+  "height": 512,
+  "annotations": [
+    {
+      "id": 0,
+      "category": "obstacle",
+      "bbox": [
+        137,
+        0,
+        583,
+        512
+      ],
+      "area": 218398.5,
+      "centroid": [
+        428,
+        256
+      ],
+      "confidence": 1.0,
+      "segmentation": [
+        137,
+        0,
+        389,
+        511,
+        195,
+        42,
+        424,
+        504,
+        719,
+        511,
+        719,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "category": "obstacle",
+      "bbox": [
+        0,
+        0,
+        359,
+        512
+      ],
+      "area": 113571.5,
+      "centroid": [
+        179,
+        256
+      ],
+      "confidence": 1.0,
+      "segmentation": [
+        0,
+        0,
+        0,
+        460,
+        358,
+        511,
+        94,
+        0
+      ]
+    }
+  ]
+}

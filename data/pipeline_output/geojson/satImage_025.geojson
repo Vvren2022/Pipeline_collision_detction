@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_025.png",
+    "total_objects": 2,
+    "valid_objects": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              227,
+              57
+            ],
+            [
+              227,
+              79
+            ],
+            [
+              310,
+              79
+            ],
+            [
+              309,
+              57
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 875,
+        "object_class": "obstacle",
+        "confidence": 0.5672067403793335,
+        "validity_score": 0.7644244622615186,
+        "is_valid": true,
+        "area": 1932.0,
+        "centroid": [
+          269.0,
+          68.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106,
+              235
+            ],
+            [
+              107,
+              275
+            ],
+            [
+              158,
+              275
+            ],
+            [
+              159,
+              268
+            ],
+            [
+              188,
+              274
+            ],
+            [
+              188,
+              235
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 879,
+        "object_class": "obstacle",
+        "confidence": 0.3528699278831482,
+        "validity_score": 0.6342073968001174,
+        "is_valid": true,
+        "area": 3485.0,
+        "centroid": [
+          148.5,
+          255.5
+        ]
+      }
+    }
+  ]
+}

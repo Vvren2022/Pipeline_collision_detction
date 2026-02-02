@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_50.png",
+    "total_objects": 1,
+    "valid_objects": 1
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110,
+              386
+            ],
+            [
+              115,
+              527
+            ],
+            [
+              245,
+              530
+            ],
+            [
+              253,
+              386
+            ],
+            [
+              174,
+              386
+            ],
+            [
+              153,
+              454
+            ],
+            [
+              153,
+              386
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 621,
+        "object_class": "obstacle",
+        "confidence": 0.595751166343689,
+        "validity_score": 0.7004489690333159,
+        "is_valid": true,
+        "area": 20880.0,
+        "centroid": [
+          182.0,
+          458.5
+        ]
+      }
+    }
+  ]
+}

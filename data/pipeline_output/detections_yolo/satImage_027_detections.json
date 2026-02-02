@@ -1,0 +1,16 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        0,
+        101,
+        184,
+        260
+      ],
+      "confidence": 0.40228351950645447,
+      "category": "clock"
+    }
+  ],
+  "model": "yolo"
+}

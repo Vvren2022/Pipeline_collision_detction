@@ -1,0 +1,77 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        704,
+        193,
+        23,
+        16
+      ],
+      "confidence": 0.49140214920043945,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        589,
+        618,
+        27,
+        19
+      ],
+      "confidence": 0.4577871859073639,
+      "category": "car",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        624,
+        0,
+        46,
+        73
+      ],
+      "confidence": 0.325042724609375,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        43,
+        0,
+        49,
+        56
+      ],
+      "confidence": 0.31635352969169617,
+      "category": "potted plant",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        737,
+        154,
+        31,
+        45
+      ],
+      "confidence": 0.3117297887802124,
+      "category": "potted plant",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        122,
+        478,
+        37,
+        29
+      ],
+      "confidence": 0.30602940917015076,
+      "category": "microwave",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 6,
+  "sources": [
+    "SAHI: 8"
+  ],
+  "raw_count": 8,
+  "after_nms": 8
+}

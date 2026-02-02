@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\image_08.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 121,
+      "object_class": "obstacle",
+      "bbox": [
+        5,
+        277,
+        246,
+        166
+      ],
+      "centroid": [
+        128.0,
+        360.0
+      ],
+      "area": 40836.0,
+      "confidence": 0.2681959271430969,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.27 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 122,
+      "object_class": "obstacle",
+      "bbox": [
+        114,
+        129,
+        67,
+        38
+      ],
+      "centroid": [
+        147.5,
+        148.0
+      ],
+      "area": 2546.0,
+      "confidence": 0.1820182353258133,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.18 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 123,
+      "object_class": "obstacle",
+      "bbox": [
+        384,
+        576,
+        89,
+        162
+      ],
+      "centroid": [
+        428.5,
+        657.0
+      ],
+      "area": 14418.0,
+      "confidence": 0.16353100538253784,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 124,
+      "object_class": "vehicle",
+      "bbox": [
+        724,
+        642,
+        27,
+        34
+      ],
+      "centroid": [
+        737.5,
+        659.0
+      ],
+      "area": 918.0,
+      "confidence": 0.1545146256685257,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.15 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 4,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

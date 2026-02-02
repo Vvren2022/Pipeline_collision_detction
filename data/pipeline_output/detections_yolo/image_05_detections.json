@@ -1,0 +1,49 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        30,
+        589,
+        48,
+        56
+      ],
+      "confidence": 0.46355724334716797,
+      "category": "person"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        750,
+        530,
+        34,
+        40
+      ],
+      "confidence": 0.3112844228744507,
+      "category": "person"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        479,
+        234,
+        37,
+        47
+      ],
+      "confidence": 0.3096408247947693,
+      "category": "car"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        754,
+        46,
+        100,
+        126
+      ],
+      "confidence": 0.301377534866333,
+      "category": "person"
+    }
+  ],
+  "model": "yolo"
+}

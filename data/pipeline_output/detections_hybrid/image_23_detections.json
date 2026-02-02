@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        68,
+        427,
+        86,
+        85
+      ],
+      "confidence": 0.5860341191291809,
+      "category": "truck",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        274,
+        92,
+        10,
+        22
+      ],
+      "confidence": 0.39559587836265564,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        68,
+        427,
+        72,
+        32
+      ],
+      "confidence": 0.3177129626274109,
+      "category": "truck",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 5"
+  ],
+  "raw_count": 5,
+  "after_nms": 5
+}

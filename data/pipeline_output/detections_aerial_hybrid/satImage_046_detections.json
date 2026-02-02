@@ -1,0 +1,624 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        190,
+        365,
+        33,
+        35
+      ],
+      "area": 791.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        228,
+        331,
+        50,
+        69
+      ],
+      "area": 2153.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        56,
+        326,
+        32,
+        24
+      ],
+      "area": 456.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        121,
+        300,
+        39,
+        46
+      ],
+      "area": 1138.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        187,
+        273,
+        19,
+        60
+      ],
+      "area": 778.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        210,
+        265,
+        10,
+        53
+      ],
+      "area": 326.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        306,
+        236,
+        57,
+        48
+      ],
+      "area": 1404.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        228,
+        207,
+        49,
+        97
+      ],
+      "area": 1942.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        206,
+        33,
+        38
+      ],
+      "area": 1045.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        39,
+        187,
+        46,
+        33
+      ],
+      "area": 756.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        241,
+        151,
+        29,
+        33
+      ],
+      "area": 441.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        173,
+        111,
+        58,
+        101
+      ],
+      "area": 2670.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        361,
+        107,
+        39,
+        34
+      ],
+      "area": 906.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        154,
+        95,
+        46,
+        14
+      ],
+      "area": 342.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        99,
+        95,
+        53,
+        23
+      ],
+      "area": 551.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        226,
+        85,
+        134,
+        84
+      ],
+      "area": 3398.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        253,
+        51,
+        85,
+        23
+      ],
+      "area": 802.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        369,
+        33,
+        31,
+        21
+      ],
+      "area": 368.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        26,
+        83,
+        125
+      ],
+      "area": 4878.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        214,
+        19,
+        59,
+        56
+      ],
+      "area": 1397.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        178,
+        0,
+        47,
+        36
+      ],
+      "area": 1015.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        113,
+        0,
+        24,
+        23
+      ],
+      "area": 324.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        25,
+        353,
+        30,
+        23
+      ],
+      "area": 321.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        103,
+        347,
+        85,
+        25
+      ],
+      "area": 1407.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        277,
+        346,
+        37,
+        22
+      ],
+      "area": 603.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        24,
+        332,
+        31,
+        21
+      ],
+      "area": 326.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        156,
+        326,
+        37,
+        19
+      ],
+      "area": 431.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        11,
+        303,
+        34,
+        22
+      ],
+      "area": 412.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        66,
+        302,
+        22,
+        22
+      ],
+      "area": 355.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        335,
+        272,
+        24,
+        19
+      ],
+      "area": 339.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        270,
+        270,
+        48,
+        24
+      ],
+      "area": 914.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        374,
+        268,
+        22,
+        23
+      ],
+      "area": 364.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        137,
+        223,
+        59,
+        50
+      ],
+      "area": 1934.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        101,
+        223,
+        26,
+        24
+      ],
+      "area": 340.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        273,
+        222,
+        28,
+        19
+      ],
+      "area": 413.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        270,
+        198,
+        49,
+        21
+      ],
+      "area": 696.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        326,
+        196,
+        31,
+        20
+      ],
+      "area": 490.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        271,
+        148,
+        46,
+        22
+      ],
+      "area": 756.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        96,
+        134,
+        94,
+        64
+      ],
+      "area": 2837.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        271,
+        112,
+        42,
+        23
+      ],
+      "area": 760.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        63,
+        34,
+        21,
+        43
+      ],
+      "area": 562.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        32,
+        20,
+        26
+      ],
+      "area": 328.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        192,
+        27,
+        23,
+        31
+      ],
+      "area": 381.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        142,
+        27,
+        35,
+        28
+      ],
+      "area": 369.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        332,
+        25,
+        21,
+        22
+      ],
+      "area": 329.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        261,
+        23,
+        65,
+        32
+      ],
+      "area": 1303.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        4,
+        51,
+        24
+      ],
+      "area": 693.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        58,
+        0,
+        18,
+        25
+      ],
+      "area": 340.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        259,
+        12,
+        63,
+        12
+      ],
+      "area": 211.5,
+      "confidence": 0.6419642857142857,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        127,
+        217,
+        64,
+        14
+      ],
+      "area": 231.0,
+      "confidence": 0.638671875,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        101,
+        266,
+        81,
+        18
+      ],
+      "area": 241.5,
+      "confidence": 0.6248456790123457,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    }
+  ],
+  "model": "aerial_hybrid",
+  "total_detections": 51,
+  "breakdown": {
+    "edge": 0,
+    "structure": 3,
+    "vegetation": 48,
+    "sliced": 0
+  }
+}

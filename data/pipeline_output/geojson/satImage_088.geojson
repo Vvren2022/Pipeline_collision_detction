@@ -1,0 +1,184 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_088.png",
+    "total_objects": 3,
+    "valid_objects": 3
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199,
+              338
+            ],
+            [
+              200,
+              366
+            ],
+            [
+              297,
+              363
+            ],
+            [
+              297,
+              337
+            ],
+            [
+              209,
+              337
+            ],
+            [
+              241,
+              347
+            ],
+            [
+              229,
+              365
+            ],
+            [
+              201,
+              353
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1520,
+        "object_class": "obstacle",
+        "confidence": 0.5813859701156616,
+        "validity_score": 0.7662861664719207,
+        "is_valid": true,
+        "area": 2970.0,
+        "centroid": [
+          248.5,
+          352.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              200,
+              109
+            ],
+            [
+              200,
+              253
+            ],
+            [
+              229,
+              111
+            ],
+            [
+              272,
+              117
+            ],
+            [
+              220,
+              138
+            ],
+            [
+              216,
+              200
+            ],
+            [
+              269,
+              143
+            ],
+            [
+              276,
+              253
+            ],
+            [
+              276,
+              109
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1521,
+        "object_class": "obstacle",
+        "confidence": 0.5480492115020752,
+        "validity_score": 0.7730864505107669,
+        "is_valid": true,
+        "area": 11165.0,
+        "centroid": [
+          238.5,
+          181.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3,
+              99
+            ],
+            [
+              132,
+              254
+            ],
+            [
+              76,
+              291
+            ],
+            [
+              70,
+              161
+            ],
+            [
+              0,
+              166
+            ],
+            [
+              0,
+              294
+            ],
+            [
+              137,
+              294
+            ],
+            [
+              55,
+              116
+            ],
+            [
+              137,
+              195
+            ],
+            [
+              137,
+              102
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1522,
+        "object_class": "obstacle",
+        "confidence": 0.45057639479637146,
+        "validity_score": 0.7066177475551085,
+        "is_valid": true,
+        "area": 27186.0,
+        "centroid": [
+          69.0,
+          197.5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "image": "satImage_037",
+  "width": 400,
+  "height": 400,
+  "annotations": [
+    {
+      "id": 0,
+      "category": "obstacle",
+      "bbox": [
+        57,
+        389,
+        21,
+        11
+      ],
+      "area": 178.0,
+      "centroid": [
+        67,
+        394
+      ],
+      "confidence": 1.0,
+      "segmentation": [
+        57,
+        390,
+        58,
+        399,
+        75,
+        399,
+        77,
+        391,
+        73,
+        389
+      ]
+    },
+    {
+      "id": 1,
+      "category": "obstacle",
+      "bbox": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "area": 155222.0,
+      "centroid": [
+        200,
+        200
+      ],
+      "confidence": 1.0,
+      "segmentation": [
+        0,
+        0,
+        0,
+        399,
+        245,
+        399,
+        245,
+        335,
+        251,
+        399,
+        399,
+        399,
+        399,
+        0
+      ]
+    }
+  ]
+}

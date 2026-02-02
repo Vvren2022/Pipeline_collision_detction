@@ -1,0 +1,39 @@
+{
+  "image": "satImage_051",
+  "width": 400,
+  "height": 400,
+  "annotations": [
+    {
+      "id": 0,
+      "category": "obstacle",
+      "bbox": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "area": 155280.0,
+      "centroid": [
+        200,
+        200
+      ],
+      "confidence": 1.0,
+      "segmentation": [
+        0,
+        0,
+        0,
+        399,
+        399,
+        395,
+        399,
+        0,
+        92,
+        0,
+        88,
+        71,
+        77,
+        0
+      ]
+    }
+  ]
+}

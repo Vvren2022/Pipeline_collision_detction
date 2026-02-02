@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\image_27.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 385,
+      "object_class": "obstacle",
+      "bbox": [
+        92,
+        337,
+        23,
+        23
+      ],
+      "centroid": [
+        103.5,
+        348.5
+      ],
+      "area": 529.0,
+      "confidence": 0.5062413811683655,
+      "validity_score": 0.25,
+      "is_valid": false,
+      "rejection_reason": "low_solidity: 0.27 < 0.4",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 386,
+      "object_class": "obstacle",
+      "bbox": [
+        514,
+        134,
+        20,
+        19
+      ],
+      "centroid": [
+        524.0,
+        143.5
+      ],
+      "area": 380.0,
+      "confidence": 0.3404974043369293,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.34 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 387,
+      "object_class": "obstacle",
+      "bbox": [
+        652,
+        446,
+        20,
+        16
+      ],
+      "centroid": [
+        662.0,
+        454.0
+      ],
+      "area": 320.0,
+      "confidence": 0.3262909948825836,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.33 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 388,
+      "object_class": "pole",
+      "bbox": [
+        401,
+        477,
+        15,
+        43
+      ],
+      "centroid": [
+        408.5,
+        498.5
+      ],
+      "area": 645.0,
+      "confidence": 0.2424248307943344,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.24 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 4,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

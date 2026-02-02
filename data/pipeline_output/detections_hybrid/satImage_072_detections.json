@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        96,
+        332,
+        19,
+        20
+      ],
+      "confidence": 0.4408932626247406,
+      "category": "person",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        237,
+        183,
+        16,
+        17
+      ],
+      "confidence": 0.3353691101074219,
+      "category": "person",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 4"
+  ],
+  "raw_count": 4,
+  "after_nms": 3
+}

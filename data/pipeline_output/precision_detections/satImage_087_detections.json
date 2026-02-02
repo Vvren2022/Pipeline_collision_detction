@@ -1,0 +1,135 @@
+{
+  "image": "data\\images\\satImage_087.png",
+  "valid_objects": [
+    {
+      "object_id": 1516,
+      "object_class": "obstacle",
+      "bbox": [
+        192,
+        335,
+        46,
+        24
+      ],
+      "centroid": [
+        215.0,
+        347.0
+      ],
+      "area": 1104.0,
+      "confidence": 0.3783547878265381,
+      "validity_score": 0.6203178187450731,
+      "is_valid": true,
+      "rejection_reason": null,
+      "geometry_type": "polygon",
+      "polygon": [
+        [
+          192,
+          335
+        ],
+        [
+          196,
+          341
+        ],
+        [
+          214,
+          340
+        ],
+        [
+          218,
+          348
+        ],
+        [
+          203,
+          350
+        ],
+        [
+          192,
+          344
+        ],
+        [
+          192,
+          352
+        ],
+        [
+          237,
+          358
+        ],
+        [
+          237,
+          335
+        ]
+      ]
+    }
+  ],
+  "rejected_objects": [
+    {
+      "object_id": 1517,
+      "object_class": "pole",
+      "bbox": [
+        353,
+        314,
+        6,
+        14
+      ],
+      "centroid": [
+        356.0,
+        321.0
+      ],
+      "area": 84.0,
+      "confidence": 0.22661340236663818,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 84 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1518,
+      "object_class": "pole",
+      "bbox": [
+        357,
+        282,
+        7,
+        14
+      ],
+      "centroid": [
+        360.5,
+        289.0
+      ],
+      "area": 98.0,
+      "confidence": 0.2232181578874588,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 98 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1519,
+      "object_class": "obstacle",
+      "bbox": [
+        43,
+        297,
+        70,
+        21
+      ],
+      "centroid": [
+        78.0,
+        307.5
+      ],
+      "area": 1470.0,
+      "confidence": 0.1738770753145218,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.17 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 5,
+    "after_nms": 4,
+    "valid_count": 1,
+    "rejected_count": 3,
+    "precision_rate": 0.25
+  }
+}

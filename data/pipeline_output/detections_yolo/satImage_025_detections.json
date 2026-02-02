@@ -1,0 +1,93 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        227,
+        57,
+        84,
+        23
+      ],
+      "confidence": 0.5672067403793335,
+      "category": "suitcase"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        339,
+        109,
+        8,
+        16
+      ],
+      "confidence": 0.5170935988426208,
+      "category": "traffic light"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        106,
+        235,
+        85,
+        41
+      ],
+      "confidence": 0.3528699278831482,
+      "category": "suitcase"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        258,
+        36,
+        55,
+        21
+      ],
+      "confidence": 0.30143171548843384,
+      "category": "suitcase"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        119,
+        134,
+        58,
+        23
+      ],
+      "confidence": 0.29436150193214417,
+      "category": "suitcase"
+    },
+    {
+      "id": 5,
+      "bbox": [
+        254,
+        108,
+        59,
+        22
+      ],
+      "confidence": 0.2923784852027893,
+      "category": "suitcase"
+    },
+    {
+      "id": 6,
+      "bbox": [
+        210,
+        35,
+        37,
+        19
+      ],
+      "confidence": 0.29070889949798584,
+      "category": "suitcase"
+    },
+    {
+      "id": 7,
+      "bbox": [
+        246,
+        9,
+        64,
+        24
+      ],
+      "confidence": 0.28547894954681396,
+      "category": "suitcase"
+    }
+  ],
+  "model": "yolo"
+}

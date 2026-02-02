@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\satImage_016.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 779,
+      "object_class": "vehicle",
+      "bbox": [
+        323,
+        183,
+        14,
+        6
+      ],
+      "centroid": [
+        330.0,
+        186.0
+      ],
+      "area": 84.0,
+      "confidence": 0.49687662720680237,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 84 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 780,
+      "object_class": "vehicle",
+      "bbox": [
+        100,
+        187,
+        12,
+        6
+      ],
+      "centroid": [
+        106.0,
+        190.0
+      ],
+      "area": 72.0,
+      "confidence": 0.4960574805736542,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 72 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 781,
+      "object_class": "obstacle",
+      "bbox": [
+        1,
+        54,
+        254,
+        58
+      ],
+      "centroid": [
+        128.0,
+        83.0
+      ],
+      "area": 14732.0,
+      "confidence": 0.25488898158073425,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.25 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 782,
+      "object_class": "pole",
+      "bbox": [
+        155,
+        255,
+        8,
+        26
+      ],
+      "centroid": [
+        159.0,
+        268.0
+      ],
+      "area": 208.0,
+      "confidence": 0.17209604382514954,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.17 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 5,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

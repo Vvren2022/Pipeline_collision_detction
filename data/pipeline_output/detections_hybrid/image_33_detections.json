@@ -1,0 +1,99 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        3,
+        206,
+        51,
+        53
+      ],
+      "confidence": 0.6758933067321777,
+      "category": "tennis racket",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        408,
+        409,
+        108,
+        135
+      ],
+      "confidence": 0.6566389203071594,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        466,
+        204,
+        31,
+        38
+      ],
+      "confidence": 0.4805338382720947,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        362,
+        35,
+        73,
+        57
+      ],
+      "confidence": 0.39484289288520813,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        610,
+        230,
+        44,
+        25
+      ],
+      "confidence": 0.39146697521209717,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        354,
+        335,
+        104,
+        122
+      ],
+      "confidence": 0.3626590073108673,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        515,
+        45,
+        29,
+        42
+      ],
+      "confidence": 0.35749149322509766,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        337,
+        408,
+        56,
+        46
+      ],
+      "confidence": 0.34906861186027527,
+      "category": "broccoli",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 8,
+  "sources": [
+    "SAHI: 14"
+  ],
+  "raw_count": 14,
+  "after_nms": 13
+}

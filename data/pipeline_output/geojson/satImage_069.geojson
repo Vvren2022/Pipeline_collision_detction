@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_069.png",
+    "total_objects": 1,
+    "valid_objects": 1
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74,
+              245
+            ],
+            [
+              73,
+              252
+            ],
+            [
+              76,
+              256
+            ],
+            [
+              73,
+              261
+            ],
+            [
+              78,
+              263
+            ],
+            [
+              81,
+              257
+            ],
+            [
+              89,
+              263
+            ],
+            [
+              95,
+              263
+            ],
+            [
+              94,
+              246
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1321,
+        "object_class": "vehicle",
+        "confidence": 0.46062806248664856,
+        "validity_score": 0.7239627634561979,
+        "is_valid": true,
+        "area": 437.0,
+        "centroid": [
+          84.5,
+          254.5
+        ]
+      }
+    }
+  ]
+}

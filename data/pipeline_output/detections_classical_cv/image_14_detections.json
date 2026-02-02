@@ -1,0 +1,17 @@
+{
+  "detections": [
+    {
+      "id": 1,
+      "bbox": [
+        0,
+        0,
+        761,
+        657
+      ],
+      "area": 490264.0,
+      "confidence": 0.7849021062608887,
+      "category": "obstacle"
+    }
+  ],
+  "model": "classical_cv"
+}

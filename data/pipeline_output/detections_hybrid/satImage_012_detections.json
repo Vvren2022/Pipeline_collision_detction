@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        235,
+        75,
+        16,
+        17
+      ],
+      "confidence": 0.6409217119216919,
+      "category": "clock",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        139,
+        66,
+        34,
+        35
+      ],
+      "confidence": 0.47627928853034973,
+      "category": "banana",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        217,
+        262,
+        15,
+        7
+      ],
+      "confidence": 0.3747948110103607,
+      "category": "car",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 7"
+  ],
+  "raw_count": 7,
+  "after_nms": 4
+}

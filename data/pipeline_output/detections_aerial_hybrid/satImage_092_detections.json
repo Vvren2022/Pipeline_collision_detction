@@ -1,0 +1,564 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        139,
+        322,
+        20,
+        21
+      ],
+      "area": 330.0,
+      "confidence": 0.7646634859732024,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        353,
+        33,
+        12,
+        12
+      ],
+      "area": 119.0,
+      "confidence": 0.7630506639588799,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        330,
+        39,
+        12,
+        12
+      ],
+      "area": 118.0,
+      "confidence": 0.7616804903121667,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        364,
+        73,
+        15,
+        12
+      ],
+      "area": 150.0,
+      "confidence": 0.7581195791728508,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        284,
+        333,
+        26,
+        18
+      ],
+      "area": 387.55555555555554,
+      "confidence": 0.7557349899453594,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        309,
+        297,
+        29,
+        25
+      ],
+      "area": 572.4444444444445,
+      "confidence": 0.7554954713341233,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        112,
+        342,
+        34,
+        24
+      ],
+      "area": 663.1111111111111,
+      "confidence": 0.7535246590460629,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        374,
+        204,
+        26,
+        29
+      ],
+      "area": 607.0,
+      "confidence": 0.748625089180009,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        334,
+        174,
+        22,
+        21
+      ],
+      "area": 358.5,
+      "confidence": 0.7484771893187817,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        314,
+        111,
+        17,
+        19
+      ],
+      "area": 244.0,
+      "confidence": 0.7474716330956394,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        298,
+        244,
+        25,
+        25
+      ],
+      "area": 480.8888888888889,
+      "confidence": 0.7474599368638049,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        110,
+        380,
+        24,
+        20
+      ],
+      "area": 349.3333333333333,
+      "confidence": 0.747317000624266,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        365,
+        294,
+        22,
+        16
+      ],
+      "area": 283.55555555555554,
+      "confidence": 0.7468758207339978,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        326,
+        93,
+        17,
+        14
+      ],
+      "area": 179.0,
+      "confidence": 0.745229746679818,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        241,
+        125,
+        40,
+        25
+      ],
+      "area": 734.2222222222222,
+      "confidence": 0.7372288282318789,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        352,
+        246,
+        21,
+        12
+      ],
+      "area": 200.0,
+      "confidence": 0.735849073993698,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        110,
+        342,
+        40,
+        58
+      ],
+      "area": 1790.0,
+      "confidence": 0.7262493066071479,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        363,
+        0,
+        22,
+        10
+      ],
+      "area": 157.0,
+      "confidence": 0.7140158000077551,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        259,
+        388,
+        26,
+        12
+      ],
+      "area": 208.0,
+      "confidence": 0.7077396302562868,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        373,
+        8,
+        27,
+        30
+      ],
+      "area": 440.0,
+      "confidence": 0.7019622896441103,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        37,
+        208,
+        146,
+        192
+      ],
+      "area": 13319.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        124,
+        26,
+        131
+      ],
+      "area": 1445.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        154,
+        53,
+        21,
+        29
+      ],
+      "area": 311.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        83,
+        298,
+        41,
+        28
+      ],
+      "area": 584.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        258,
+        46,
+        78
+      ],
+      "area": 1430.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        43,
+        254,
+        22,
+        32
+      ],
+      "area": 457.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        41,
+        53,
+        122,
+        242
+      ],
+      "area": 15310.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        164,
+        0,
+        34,
+        49
+      ],
+      "area": 356.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        95,
+        0,
+        68,
+        27
+      ],
+      "area": 476.0,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        348,
+        372,
+        52,
+        28
+      ],
+      "area": 871.5,
+      "confidence": 0.6873132957878786,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        268,
+        66,
+        44,
+        51
+      ],
+      "area": 1136.0,
+      "confidence": 0.6774965056843795,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        378,
+        93,
+        22,
+        51
+      ],
+      "area": 576.5,
+      "confidence": 0.6723070204736266,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        156,
+        215,
+        13,
+        16
+      ],
+      "area": 69.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        145,
+        106,
+        26,
+        27
+      ],
+      "area": 250.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        148,
+        49,
+        17,
+        16
+      ],
+      "area": 58.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        135,
+        27,
+        20,
+        20
+      ],
+      "area": 106.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        201,
+        82,
+        15,
+        15
+      ],
+      "area": 61.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        84,
+        377,
+        18,
+        16
+      ],
+      "area": 73.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        144,
+        347,
+        12,
+        14
+      ],
+      "area": 58.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        90,
+        344,
+        16,
+        19
+      ],
+      "area": 99.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        122,
+        322,
+        10,
+        12
+      ],
+      "area": 50.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        65,
+        302,
+        12,
+        11
+      ],
+      "area": 60.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        180,
+        284,
+        12,
+        28
+      ],
+      "area": 163.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        267,
+        0,
+        56,
+        59
+      ],
+      "area": 1327.5,
+      "confidence": 0.6379079166556884,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        192,
+        400
+      ],
+      "area": 41618.666666666664,
+      "confidence": 0.6165724306599806,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        190,
+        0,
+        90,
+        400
+      ],
+      "area": 10531.555555555555,
+      "confidence": 0.6162559924028173,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    }
+  ],
+  "model": "aerial_hybrid",
+  "total_detections": 46,
+  "breakdown": {
+    "edge": 28,
+    "structure": 0,
+    "vegetation": 9,
+    "sliced": 14
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        30,
+        588,
+        45,
+        57
+      ],
+      "confidence": 0.5884690284729004,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        816,
+        52,
+        40,
+        200
+      ],
+      "confidence": 0.5545955300331116,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        722,
+        0,
+        134,
+        167
+      ],
+      "confidence": 0.40114423632621765,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        11,
+        618,
+        27,
+        28
+      ],
+      "confidence": 0.3243574798107147,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        750,
+        530,
+        34,
+        40
+      ],
+      "confidence": 0.3112844228744507,
+      "category": "person",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        479,
+        234,
+        37,
+        47
+      ],
+      "confidence": 0.3096408247947693,
+      "category": "car",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 6,
+  "sources": [
+    "SAHI: 9"
+  ],
+  "raw_count": 9,
+  "after_nms": 7
+}

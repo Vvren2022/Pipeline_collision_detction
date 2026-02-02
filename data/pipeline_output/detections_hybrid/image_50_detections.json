@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        111,
+        408,
+        144,
+        122
+      ],
+      "confidence": 0.5795013904571533,
+      "category": "bear",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        816,
+        409,
+        90,
+        184
+      ],
+      "confidence": 0.34020206332206726,
+      "category": "refrigerator",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        267,
+        396,
+        187,
+        63
+      ],
+      "confidence": 0.3280487656593323,
+      "category": "motorcycle",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        805,
+        530,
+        29,
+        28
+      ],
+      "confidence": 0.31554940342903137,
+      "category": "cell phone",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 4"
+  ],
+  "raw_count": 4,
+  "after_nms": 4
+}

@@ -1,0 +1,509 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        373,
+        207,
+        23,
+        29
+      ],
+      "area": 329.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        0,
+        367,
+        29,
+        47
+      ],
+      "area": 421.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        359,
+        278,
+        47,
+        64
+      ],
+      "area": 1200.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        742,
+        258,
+        18,
+        36
+      ],
+      "area": 315.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        728,
+        146,
+        28,
+        43
+      ],
+      "area": 608.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 5,
+      "bbox": [
+        587,
+        115,
+        40,
+        47
+      ],
+      "area": 1053.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 6,
+      "bbox": [
+        585,
+        0,
+        163,
+        70
+      ],
+      "area": 3528.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 7,
+      "bbox": [
+        542,
+        0,
+        64,
+        24
+      ],
+      "area": 672.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 8,
+      "bbox": [
+        268,
+        609,
+        39,
+        24
+      ],
+      "area": 489.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 9,
+      "bbox": [
+        90,
+        386,
+        32,
+        37
+      ],
+      "area": 504.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 10,
+      "bbox": [
+        377,
+        362,
+        178,
+        275
+      ],
+      "area": 10853.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 11,
+      "bbox": [
+        293,
+        342,
+        37,
+        57
+      ],
+      "area": 854.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 12,
+      "bbox": [
+        0,
+        336,
+        70,
+        107
+      ],
+      "area": 926.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 13,
+      "bbox": [
+        0,
+        275,
+        136,
+        207
+      ],
+      "area": 2263.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 14,
+      "bbox": [
+        0,
+        198,
+        483,
+        439
+      ],
+      "area": 67121.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 15,
+      "bbox": [
+        634,
+        176,
+        41,
+        38
+      ],
+      "area": 349.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 16,
+      "bbox": [
+        395,
+        126,
+        25,
+        44
+      ],
+      "area": 420.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 17,
+      "bbox": [
+        27,
+        89,
+        22,
+        31
+      ],
+      "area": 330.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 18,
+      "bbox": [
+        380,
+        87,
+        56,
+        45
+      ],
+      "area": 957.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 19,
+      "bbox": [
+        617,
+        86,
+        50,
+        56
+      ],
+      "area": 1249.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 20,
+      "bbox": [
+        1,
+        84,
+        56,
+        71
+      ],
+      "area": 1547.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 21,
+      "bbox": [
+        670,
+        79,
+        90,
+        79
+      ],
+      "area": 2746.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 22,
+      "bbox": [
+        425,
+        53,
+        335,
+        584
+      ],
+      "area": 79244.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 23,
+      "bbox": [
+        597,
+        30,
+        41,
+        33
+      ],
+      "area": 571.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 24,
+      "bbox": [
+        677,
+        0,
+        36,
+        44
+      ],
+      "area": 579.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 25,
+      "bbox": [
+        205,
+        0,
+        33,
+        42
+      ],
+      "area": 508.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 26,
+      "bbox": [
+        115,
+        0,
+        82,
+        107
+      ],
+      "area": 4073.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 27,
+      "bbox": [
+        254,
+        543,
+        36,
+        28
+      ],
+      "area": 563.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 28,
+      "bbox": [
+        200,
+        529,
+        32,
+        47
+      ],
+      "area": 313.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 29,
+      "bbox": [
+        726,
+        513,
+        34,
+        40
+      ],
+      "area": 388.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 30,
+      "bbox": [
+        0,
+        503,
+        193,
+        134
+      ],
+      "area": 14071.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 31,
+      "bbox": [
+        313,
+        497,
+        167,
+        140
+      ],
+      "area": 10837.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 32,
+      "bbox": [
+        648,
+        479,
+        33,
+        38
+      ],
+      "area": 502.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 33,
+      "bbox": [
+        690,
+        471,
+        47,
+        25
+      ],
+      "area": 323.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 34,
+      "bbox": [
+        241,
+        448,
+        30,
+        37
+      ],
+      "area": 582.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 35,
+      "bbox": [
+        310,
+        422,
+        40,
+        31
+      ],
+      "area": 513.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 36,
+      "bbox": [
+        417,
+        419,
+        37,
+        34
+      ],
+      "area": 785.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 37,
+      "bbox": [
+        726,
+        359,
+        34,
+        74
+      ],
+      "area": 1401.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 38,
+      "bbox": [
+        637,
+        341,
+        34,
+        42
+      ],
+      "area": 500.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 39,
+      "bbox": [
+        658,
+        296,
+        59,
+        108
+      ],
+      "area": 2362.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 40,
+      "bbox": [
+        456,
+        277,
+        41,
+        69
+      ],
+      "area": 364.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 41,
+      "bbox": [
+        119,
+        199,
+        169,
+        248
+      ],
+      "area": 15710.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    }
+  ],
+  "model": "contour_detection"
+}

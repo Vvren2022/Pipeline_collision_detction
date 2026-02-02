@@ -1,0 +1,412 @@
+{
+  "image": "data\\images\\image_01.png",
+  "valid_objects": [
+    {
+      "object_id": 1,
+      "object_class": "pole",
+      "bbox": [
+        233,
+        75,
+        22,
+        37
+      ],
+      "centroid": [
+        244.0,
+        93.5
+      ],
+      "area": 814.0,
+      "confidence": 0.48529818654060364,
+      "validity_score": 0.68269070318767,
+      "is_valid": true,
+      "rejection_reason": null,
+      "geometry_type": "polygon",
+      "polygon": [
+        [
+          234,
+          75
+        ],
+        [
+          233,
+          111
+        ],
+        [
+          245,
+          111
+        ],
+        [
+          235,
+          103
+        ],
+        [
+          250,
+          100
+        ],
+        [
+          249,
+          96
+        ],
+        [
+          242,
+          97
+        ],
+        [
+          243,
+          86
+        ],
+        [
+          239,
+          85
+        ],
+        [
+          244,
+          75
+        ]
+      ]
+    }
+  ],
+  "rejected_objects": [
+    {
+      "object_id": 2,
+      "object_class": "vehicle",
+      "bbox": [
+        389,
+        637,
+        91,
+        44
+      ],
+      "centroid": [
+        434.5,
+        659.0
+      ],
+      "area": 4004.0,
+      "confidence": 0.3203637897968292,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.32 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 3,
+      "object_class": "pole",
+      "bbox": [
+        589,
+        646,
+        78,
+        35
+      ],
+      "centroid": [
+        628.0,
+        663.5
+      ],
+      "area": 2730.0,
+      "confidence": 0.2808417081832886,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.28 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 4,
+      "object_class": "obstacle",
+      "bbox": [
+        390,
+        204,
+        248,
+        240
+      ],
+      "centroid": [
+        514.0,
+        324.0
+      ],
+      "area": 59520.0,
+      "confidence": 0.25961506366729736,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.26 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 5,
+      "object_class": "obstacle",
+      "bbox": [
+        0,
+        193,
+        254,
+        252
+      ],
+      "centroid": [
+        127.0,
+        319.0
+      ],
+      "area": 64008.0,
+      "confidence": 0.24617424607276917,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.25 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 6,
+      "object_class": "vehicle",
+      "bbox": [
+        430,
+        62,
+        97,
+        98
+      ],
+      "centroid": [
+        478.5,
+        111.0
+      ],
+      "area": 9506.0,
+      "confidence": 0.23304252326488495,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.23 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 7,
+      "object_class": "obstacle",
+      "bbox": [
+        384,
+        384,
+        69,
+        84
+      ],
+      "centroid": [
+        418.5,
+        426.0
+      ],
+      "area": 5796.0,
+      "confidence": 0.2307252734899521,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.23 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 8,
+      "object_class": "obstacle",
+      "bbox": [
+        0,
+        192,
+        27,
+        57
+      ],
+      "centroid": [
+        13.5,
+        220.5
+      ],
+      "area": 1539.0,
+      "confidence": 0.20922784507274628,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.21 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 9,
+      "object_class": "obstacle",
+      "bbox": [
+        486,
+        0,
+        40,
+        32
+      ],
+      "centroid": [
+        506.0,
+        16.0
+      ],
+      "area": 1280.0,
+      "confidence": 0.19368845224380493,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.19 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 10,
+      "object_class": "obstacle",
+      "bbox": [
+        192,
+        206,
+        49,
+        105
+      ],
+      "centroid": [
+        216.5,
+        258.5
+      ],
+      "area": 5145.0,
+      "confidence": 0.19265036284923553,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.19 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 11,
+      "object_class": "pole",
+      "bbox": [
+        363,
+        172,
+        89,
+        79
+      ],
+      "centroid": [
+        407.5,
+        211.5
+      ],
+      "area": 7031.0,
+      "confidence": 0.1862746775150299,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.19 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 12,
+      "object_class": "obstacle",
+      "bbox": [
+        17,
+        11,
+        50,
+        55
+      ],
+      "centroid": [
+        42.0,
+        38.5
+      ],
+      "area": 2750.0,
+      "confidence": 0.18382972478866577,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.18 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 13,
+      "object_class": "pole",
+      "bbox": [
+        347,
+        148,
+        18,
+        26
+      ],
+      "centroid": [
+        356.0,
+        161.0
+      ],
+      "area": 468.0,
+      "confidence": 0.18057672679424286,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.18 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 14,
+      "object_class": "vehicle",
+      "bbox": [
+        96,
+        154,
+        42,
+        31
+      ],
+      "centroid": [
+        117.0,
+        169.5
+      ],
+      "area": 1302.0,
+      "confidence": 0.16936683654785156,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.17 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 15,
+      "object_class": "obstacle",
+      "bbox": [
+        602,
+        586,
+        16,
+        24
+      ],
+      "centroid": [
+        610.0,
+        598.0
+      ],
+      "area": 384.0,
+      "confidence": 0.15628279745578766,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 16,
+      "object_class": "obstacle",
+      "bbox": [
+        0,
+        577,
+        69,
+        56
+      ],
+      "centroid": [
+        34.5,
+        605.0
+      ],
+      "area": 3864.0,
+      "confidence": 0.15165303647518158,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.15 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 17,
+      "object_class": "obstacle",
+      "bbox": [
+        274,
+        11,
+        99,
+        134
+      ],
+      "centroid": [
+        323.5,
+        78.0
+      ],
+      "area": 13266.0,
+      "confidence": 0.1510334312915802,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.15 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 20,
+    "after_nms": 17,
+    "valid_count": 1,
+    "rejected_count": 16,
+    "precision_rate": 0.058823529411764705
+  }
+}

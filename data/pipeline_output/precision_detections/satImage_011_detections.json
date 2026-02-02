@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\satImage_011.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 743,
+      "object_class": "obstacle",
+      "bbox": [
+        79,
+        328,
+        31,
+        21
+      ],
+      "centroid": [
+        94.5,
+        338.5
+      ],
+      "area": 651.0,
+      "confidence": 0.28230783343315125,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.28 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 744,
+      "object_class": "obstacle",
+      "bbox": [
+        292,
+        262,
+        43,
+        94
+      ],
+      "centroid": [
+        313.5,
+        309.0
+      ],
+      "area": 4042.0,
+      "confidence": 0.23906922340393066,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.24 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 745,
+      "object_class": "obstacle",
+      "bbox": [
+        1,
+        5,
+        386,
+        392
+      ],
+      "centroid": [
+        194.0,
+        201.0
+      ],
+      "area": 151312.0,
+      "confidence": 0.19046999514102936,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_large: 0.95 > 0.25",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 746,
+      "object_class": "pole",
+      "bbox": [
+        396,
+        32,
+        4,
+        13
+      ],
+      "centroid": [
+        398.0,
+        38.5
+      ],
+      "area": 52.0,
+      "confidence": 0.18001340329647064,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 52 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 5,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

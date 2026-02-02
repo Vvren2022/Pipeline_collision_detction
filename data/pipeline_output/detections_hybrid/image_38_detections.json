@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        0,
+        478,
+        12,
+        40
+      ],
+      "confidence": 0.34392258524894714,
+      "category": "frisbee",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        118,
+        327,
+        23,
+        23
+      ],
+      "confidence": 0.3138565123081207,
+      "category": "clock",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 2"
+  ],
+  "raw_count": 2,
+  "after_nms": 2
+}

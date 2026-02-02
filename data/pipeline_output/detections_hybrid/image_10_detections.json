@@ -1,0 +1,22 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        0,
+        3,
+        125,
+        251
+      ],
+      "confidence": 0.426293283700943,
+      "category": "broccoli",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 1,
+  "sources": [
+    "SAHI: 1"
+  ],
+  "raw_count": 1,
+  "after_nms": 1
+}

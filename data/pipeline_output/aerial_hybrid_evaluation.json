@@ -1,0 +1,11 @@
+{
+  "model": "aerial_hybrid",
+  "aggregate_metrics": {
+    "TP": 67,
+    "FP": 11289,
+    "FN": 238,
+    "precision": 0.0059,
+    "recall": 0.2197,
+    "f1_score": 0.0115
+  }
+}

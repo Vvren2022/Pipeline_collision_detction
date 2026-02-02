@@ -1,0 +1,66 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        370,
+        189,
+        137,
+        150
+      ],
+      "confidence": 0.4875040650367737,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        408,
+        20,
+        89,
+        95
+      ],
+      "confidence": 0.4206983149051666,
+      "category": "bus",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        629,
+        214,
+        21,
+        21
+      ],
+      "confidence": 0.3689787685871124,
+      "category": "clock",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        346,
+        594,
+        106,
+        60
+      ],
+      "confidence": 0.363996297121048,
+      "category": "car",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        560,
+        603,
+        80,
+        53
+      ],
+      "confidence": 0.3144545257091522,
+      "category": "car",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 5,
+  "sources": [
+    "SAHI: 10"
+  ],
+  "raw_count": 10,
+  "after_nms": 6
+}

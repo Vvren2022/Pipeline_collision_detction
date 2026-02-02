@@ -1,0 +1,4960 @@
+{
+  "timestamp": "2026-01-29T23:27:25.413292",
+  "config": {
+    "input_dir": "data\\images",
+    "output_dir": "data\\pipeline_output",
+    "total_images": 150
+  },
+  "images": [
+    {
+      "image": "data\\images\\image_01.png",
+      "image_name": "image_01",
+      "original_shape": [
+        682,
+        681,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_01_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_01_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_01_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_01_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_01_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_01_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_01_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 93
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_01_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_02.png",
+      "image_name": "image_02",
+      "original_shape": [
+        685,
+        622,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_02_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_02_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_02_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_02_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_02_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_02_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_02_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 87
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_02_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_03.png",
+      "image_name": "image_03",
+      "original_shape": [
+        648,
+        662,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_03_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_03_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_03_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_03_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_03_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_03_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_03_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 74
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_03_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_04.png",
+      "image_name": "image_04",
+      "original_shape": [
+        750,
+        667,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_04_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_04_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_04_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_04_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_04_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_04_gt.json",
+          "annotation_count": 4
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_04_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 90
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_04_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_05.png",
+      "image_name": "image_05",
+      "original_shape": [
+        647,
+        856,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_05_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_05_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_05_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_05_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_05_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_05_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_05_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 125
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_05_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_06.png",
+      "image_name": "image_06",
+      "original_shape": [
+        512,
+        631,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_06_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_06_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_06_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_06_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_06_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_06_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_06_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 76
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_06_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_07.png",
+      "image_name": "image_07",
+      "original_shape": [
+        487,
+        718,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_07_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_07_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_07_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_07_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_07_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_07_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_07_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 61
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_07_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_08.png",
+      "image_name": "image_08",
+      "original_shape": [
+        742,
+        861,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_08_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_08_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_08_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_08_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_08_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_08_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_08_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 139
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_08_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_09.png",
+      "image_name": "image_09",
+      "original_shape": [
+        742,
+        782,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_09_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_09_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_09_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_09_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_09_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_09_gt.json",
+          "annotation_count": 11
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_09_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 90
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_09_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_10.png",
+      "image_name": "image_10",
+      "original_shape": [
+        667,
+        597,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_10_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_10_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_10_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_10_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_10_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_10_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_10_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 93
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_10_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_11.png",
+      "image_name": "image_11",
+      "original_shape": [
+        705,
+        616,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_11_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_11_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_11_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_11_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_11_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_11_gt.json",
+          "annotation_count": 42
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_11_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 37
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_11_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_12.png",
+      "image_name": "image_12",
+      "original_shape": [
+        637,
+        760,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_12_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_12_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_12_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_12_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_12_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_12_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_12_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 76
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_12_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_13.png",
+      "image_name": "image_13",
+      "original_shape": [
+        676,
+        803,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_13_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_13_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_13_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_13_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_13_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_13_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_13_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 106
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_13_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_14.png",
+      "image_name": "image_14",
+      "original_shape": [
+        657,
+        761,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_14_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_14_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_14_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_14_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_14_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_14_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_14_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 94
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_14_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_15.png",
+      "image_name": "image_15",
+      "original_shape": [
+        621,
+        761,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_15_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_15_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_15_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_15_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_15_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_15_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_15_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 101
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_15_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_16.png",
+      "image_name": "image_16",
+      "original_shape": [
+        638,
+        935,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_16_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_16_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_16_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_16_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_16_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_16_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_16_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 116
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_16_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_17.png",
+      "image_name": "image_17",
+      "original_shape": [
+        673,
+        950,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_17_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_17_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_17_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_17_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_17_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_17_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_17_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 126
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_17_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_18.png",
+      "image_name": "image_18",
+      "original_shape": [
+        685,
+        1017,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_18_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_18_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_18_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_18_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_18_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_18_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_18_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 159
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_18_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_19.png",
+      "image_name": "image_19",
+      "original_shape": [
+        715,
+        1047,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_19_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_19_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_19_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_19_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_19_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_19_gt.json",
+          "annotation_count": 8
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_19_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 147
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_19_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_20.png",
+      "image_name": "image_20",
+      "original_shape": [
+        638,
+        935,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_20_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_20_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_20_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_20_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_20_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_20_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_20_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 116
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_20_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_21.png",
+      "image_name": "image_21",
+      "original_shape": [
+        597,
+        712,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_21_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_21_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_21_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_21_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_21_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_21_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_21_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 65
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_21_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_22.png",
+      "image_name": "image_22",
+      "original_shape": [
+        612,
+        692,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_22_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_22_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_22_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_22_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_22_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_22_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_22_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 76
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_22_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_23.png",
+      "image_name": "image_23",
+      "original_shape": [
+        515,
+        637,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_23_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_23_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_23_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_23_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_23_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_23_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_23_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 63
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_23_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_24.png",
+      "image_name": "image_24",
+      "original_shape": [
+        521,
+        782,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_24_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_24_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_24_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_24_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_24_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_24_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_24_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 72
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_24_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_25.png",
+      "image_name": "image_25",
+      "original_shape": [
+        517,
+        821,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_25_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_25_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_25_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_25_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_25_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_25_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_25_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 87
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_25_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_26.png",
+      "image_name": "image_26",
+      "original_shape": [
+        456,
+        663,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_26_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_26_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_26_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_26_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_26_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_26_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_26_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 59
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_26_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_27.png",
+      "image_name": "image_27",
+      "original_shape": [
+        527,
+        730,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_27_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_27_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_27_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_27_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_27_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_27_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_27_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 94
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_27_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_28.png",
+      "image_name": "image_28",
+      "original_shape": [
+        573,
+        783,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_28_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_28_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_28_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_28_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_28_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_28_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_28_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 98
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_28_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_29.png",
+      "image_name": "image_29",
+      "original_shape": [
+        607,
+        655,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_29_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_29_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_29_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_29_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_29_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_29_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_29_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 71
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_29_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_30.png",
+      "image_name": "image_30",
+      "original_shape": [
+        581,
+        743,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_30_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_30_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_30_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_30_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_30_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_30_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_30_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 89
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_30_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_31.png",
+      "image_name": "image_31",
+      "original_shape": [
+        607,
+        783,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_31_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_31_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_31_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_31_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_31_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_31_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_31_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 81
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_31_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_32.png",
+      "image_name": "image_32",
+      "original_shape": [
+        472,
+        792,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_32_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_32_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_32_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_32_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_32_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_32_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_32_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 66
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_32_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_33.png",
+      "image_name": "image_33",
+      "original_shape": [
+        567,
+        797,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_33_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_33_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_33_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_33_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_33_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_33_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_33_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 89
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_33_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_34.png",
+      "image_name": "image_34",
+      "original_shape": [
+        587,
+        836,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_34_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_34_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_34_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_34_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_34_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_34_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_34_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 120
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_34_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_35.png",
+      "image_name": "image_35",
+      "original_shape": [
+        512,
+        720,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_35_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_35_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_35_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_35_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_35_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_35_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_35_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 63
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_35_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_36.png",
+      "image_name": "image_36",
+      "original_shape": [
+        537,
+        887,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_36_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_36_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_36_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_36_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_36_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_36_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_36_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 104
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_36_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_37.png",
+      "image_name": "image_37",
+      "original_shape": [
+        641,
+        771,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_37_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_37_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_37_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_37_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_37_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_37_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_37_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 78
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_37_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_38.png",
+      "image_name": "image_38",
+      "original_shape": [
+        546,
+        815,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_38_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_38_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_38_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_38_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_38_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_38_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_38_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 96
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_38_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_39.png",
+      "image_name": "image_39",
+      "original_shape": [
+        542,
+        778,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_39_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_39_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_39_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_39_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_39_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_39_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_39_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 76
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_39_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_40.png",
+      "image_name": "image_40",
+      "original_shape": [
+        553,
+        748,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_40_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_40_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_40_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_40_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_40_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_40_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_40_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 61
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_40_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_41.png",
+      "image_name": "image_41",
+      "original_shape": [
+        515,
+        736,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_41_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_41_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_41_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_41_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_41_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_41_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_41_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 49
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_41_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_42.png",
+      "image_name": "image_42",
+      "original_shape": [
+        542,
+        570,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_42_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_42_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_42_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_42_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_42_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_42_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_42_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 52
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_42_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_43.png",
+      "image_name": "image_43",
+      "original_shape": [
+        557,
+        822,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_43_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_43_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_43_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_43_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_43_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_43_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_43_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 99
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_43_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_44.png",
+      "image_name": "image_44",
+      "original_shape": [
+        540,
+        697,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_44_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_44_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_44_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_44_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_44_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_44_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_44_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 103
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_44_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_45.png",
+      "image_name": "image_45",
+      "original_shape": [
+        552,
+        751,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_45_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_45_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_45_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_45_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_45_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_45_gt.json",
+          "annotation_count": 7
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_45_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 76
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_45_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_46.png",
+      "image_name": "image_46",
+      "original_shape": [
+        518,
+        941,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_46_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_46_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_46_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_46_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_46_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_46_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_46_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 119
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_46_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_47.png",
+      "image_name": "image_47",
+      "original_shape": [
+        546,
+        641,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_47_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_47_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_47_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_47_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_47_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_47_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_47_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 70
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_47_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_48.png",
+      "image_name": "image_48",
+      "original_shape": [
+        477,
+        705,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_48_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_48_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_48_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_48_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_48_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_48_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_48_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 56
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_48_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_49.png",
+      "image_name": "image_49",
+      "original_shape": [
+        452,
+        716,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_49_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_49_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_49_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_49_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_49_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_49_gt.json",
+          "annotation_count": 15
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_49_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 28
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_49_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\image_50.png",
+      "image_name": "image_50",
+      "original_shape": [
+        601,
+        907,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\image_50_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\image_50_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\image_50_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\image_50_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\image_50_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\image_50_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\image_50_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 111
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\image_50_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_001.png",
+      "image_name": "satImage_001",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_001_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_001_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_001_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_001_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_001_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_001_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_001_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 32
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_001_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_002.png",
+      "image_name": "satImage_002",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_002_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_002_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_002_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_002_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_002_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_002_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_002_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 37
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_002_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_003.png",
+      "image_name": "satImage_003",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_003_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_003_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_003_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_003_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_003_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_003_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_003_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 43
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_003_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_004.png",
+      "image_name": "satImage_004",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_004_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_004_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_004_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_004_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_004_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_004_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_004_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 36
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_004_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_005.png",
+      "image_name": "satImage_005",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_005_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_005_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_005_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_005_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_005_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_005_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_005_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 36
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_005_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_006.png",
+      "image_name": "satImage_006",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_006_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_006_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_006_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_006_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_006_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_006_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_006_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_006_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_007.png",
+      "image_name": "satImage_007",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_007_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_007_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_007_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_007_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_007_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_007_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_007_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 41
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_007_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_008.png",
+      "image_name": "satImage_008",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_008_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_008_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_008_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_008_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_008_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_008_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_008_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 44
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_008_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_009.png",
+      "image_name": "satImage_009",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_009_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_009_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_009_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_009_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_009_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_009_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_009_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_009_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_010.png",
+      "image_name": "satImage_010",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_010_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_010_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_010_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_010_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_010_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_010_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_010_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_010_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_011.png",
+      "image_name": "satImage_011",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_011_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_011_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_011_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_011_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_011_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_011_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_011_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 20
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_011_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_012.png",
+      "image_name": "satImage_012",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_012_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_012_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_012_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_012_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_012_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_012_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_012_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 41
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_012_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_013.png",
+      "image_name": "satImage_013",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_013_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_013_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_013_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_013_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_013_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_013_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_013_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 38
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_013_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_014.png",
+      "image_name": "satImage_014",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_014_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_014_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_014_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_014_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_014_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_014_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_014_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_014_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_015.png",
+      "image_name": "satImage_015",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_015_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_015_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_015_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_015_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_015_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_015_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_015_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_015_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_016.png",
+      "image_name": "satImage_016",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_016_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_016_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_016_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_016_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_016_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_016_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_016_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 45
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_016_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_017.png",
+      "image_name": "satImage_017",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_017_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_017_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_017_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_017_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_017_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_017_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_017_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 45
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_017_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_018.png",
+      "image_name": "satImage_018",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_018_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_018_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_018_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_018_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_018_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_018_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_018_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 50
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_018_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_019.png",
+      "image_name": "satImage_019",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_019_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_019_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_019_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_019_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_019_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_019_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_019_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_019_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_020.png",
+      "image_name": "satImage_020",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_020_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_020_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_020_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_020_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_020_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_020_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_020_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 44
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_020_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_021.png",
+      "image_name": "satImage_021",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_021_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_021_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_021_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_021_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_021_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_021_gt.json",
+          "annotation_count": 6
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_021_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 24
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_021_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_022.png",
+      "image_name": "satImage_022",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_022_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_022_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_022_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_022_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_022_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_022_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_022_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 32
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_022_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_023.png",
+      "image_name": "satImage_023",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_023_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_023_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_023_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_023_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_023_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_023_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_023_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 36
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_023_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_024.png",
+      "image_name": "satImage_024",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_024_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_024_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_024_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_024_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_024_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_024_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_024_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_024_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_025.png",
+      "image_name": "satImage_025",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_025_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_025_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_025_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_025_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_025_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_025_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_025_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_025_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_026.png",
+      "image_name": "satImage_026",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_026_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_026_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_026_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_026_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_026_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_026_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_026_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 42
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_026_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_027.png",
+      "image_name": "satImage_027",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_027_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_027_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_027_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_027_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_027_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_027_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_027_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 28
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_027_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_028.png",
+      "image_name": "satImage_028",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_028_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_028_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_028_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_028_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_028_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_028_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_028_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 21
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_028_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_029.png",
+      "image_name": "satImage_029",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_029_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_029_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_029_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_029_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_029_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_029_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_029_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 37
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_029_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_030.png",
+      "image_name": "satImage_030",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_030_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_030_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_030_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_030_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_030_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_030_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_030_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_030_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_031.png",
+      "image_name": "satImage_031",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_031_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_031_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_031_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_031_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_031_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_031_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_031_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_031_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_032.png",
+      "image_name": "satImage_032",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_032_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_032_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_032_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_032_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_032_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_032_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_032_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_032_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_033.png",
+      "image_name": "satImage_033",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_033_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_033_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_033_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_033_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_033_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_033_gt.json",
+          "annotation_count": 4
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_033_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 30
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_033_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_034.png",
+      "image_name": "satImage_034",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_034_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_034_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_034_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_034_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_034_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_034_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_034_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_034_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_035.png",
+      "image_name": "satImage_035",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_035_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_035_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_035_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_035_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_035_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_035_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_035_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_035_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_036.png",
+      "image_name": "satImage_036",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_036_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_036_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_036_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_036_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_036_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_036_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_036_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 27
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_036_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_037.png",
+      "image_name": "satImage_037",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_037_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_037_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_037_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_037_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_037_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_037_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_037_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 30
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_037_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_038.png",
+      "image_name": "satImage_038",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_038_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_038_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_038_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_038_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_038_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_038_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_038_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_038_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_039.png",
+      "image_name": "satImage_039",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_039_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_039_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_039_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_039_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_039_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_039_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_039_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_039_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_040.png",
+      "image_name": "satImage_040",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_040_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_040_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_040_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_040_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_040_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_040_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_040_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 37
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_040_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_041.png",
+      "image_name": "satImage_041",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_041_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_041_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_041_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_041_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_041_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_041_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_041_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_041_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_042.png",
+      "image_name": "satImage_042",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_042_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_042_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_042_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_042_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_042_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_042_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_042_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 28
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_042_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_043.png",
+      "image_name": "satImage_043",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_043_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_043_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_043_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_043_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_043_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_043_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_043_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_043_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_044.png",
+      "image_name": "satImage_044",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_044_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_044_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_044_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_044_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_044_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_044_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_044_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 27
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_044_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_045.png",
+      "image_name": "satImage_045",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_045_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_045_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_045_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_045_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_045_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_045_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_045_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 38
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_045_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_046.png",
+      "image_name": "satImage_046",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_046_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_046_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_046_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_046_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_046_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_046_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_046_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_046_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_047.png",
+      "image_name": "satImage_047",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_047_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_047_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_047_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_047_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_047_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_047_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_047_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_047_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_048.png",
+      "image_name": "satImage_048",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_048_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_048_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_048_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_048_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_048_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_048_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_048_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 46
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_048_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_049.png",
+      "image_name": "satImage_049",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_049_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_049_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_049_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_049_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_049_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_049_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_049_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 47
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_049_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_050.png",
+      "image_name": "satImage_050",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_050_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_050_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_050_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_050_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_050_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_050_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_050_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 42
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_050_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_051.png",
+      "image_name": "satImage_051",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_051_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_051_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_051_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_051_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_051_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_051_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_051_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 44
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_051_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_052.png",
+      "image_name": "satImage_052",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_052_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_052_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_052_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_052_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_052_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_052_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_052_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_052_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_053.png",
+      "image_name": "satImage_053",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_053_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_053_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_053_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_053_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_053_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_053_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_053_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_053_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_054.png",
+      "image_name": "satImage_054",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_054_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_054_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_054_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_054_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_054_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_054_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_054_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_054_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_055.png",
+      "image_name": "satImage_055",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_055_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_055_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_055_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_055_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_055_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_055_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_055_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 38
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_055_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_056.png",
+      "image_name": "satImage_056",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_056_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_056_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_056_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_056_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_056_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_056_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_056_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 46
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_056_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_057.png",
+      "image_name": "satImage_057",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_057_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_057_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_057_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_057_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_057_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_057_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_057_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 36
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_057_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_058.png",
+      "image_name": "satImage_058",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_058_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_058_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_058_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_058_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_058_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_058_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_058_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 47
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_058_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_059.png",
+      "image_name": "satImage_059",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_059_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_059_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_059_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_059_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_059_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_059_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_059_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_059_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_060.png",
+      "image_name": "satImage_060",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_060_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_060_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_060_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_060_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_060_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_060_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_060_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 43
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_060_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_061.png",
+      "image_name": "satImage_061",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_061_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_061_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_061_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_061_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_061_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_061_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_061_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 46
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_061_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_062.png",
+      "image_name": "satImage_062",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_062_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_062_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_062_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_062_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_062_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_062_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_062_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_062_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_063.png",
+      "image_name": "satImage_063",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_063_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_063_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_063_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_063_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_063_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_063_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_063_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 37
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_063_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_064.png",
+      "image_name": "satImage_064",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_064_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_064_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_064_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_064_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_064_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_064_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_064_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 34
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_064_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_065.png",
+      "image_name": "satImage_065",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_065_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_065_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_065_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_065_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_065_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_065_gt.json",
+          "annotation_count": 6
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_065_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_065_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_066.png",
+      "image_name": "satImage_066",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_066_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_066_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_066_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_066_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_066_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_066_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_066_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_066_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_067.png",
+      "image_name": "satImage_067",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_067_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_067_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_067_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_067_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_067_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_067_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_067_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_067_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_068.png",
+      "image_name": "satImage_068",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_068_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_068_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_068_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_068_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_068_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_068_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_068_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_068_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_069.png",
+      "image_name": "satImage_069",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_069_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_069_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_069_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_069_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_069_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_069_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_069_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 32
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_069_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_070.png",
+      "image_name": "satImage_070",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_070_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_070_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_070_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_070_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_070_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_070_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_070_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 37
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_070_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_071.png",
+      "image_name": "satImage_071",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_071_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_071_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_071_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_071_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_071_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_071_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_071_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_071_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_072.png",
+      "image_name": "satImage_072",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_072_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_072_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_072_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_072_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_072_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_072_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_072_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 25
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_072_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_073.png",
+      "image_name": "satImage_073",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_073_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_073_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_073_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_073_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_073_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_073_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_073_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_073_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_074.png",
+      "image_name": "satImage_074",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_074_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_074_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_074_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_074_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_074_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_074_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_074_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 46
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_074_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_075.png",
+      "image_name": "satImage_075",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_075_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_075_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_075_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_075_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_075_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_075_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_075_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 42
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_075_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_076.png",
+      "image_name": "satImage_076",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_076_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_076_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_076_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_076_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_076_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_076_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_076_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 29
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_076_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_077.png",
+      "image_name": "satImage_077",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_077_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_077_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_077_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_077_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_077_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_077_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_077_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 32
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_077_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_078.png",
+      "image_name": "satImage_078",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_078_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_078_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_078_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_078_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_078_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_078_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_078_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_078_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_079.png",
+      "image_name": "satImage_079",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_079_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_079_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_079_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_079_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_079_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_079_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_079_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_079_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_080.png",
+      "image_name": "satImage_080",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_080_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_080_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_080_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_080_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_080_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_080_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_080_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 36
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_080_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_081.png",
+      "image_name": "satImage_081",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_081_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_081_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_081_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_081_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_081_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_081_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_081_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 36
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_081_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_082.png",
+      "image_name": "satImage_082",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_082_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_082_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_082_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_082_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_082_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_082_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_082_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 40
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_082_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_083.png",
+      "image_name": "satImage_083",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_083_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_083_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_083_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_083_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_083_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_083_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_083_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_083_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_084.png",
+      "image_name": "satImage_084",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_084_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_084_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_084_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_084_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_084_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_084_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_084_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 28
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_084_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_085.png",
+      "image_name": "satImage_085",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_085_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_085_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_085_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_085_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_085_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_085_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_085_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 32
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_085_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_086.png",
+      "image_name": "satImage_086",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_086_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_086_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_086_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_086_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_086_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_086_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_086_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 23
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_086_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_087.png",
+      "image_name": "satImage_087",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_087_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_087_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_087_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_087_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_087_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_087_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_087_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_087_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_088.png",
+      "image_name": "satImage_088",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_088_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_088_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_088_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_088_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_088_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_088_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_088_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 29
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_088_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_089.png",
+      "image_name": "satImage_089",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_089_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_089_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_089_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_089_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_089_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_089_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_089_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 27
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_089_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_090.png",
+      "image_name": "satImage_090",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_090_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_090_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_090_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_090_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_090_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_090_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_090_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_090_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_091.png",
+      "image_name": "satImage_091",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_091_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_091_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_091_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_091_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_091_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_091_gt.json",
+          "annotation_count": 12
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_091_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 17
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_091_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_092.png",
+      "image_name": "satImage_092",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_092_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_092_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_092_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_092_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_092_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_092_gt.json",
+          "annotation_count": 3
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_092_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 21
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_092_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_093.png",
+      "image_name": "satImage_093",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_093_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_093_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_093_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_093_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_093_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_093_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_093_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 35
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_093_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_094.png",
+      "image_name": "satImage_094",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_094_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_094_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_094_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_094_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_094_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_094_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_094_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 39
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_094_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_095.png",
+      "image_name": "satImage_095",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_095_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_095_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_095_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_095_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_095_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_095_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_095_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 41
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_095_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_096.png",
+      "image_name": "satImage_096",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_096_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_096_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_096_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_096_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_096_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_096_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_096_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_096_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_097.png",
+      "image_name": "satImage_097",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_097_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_097_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_097_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_097_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_097_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_097_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_097_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 27
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_097_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_098.png",
+      "image_name": "satImage_098",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_098_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_098_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_098_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_098_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_098_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_098_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_098_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 33
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_098_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_099.png",
+      "image_name": "satImage_099",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_099_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_099_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_099_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_099_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_099_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_099_gt.json",
+          "annotation_count": 1
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_099_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 31
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_099_pipeline.png"
+      }
+    },
+    {
+      "image": "data\\images\\satImage_100.png",
+      "image_name": "satImage_100",
+      "original_shape": [
+        400,
+        400,
+        3
+      ],
+      "stages": {
+        "preprocessing": {
+          "output": "data\\pipeline_output\\preprocessed\\satImage_100_preprocessed.png",
+          "clahe": true,
+          "shadow_removal": true,
+          "noise_reduction": true
+        },
+        "masks": {
+          "edge": "data\\pipeline_output\\masks\\satImage_100_edge_mask.png",
+          "vegetation": "data\\pipeline_output\\masks\\satImage_100_vegetation_mask.png",
+          "obstacle": "data\\pipeline_output\\masks\\satImage_100_obstacle_mask.png",
+          "combined": "data\\pipeline_output\\masks\\satImage_100_combined_mask.png"
+        },
+        "ground_truth": {
+          "output": "data\\pipeline_output\\ground_truth\\satImage_100_gt.json",
+          "annotation_count": 2
+        },
+        "detection": {
+          "output": "data\\pipeline_output\\detections\\satImage_100_detections.json",
+          "model": "fallback_cv",
+          "detection_count": 30
+        },
+        "visualization": "data\\pipeline_output\\visualizations\\satImage_100_pipeline.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        223,
+        138,
+        60,
+        26
+      ],
+      "confidence": 0.5335628986358643,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        228,
+        168,
+        54,
+        25
+      ],
+      "confidence": 0.422781378030777,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        17,
+        193,
+        71,
+        83
+      ],
+      "confidence": 0.42163562774658203,
+      "category": "book",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        228,
+        99,
+        56,
+        32
+      ],
+      "confidence": 0.40354862809181213,
+      "category": "suitcase",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 4"
+  ],
+  "raw_count": 4,
+  "after_nms": 4
+}

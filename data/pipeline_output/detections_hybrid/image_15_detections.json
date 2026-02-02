@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        6,
+        335,
+        21,
+        22
+      ],
+      "confidence": 0.49751994013786316,
+      "category": "clock",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        372,
+        351,
+        90,
+        82
+      ],
+      "confidence": 0.4598584473133087,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        347,
+        477,
+        22,
+        36
+      ],
+      "confidence": 0.4099355936050415,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        293,
+        204,
+        70,
+        62
+      ],
+      "confidence": 0.33459991216659546,
+      "category": "suitcase",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 8"
+  ],
+  "raw_count": 8,
+  "after_nms": 8
+}

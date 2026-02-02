@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_027.png",
+    "total_objects": 2,
+    "valid_objects": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              193,
+              258
+            ],
+            [
+              193,
+              387
+            ],
+            [
+              382,
+              396
+            ],
+            [
+              276,
+              312
+            ],
+            [
+              387,
+              392
+            ],
+            [
+              369,
+              261
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 906,
+        "object_class": "obstacle",
+        "confidence": 0.5368903875350952,
+        "validity_score": 0.7008250215850568,
+        "is_valid": true,
+        "area": 27105.0,
+        "centroid": [
+          290.5,
+          327.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              202,
+              0
+            ],
+            [
+              193,
+              103
+            ],
+            [
+              396,
+              144
+            ],
+            [
+              198,
+              67
+            ],
+            [
+              319,
+              97
+            ],
+            [
+              394,
+              57
+            ],
+            [
+              233,
+              59
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 907,
+        "object_class": "obstacle",
+        "confidence": 0.43723100423812866,
+        "validity_score": 0.736673874379337,
+        "is_valid": true,
+        "area": 29930.0,
+        "centroid": [
+          294.5,
+          73.0
+        ]
+      }
+    }
+  ]
+}

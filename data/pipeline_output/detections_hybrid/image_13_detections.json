@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        624,
+        166,
+        67,
+        62
+      ],
+      "confidence": 0.4526834487915039,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        143,
+        97,
+        91,
+        149
+      ],
+      "confidence": 0.4048222303390503,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        435,
+        434,
+        89,
+        80
+      ],
+      "confidence": 0.30896997451782227,
+      "category": "tv",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 10"
+  ],
+  "raw_count": 10,
+  "after_nms": 8
+}

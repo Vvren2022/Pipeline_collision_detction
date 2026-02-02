@@ -1,0 +1,60 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        333,
+        53,
+        51,
+        102
+      ],
+      "confidence": 0.5448254346847534,
+      "category": "traffic light"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        396,
+        83,
+        55,
+        32
+      ],
+      "confidence": 0.44356992840766907,
+      "category": "traffic light"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        409,
+        132,
+        32,
+        40
+      ],
+      "confidence": 0.30840471386909485,
+      "category": "traffic light"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        463,
+        318,
+        34,
+        30
+      ],
+      "confidence": 0.2942657470703125,
+      "category": "traffic light"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        293,
+        37,
+        92,
+        117
+      ],
+      "confidence": 0.28716492652893066,
+      "category": "traffic light"
+    }
+  ],
+  "model": "yolo"
+}

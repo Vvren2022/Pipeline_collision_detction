@@ -1,0 +1,99 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        117,
+        331,
+        5,
+        14
+      ],
+      "confidence": 0.5283935070037842,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        303,
+        353,
+        52,
+        25
+      ],
+      "confidence": 0.5093363523483276,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        305,
+        378,
+        49,
+        20
+      ],
+      "confidence": 0.45893731713294983,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        324,
+        320,
+        41,
+        24
+      ],
+      "confidence": 0.3950461149215698,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        389,
+        323,
+        6,
+        13
+      ],
+      "confidence": 0.36781272292137146,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        316,
+        83,
+        38,
+        27
+      ],
+      "confidence": 0.34425365924835205,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        49,
+        237,
+        34,
+        23
+      ],
+      "confidence": 0.31250858306884766,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        385,
+        175,
+        6,
+        16
+      ],
+      "confidence": 0.31066960096359253,
+      "category": "parking meter",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 8,
+  "sources": [
+    "SAHI: 11"
+  ],
+  "raw_count": 11,
+  "after_nms": 10
+}

@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        333,
+        335,
+        17,
+        20
+      ],
+      "confidence": 0.6970502734184265,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        309,
+        0,
+        114,
+        37
+      ],
+      "confidence": 0.6565370559692383,
+      "category": "microwave",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        24,
+        171,
+        67,
+        84
+      ],
+      "confidence": 0.5445932149887085,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        86,
+        127,
+        81,
+        95
+      ],
+      "confidence": 0.42361363768577576,
+      "category": "suitcase",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 6"
+  ],
+  "raw_count": 6,
+  "after_nms": 6
+}

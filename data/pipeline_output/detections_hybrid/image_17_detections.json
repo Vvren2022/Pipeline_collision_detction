@@ -1,0 +1,99 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        416,
+        510,
+        6,
+        13
+      ],
+      "confidence": 0.6236333250999451,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        528,
+        576,
+        6,
+        13
+      ],
+      "confidence": 0.5568563938140869,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        440,
+        542,
+        5,
+        10
+      ],
+      "confidence": 0.5412538647651672,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        437,
+        238,
+        8,
+        17
+      ],
+      "confidence": 0.4326503276824951,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        78,
+        0,
+        42,
+        50
+      ],
+      "confidence": 0.3889577388763428,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        815,
+        388,
+        8,
+        11
+      ],
+      "confidence": 0.35794252157211304,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        555,
+        478,
+        12,
+        8
+      ],
+      "confidence": 0.35638830065727234,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        481,
+        500,
+        6,
+        13
+      ],
+      "confidence": 0.3361772298812866,
+      "category": "traffic light",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 8,
+  "sources": [
+    "SAHI: 14"
+  ],
+  "raw_count": 14,
+  "after_nms": 11
+}

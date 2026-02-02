@@ -1,0 +1,34 @@
+{
+  "image": "data\\images\\satImage_090.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 1533,
+      "object_class": "obstacle",
+      "bbox": [
+        384,
+        33,
+        15,
+        29
+      ],
+      "centroid": [
+        391.5,
+        47.5
+      ],
+      "area": 435.0,
+      "confidence": 0.1567070335149765,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 1,
+    "after_nms": 1,
+    "valid_count": 0,
+    "rejected_count": 1,
+    "precision_rate": 0.0
+  }
+}

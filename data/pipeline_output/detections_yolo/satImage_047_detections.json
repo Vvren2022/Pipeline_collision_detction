@@ -1,0 +1,38 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        49,
+        237,
+        34,
+        23
+      ],
+      "confidence": 0.31250858306884766,
+      "category": "suitcase"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        117,
+        331,
+        6,
+        14
+      ],
+      "confidence": 0.30054470896720886,
+      "category": "traffic light"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        173,
+        358,
+        44,
+        39
+      ],
+      "confidence": 0.2620493769645691,
+      "category": "bus"
+    }
+  ],
+  "model": "yolo"
+}

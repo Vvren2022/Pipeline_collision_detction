@@ -1,0 +1,29 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        0,
+        445,
+        223,
+        67
+      ],
+      "area": 6875.0,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        0,
+        0,
+        720,
+        512
+      ],
+      "area": 350628.5,
+      "confidence": 0.6,
+      "category": "edge_object"
+    }
+  ],
+  "model": "edge_detection"
+}

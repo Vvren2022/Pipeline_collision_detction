@@ -1,0 +1,178 @@
+[
+  {
+    "object_id": 650,
+    "object_class": "obstacle",
+    "centroid": [
+      161.0,
+      35.5
+    ],
+    "bbox": [
+      136,
+      23,
+      50,
+      25
+    ],
+    "polygon": [
+      [
+        185,
+        23
+      ],
+      [
+        136,
+        25
+      ],
+      [
+        136,
+        47
+      ],
+      [
+        185,
+        47
+      ]
+    ],
+    "confidence": 0.5294,
+    "validity_flag": true,
+    "area_sqpx": 1250.0
+  },
+  {
+    "object_id": 652,
+    "object_class": "obstacle",
+    "centroid": [
+      315.0,
+      55.5
+    ],
+    "bbox": [
+      293,
+      44,
+      44,
+      23
+    ],
+    "polygon": [
+      [
+        293,
+        66
+      ],
+      [
+        299,
+        66
+      ],
+      [
+        295,
+        59
+      ],
+      [
+        314,
+        66
+      ],
+      [
+        304,
+        63
+      ],
+      [
+        308,
+        58
+      ],
+      [
+        336,
+        53
+      ],
+      [
+        308,
+        56
+      ],
+      [
+        300,
+        48
+      ],
+      [
+        336,
+        44
+      ],
+      [
+        293,
+        46
+      ]
+    ],
+    "confidence": 0.445,
+    "validity_flag": true,
+    "area_sqpx": 1012.0
+  },
+  {
+    "object_id": 653,
+    "object_class": "obstacle",
+    "centroid": [
+      43.0,
+      89.0
+    ],
+    "bbox": [
+      21,
+      77,
+      44,
+      24
+    ],
+    "polygon": [
+      [
+        21,
+        78
+      ],
+      [
+        21,
+        98
+      ],
+      [
+        64,
+        100
+      ],
+      [
+        64,
+        77
+      ]
+    ],
+    "confidence": 0.4436,
+    "validity_flag": true,
+    "area_sqpx": 1056.0
+  },
+  {
+    "object_id": 654,
+    "object_class": "obstacle",
+    "centroid": [
+      161.5,
+      61.0
+    ],
+    "bbox": [
+      136,
+      50,
+      51,
+      22
+    ],
+    "polygon": [
+      [
+        136,
+        51
+      ],
+      [
+        136,
+        71
+      ],
+      [
+        186,
+        71
+      ],
+      [
+        181,
+        66
+      ],
+      [
+        186,
+        65
+      ],
+      [
+        186,
+        50
+      ]
+    ],
+    "confidence": 0.4258,
+    "validity_flag": true,
+    "area_sqpx": 1122.0
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        107,
+        250,
+        13,
+        11
+      ],
+      "confidence": 0.7064996361732483,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        222,
+        42,
+        11,
+        12
+      ],
+      "confidence": 0.6516216397285461,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        120,
+        271,
+        13,
+        11
+      ],
+      "confidence": 0.6489847302436829,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        282,
+        121,
+        19,
+        19
+      ],
+      "confidence": 0.6466298699378967,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        306,
+        141,
+        23,
+        20
+      ],
+      "confidence": 0.6235081553459167,
+      "category": "car",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        201,
+        334,
+        14,
+        12
+      ],
+      "confidence": 0.5725343227386475,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        155,
+        303,
+        16,
+        12
+      ],
+      "confidence": 0.44608286023139954,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        156,
+        217,
+        13,
+        13
+      ],
+      "confidence": 0.4004550278186798,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        311,
+        119,
+        14,
+        10
+      ],
+      "confidence": 0.36269062757492065,
+      "category": "car",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        40,
+        294,
+        14,
+        11
+      ],
+      "confidence": 0.34109869599342346,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        123,
+        294,
+        13,
+        11
+      ],
+      "confidence": 0.3071797490119934,
+      "category": "car",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 11,
+  "sources": [
+    "SAHI: 15"
+  ],
+  "raw_count": 15,
+  "after_nms": 11
+}

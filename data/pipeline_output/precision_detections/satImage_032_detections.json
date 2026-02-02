@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\satImage_032.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 952,
+      "object_class": "pole",
+      "bbox": [
+        184,
+        326,
+        5,
+        14
+      ],
+      "centroid": [
+        186.5,
+        333.0
+      ],
+      "area": 70.0,
+      "confidence": 0.6309807896614075,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 70 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 953,
+      "object_class": "vehicle",
+      "bbox": [
+        205,
+        289,
+        19,
+        30
+      ],
+      "centroid": [
+        214.5,
+        304.0
+      ],
+      "area": 570.0,
+      "confidence": 0.21534894406795502,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.22 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 954,
+      "object_class": "obstacle",
+      "bbox": [
+        0,
+        34,
+        89,
+        321
+      ],
+      "centroid": [
+        44.5,
+        194.5
+      ],
+      "area": 28569.0,
+      "confidence": 0.20814770460128784,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.21 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 955,
+      "object_class": "vehicle",
+      "bbox": [
+        197,
+        273,
+        11,
+        14
+      ],
+      "centroid": [
+        202.5,
+        280.0
+      ],
+      "area": 154.0,
+      "confidence": 0.18602244555950165,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.19 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 6,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

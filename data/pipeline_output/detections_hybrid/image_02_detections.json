@@ -1,0 +1,99 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        208,
+        108,
+        16,
+        27
+      ],
+      "confidence": 0.7574766874313354,
+      "category": "cell phone",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        94,
+        269,
+        14,
+        22
+      ],
+      "confidence": 0.5535221099853516,
+      "category": "cell phone",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        329,
+        412,
+        14,
+        22
+      ],
+      "confidence": 0.5274039506912231,
+      "category": "cell phone",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        130,
+        306,
+        13,
+        22
+      ],
+      "confidence": 0.5027984976768494,
+      "category": "cell phone",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        239,
+        186,
+        17,
+        27
+      ],
+      "confidence": 0.4153639078140259,
+      "category": "cell phone",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        575,
+        48,
+        24,
+        69
+      ],
+      "confidence": 0.3350360691547394,
+      "category": "person",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        408,
+        408,
+        214,
+        205
+      ],
+      "confidence": 0.3167039453983307,
+      "category": "train",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        553,
+        650,
+        17,
+        27
+      ],
+      "confidence": 0.3089599013328552,
+      "category": "cell phone",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 8,
+  "sources": [
+    "SAHI: 11"
+  ],
+  "raw_count": 11,
+  "after_nms": 9
+}

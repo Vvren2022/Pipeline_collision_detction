@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        612,
+        6,
+        106,
+        240
+      ],
+      "confidence": 0.7166887521743774,
+      "category": "clock",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        345,
+        248,
+        12,
+        7
+      ],
+      "confidence": 0.4174554944038391,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        108,
+        22,
+        45,
+        68
+      ],
+      "confidence": 0.3347509205341339,
+      "category": "person",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 4"
+  ],
+  "raw_count": 4,
+  "after_nms": 4
+}

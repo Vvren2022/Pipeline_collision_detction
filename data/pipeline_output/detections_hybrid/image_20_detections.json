@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        808,
+        398,
+        21,
+        31
+      ],
+      "confidence": 0.4051382839679718,
+      "category": "potted plant",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        836,
+        419,
+        31,
+        40
+      ],
+      "confidence": 0.3657471835613251,
+      "category": "refrigerator",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        220,
+        408,
+        28,
+        25
+      ],
+      "confidence": 0.3063657283782959,
+      "category": "traffic light",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 9"
+  ],
+  "raw_count": 9,
+  "after_nms": 8
+}

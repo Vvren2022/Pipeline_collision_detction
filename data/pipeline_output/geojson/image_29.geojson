@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_29.png",
+    "total_objects": 2,
+    "valid_objects": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              333,
+              53
+            ],
+            [
+              333,
+              154
+            ],
+            [
+              362,
+              154
+            ],
+            [
+              335,
+              139
+            ],
+            [
+              339,
+              123
+            ],
+            [
+              383,
+              154
+            ],
+            [
+              383,
+              72
+            ],
+            [
+              373,
+              86
+            ],
+            [
+              355,
+              65
+            ],
+            [
+              383,
+              53
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 400,
+        "object_class": "pole",
+        "confidence": 0.5448254346847534,
+        "validity_score": 0.7543005771624248,
+        "is_valid": true,
+        "area": 5202.0,
+        "centroid": [
+          358.5,
+          104.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              396,
+              83
+            ],
+            [
+              397,
+              114
+            ],
+            [
+              450,
+              114
+            ],
+            [
+              446,
+              84
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 401,
+        "object_class": "pole",
+        "confidence": 0.44356992840766907,
+        "validity_score": 0.7117675940045771,
+        "is_valid": true,
+        "area": 1760.0,
+        "centroid": [
+          423.5,
+          99.0
+        ]
+      }
+    }
+  ]
+}

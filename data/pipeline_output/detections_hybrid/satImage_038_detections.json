@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        291,
+        235,
+        6,
+        15
+      ],
+      "confidence": 0.6193826198577881,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        233,
+        255,
+        8,
+        34
+      ],
+      "confidence": 0.30956244468688965,
+      "category": "knife",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 7"
+  ],
+  "raw_count": 7,
+  "after_nms": 7
+}

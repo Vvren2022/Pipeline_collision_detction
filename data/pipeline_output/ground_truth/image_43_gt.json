@@ -1,0 +1,33 @@
+{
+  "image": "image_43",
+  "width": 822,
+  "height": 557,
+  "annotations": [
+    {
+      "id": 0,
+      "category": "obstacle",
+      "bbox": [
+        0,
+        0,
+        822,
+        557
+      ],
+      "area": 447543.5,
+      "centroid": [
+        411,
+        278
+      ],
+      "confidence": 1.0,
+      "segmentation": [
+        0,
+        0,
+        0,
+        556,
+        813,
+        556,
+        821,
+        0
+      ]
+    }
+  ]
+}

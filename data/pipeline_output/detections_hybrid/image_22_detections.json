@@ -1,0 +1,88 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        248,
+        458,
+        79,
+        101
+      ],
+      "confidence": 0.6068677306175232,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        0,
+        331,
+        87,
+        127
+      ],
+      "confidence": 0.49883174896240234,
+      "category": "refrigerator",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        241,
+        550,
+        79,
+        60
+      ],
+      "confidence": 0.3685378134250641,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        278,
+        491,
+        47,
+        67
+      ],
+      "confidence": 0.3604111969470978,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        327,
+        460,
+        132,
+        133
+      ],
+      "confidence": 0.32624951004981995,
+      "category": "microwave",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        408,
+        83,
+        78,
+        96
+      ],
+      "confidence": 0.3110262453556061,
+      "category": "train",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        631,
+        418,
+        59,
+        21
+      ],
+      "confidence": 0.30003923177719116,
+      "category": "train",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 7,
+  "sources": [
+    "SAHI: 9"
+  ],
+  "raw_count": 9,
+  "after_nms": 8
+}

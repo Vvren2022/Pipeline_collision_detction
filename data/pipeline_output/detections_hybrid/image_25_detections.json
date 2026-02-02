@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        674,
+        294,
+        141,
+        165
+      ],
+      "confidence": 0.38213279843330383,
+      "category": "scissors",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        415,
+        256,
+        43,
+        67
+      ],
+      "confidence": 0.3268345594406128,
+      "category": "person",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 2"
+  ],
+  "raw_count": 2,
+  "after_nms": 2
+}

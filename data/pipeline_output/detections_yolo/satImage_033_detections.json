@@ -1,0 +1,16 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        3,
+        4,
+        396,
+        395
+      ],
+      "confidence": 0.38488468527793884,
+      "category": "refrigerator"
+    }
+  ],
+  "model": "yolo"
+}

@@ -1,0 +1,22 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        30,
+        37,
+        23,
+        50
+      ],
+      "confidence": 0.3411704897880554,
+      "category": "potted plant",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 1,
+  "sources": [
+    "SAHI: 1"
+  ],
+  "raw_count": 1,
+  "after_nms": 1
+}

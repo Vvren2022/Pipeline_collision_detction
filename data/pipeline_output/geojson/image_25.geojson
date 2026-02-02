@@ -1,0 +1,142 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_25.png",
+    "total_objects": 2,
+    "valid_objects": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              415,
+              263
+            ],
+            [
+              416,
+              320
+            ],
+            [
+              446,
+              318
+            ],
+            [
+              434,
+              316
+            ],
+            [
+              446,
+              305
+            ],
+            [
+              430,
+              311
+            ],
+            [
+              437,
+              298
+            ],
+            [
+              446,
+              303
+            ],
+            [
+              440,
+              279
+            ],
+            [
+              446,
+              265
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 370,
+        "object_class": "obstacle",
+        "confidence": 0.4910052716732025,
+        "validity_score": 0.673338524854252,
+        "is_valid": true,
+        "area": 1856.0,
+        "centroid": [
+          431.0,
+          292.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              815,
+              320
+            ],
+            [
+              755,
+              292
+            ],
+            [
+              685,
+              446
+            ],
+            [
+              726,
+              386
+            ],
+            [
+              719,
+              446
+            ],
+            [
+              752,
+              397
+            ],
+            [
+              753,
+              446
+            ],
+            [
+              774,
+              417
+            ],
+            [
+              763,
+              446
+            ],
+            [
+              813,
+              439
+            ],
+            [
+              803,
+              342
+            ],
+            [
+              743,
+              390
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 371,
+        "object_class": "obstacle",
+        "confidence": 0.3545381724834442,
+        "validity_score": 0.6353506180959362,
+        "is_valid": true,
+        "area": 20925.0,
+        "centroid": [
+          748.5,
+          369.5
+        ]
+      }
+    }
+  ]
+}

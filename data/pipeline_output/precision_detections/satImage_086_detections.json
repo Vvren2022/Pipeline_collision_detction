@@ -1,0 +1,199 @@
+{
+  "image": "data\\images\\satImage_086.png",
+  "valid_objects": [
+    {
+      "object_id": 1508,
+      "object_class": "obstacle",
+      "bbox": [
+        23,
+        194,
+        82,
+        23
+      ],
+      "centroid": [
+        64.0,
+        205.5
+      ],
+      "area": 1886.0,
+      "confidence": 0.4520290493965149,
+      "validity_score": 0.6951495988526826,
+      "is_valid": true,
+      "rejection_reason": null,
+      "geometry_type": "polygon",
+      "polygon": [
+        [
+          23,
+          194
+        ],
+        [
+          25,
+          216
+        ],
+        [
+          104,
+          216
+        ],
+        [
+          104,
+          194
+        ]
+      ]
+    }
+  ],
+  "rejected_objects": [
+    {
+      "object_id": 1509,
+      "object_class": "obstacle",
+      "bbox": [
+        20,
+        155,
+        78,
+        20
+      ],
+      "centroid": [
+        59.0,
+        165.0
+      ],
+      "area": 1560.0,
+      "confidence": 0.2721206247806549,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.27 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1510,
+      "object_class": "obstacle",
+      "bbox": [
+        192,
+        192,
+        46,
+        192
+      ],
+      "centroid": [
+        215.0,
+        288.0
+      ],
+      "area": 8832.0,
+      "confidence": 0.20630145072937012,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.21 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1511,
+      "object_class": "obstacle",
+      "bbox": [
+        384,
+        62,
+        15,
+        42
+      ],
+      "centroid": [
+        391.5,
+        83.0
+      ],
+      "area": 630.0,
+      "confidence": 0.18417875468730927,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.18 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1512,
+      "object_class": "obstacle",
+      "bbox": [
+        152,
+        129,
+        70,
+        20
+      ],
+      "centroid": [
+        187.0,
+        139.0
+      ],
+      "area": 1400.0,
+      "confidence": 0.184136763215065,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.18 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1513,
+      "object_class": "vehicle",
+      "bbox": [
+        192,
+        172,
+        44,
+        83
+      ],
+      "centroid": [
+        214.0,
+        213.5
+      ],
+      "area": 3652.0,
+      "confidence": 0.16575664281845093,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.17 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1514,
+      "object_class": "obstacle",
+      "bbox": [
+        144,
+        46,
+        85,
+        33
+      ],
+      "centroid": [
+        186.5,
+        62.5
+      ],
+      "area": 2805.0,
+      "confidence": 0.1625465601682663,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1515,
+      "object_class": "obstacle",
+      "bbox": [
+        141,
+        24,
+        81,
+        26
+      ],
+      "centroid": [
+        181.5,
+        37.0
+      ],
+      "area": 2106.0,
+      "confidence": 0.15073081851005554,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.15 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 8,
+    "after_nms": 8,
+    "valid_count": 1,
+    "rejected_count": 7,
+    "precision_rate": 0.125
+  }
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "object_id": 747,
+    "object_class": "obstacle",
+    "centroid": [
+      243.0,
+      84.5
+    ],
+    "bbox": [
+      235,
+      76,
+      16,
+      17
+    ],
+    "polygon": [
+      [
+        236,
+        76
+      ],
+      [
+        235,
+        92
+      ],
+      [
+        250,
+        92
+      ],
+      [
+        250,
+        76
+      ]
+    ],
+    "confidence": 0.5951,
+    "validity_flag": true,
+    "area_sqpx": 272.0
+  },
+  {
+    "object_id": 748,
+    "object_class": "obstacle",
+    "centroid": [
+      156.0,
+      83.5
+    ],
+    "bbox": [
+      139,
+      66,
+      34,
+      35
+    ],
+    "polygon": [
+      [
+        147,
+        66
+      ],
+      [
+        139,
+        76
+      ],
+      [
+        146,
+        99
+      ],
+      [
+        172,
+        99
+      ],
+      [
+        172,
+        77
+      ],
+      [
+        169,
+        76
+      ],
+      [
+        172,
+        66
+      ]
+    ],
+    "confidence": 0.4763,
+    "validity_flag": true,
+    "area_sqpx": 1190.0
+  }
+]

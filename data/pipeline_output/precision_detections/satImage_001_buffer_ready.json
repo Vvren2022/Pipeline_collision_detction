@@ -1,0 +1,41 @@
+[
+  {
+    "object_id": 638,
+    "object_class": "obstacle",
+    "centroid": [
+      43.0,
+      252.0
+    ],
+    "bbox": [
+      21,
+      234,
+      44,
+      36
+    ],
+    "polygon": [
+      [
+        21,
+        234
+      ],
+      [
+        21,
+        240
+      ],
+      [
+        61,
+        237
+      ],
+      [
+        64,
+        265
+      ],
+      [
+        64,
+        234
+      ]
+    ],
+    "confidence": 0.4557,
+    "validity_flag": true,
+    "area_sqpx": 1584.0
+  }
+]

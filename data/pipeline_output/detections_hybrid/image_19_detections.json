@@ -1,0 +1,99 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        762,
+        536,
+        21,
+        30
+      ],
+      "confidence": 0.48102545738220215,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        745,
+        562,
+        25,
+        35
+      ],
+      "confidence": 0.4664490222930908,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        782,
+        587,
+        33,
+        39
+      ],
+      "confidence": 0.4202949106693268,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        653,
+        450,
+        10,
+        26
+      ],
+      "confidence": 0.39357441663742065,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        393,
+        436,
+        8,
+        23
+      ],
+      "confidence": 0.34932997822761536,
+      "category": "bottle",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        818,
+        380,
+        49,
+        79
+      ],
+      "confidence": 0.32416096329689026,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        501,
+        263,
+        8,
+        21
+      ],
+      "confidence": 0.31314125657081604,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        436,
+        165,
+        22,
+        45
+      ],
+      "confidence": 0.3101479113101959,
+      "category": "potted plant",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 8,
+  "sources": [
+    "SAHI: 8"
+  ],
+  "raw_count": 8,
+  "after_nms": 8
+}

@@ -1,0 +1,110 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        184,
+        163,
+        52,
+        25
+      ],
+      "confidence": 0.48966386914253235,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        204,
+        310,
+        33,
+        27
+      ],
+      "confidence": 0.48527806997299194,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        192,
+        286,
+        47,
+        24
+      ],
+      "confidence": 0.3801364600658417,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        317,
+        136,
+        45,
+        23
+      ],
+      "confidence": 0.37631866335868835,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        204,
+        336,
+        37,
+        24
+      ],
+      "confidence": 0.36170926690101624,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        199,
+        89,
+        34,
+        22
+      ],
+      "confidence": 0.35964760184288025,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        317,
+        88,
+        35,
+        23
+      ],
+      "confidence": 0.33308282494544983,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        204,
+        162,
+        49,
+        93
+      ],
+      "confidence": 0.30783846974372864,
+      "category": "truck",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        319,
+        161,
+        37,
+        25
+      ],
+      "confidence": 0.3027172386646271,
+      "category": "suitcase",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 9,
+  "sources": [
+    "SAHI: 13"
+  ],
+  "raw_count": 13,
+  "after_nms": 10
+}

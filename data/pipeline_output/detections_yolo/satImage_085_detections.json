@@ -1,0 +1,49 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        51,
+        308,
+        14,
+        8
+      ],
+      "confidence": 0.30710694193840027,
+      "category": "car"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        190,
+        137,
+        81,
+        27
+      ],
+      "confidence": 0.2856737971305847,
+      "category": "suitcase"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        101,
+        306,
+        14,
+        8
+      ],
+      "confidence": 0.26208993792533875,
+      "category": "car"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        68,
+        307,
+        14,
+        8
+      ],
+      "confidence": 0.26097750663757324,
+      "category": "car"
+    }
+  ],
+  "model": "yolo"
+}

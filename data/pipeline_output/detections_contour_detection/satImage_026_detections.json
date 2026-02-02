@@ -1,0 +1,377 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        21,
+        239,
+        62,
+        51
+      ],
+      "area": 2118.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        27,
+        375,
+        40,
+        25
+      ],
+      "area": 650.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        319,
+        367,
+        81,
+        26
+      ],
+      "area": 1259.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        97,
+        350,
+        45,
+        50
+      ],
+      "area": 1097.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        322,
+        326,
+        42,
+        12
+      ],
+      "area": 343.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 5,
+      "bbox": [
+        24,
+        296,
+        33,
+        25
+      ],
+      "area": 538.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 6,
+      "bbox": [
+        57,
+        294,
+        107,
+        45
+      ],
+      "area": 1718.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 7,
+      "bbox": [
+        363,
+        292,
+        37,
+        28
+      ],
+      "area": 469.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 8,
+      "bbox": [
+        23,
+        267,
+        48,
+        22
+      ],
+      "area": 807.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 9,
+      "bbox": [
+        155,
+        236,
+        143,
+        164
+      ],
+      "area": 8283.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 10,
+      "bbox": [
+        24,
+        213,
+        47,
+        21
+      ],
+      "area": 754.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 11,
+      "bbox": [
+        83,
+        212,
+        39,
+        76
+      ],
+      "area": 882.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 12,
+      "bbox": [
+        21,
+        159,
+        47,
+        20
+      ],
+      "area": 759.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 13,
+      "bbox": [
+        259,
+        140,
+        141,
+        127
+      ],
+      "area": 6051.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 14,
+      "bbox": [
+        20,
+        132,
+        47,
+        21
+      ],
+      "area": 756.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 15,
+      "bbox": [
+        84,
+        122,
+        36,
+        85
+      ],
+      "area": 1127.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 16,
+      "bbox": [
+        25,
+        105,
+        57,
+        22
+      ],
+      "area": 1047.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 17,
+      "bbox": [
+        86,
+        99,
+        24,
+        26
+      ],
+      "area": 305.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 18,
+      "bbox": [
+        20,
+        79,
+        45,
+        21
+      ],
+      "area": 742.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 19,
+      "bbox": [
+        17,
+        52,
+        48,
+        21
+      ],
+      "area": 799.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 20,
+      "bbox": [
+        86,
+        37,
+        34,
+        48
+      ],
+      "area": 556.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 21,
+      "bbox": [
+        180,
+        23,
+        91,
+        92
+      ],
+      "area": 2663.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 22,
+      "bbox": [
+        276,
+        0,
+        124,
+        233
+      ],
+      "area": 14615.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 23,
+      "bbox": [
+        189,
+        0,
+        47,
+        17
+      ],
+      "area": 510.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 24,
+      "bbox": [
+        91,
+        0,
+        25,
+        37
+      ],
+      "area": 338.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 25,
+      "bbox": [
+        17,
+        0,
+        62,
+        19
+      ],
+      "area": 911.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 26,
+      "bbox": [
+        97,
+        375,
+        16,
+        25
+      ],
+      "area": 316.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 27,
+      "bbox": [
+        156,
+        369,
+        96,
+        26
+      ],
+      "area": 1715.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 28,
+      "bbox": [
+        166,
+        293,
+        71,
+        21
+      ],
+      "area": 878.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 29,
+      "bbox": [
+        183,
+        238,
+        51,
+        21
+      ],
+      "area": 843.5,
+      "confidence": 0.65,
+      "category": "contour_object"
+    },
+    {
+      "id": 30,
+      "bbox": [
+        181,
+        49,
+        50,
+        22
+      ],
+      "area": 846.0,
+      "confidence": 0.65,
+      "category": "contour_object"
+    }
+  ],
+  "model": "contour_detection"
+}

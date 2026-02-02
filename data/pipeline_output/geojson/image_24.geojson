@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_24.png",
+    "total_objects": 1,
+    "valid_objects": 1
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              111,
+              23
+            ],
+            [
+              111,
+              33
+            ],
+            [
+              120,
+              45
+            ],
+            [
+              130,
+              45
+            ],
+            [
+              130,
+              39
+            ],
+            [
+              127,
+              34
+            ],
+            [
+              130,
+              31
+            ],
+            [
+              120,
+              23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 363,
+        "object_class": "vehicle",
+        "confidence": 0.43176114559173584,
+        "validity_score": 0.6381590036912398,
+        "is_valid": true,
+        "area": 460.0,
+        "centroid": [
+          121.0,
+          34.5
+        ]
+      }
+    }
+  ]
+}

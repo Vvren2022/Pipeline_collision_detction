@@ -1,0 +1,22 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        317,
+        150,
+        13,
+        7
+      ],
+      "confidence": 0.3010116517543793,
+      "category": "car",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 1,
+  "sources": [
+    "SAHI: 1"
+  ],
+  "raw_count": 1,
+  "after_nms": 1
+}

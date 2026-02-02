@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        212,
+        388,
+        55,
+        39
+      ],
+      "confidence": 0.6521535515785217,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        211,
+        417,
+        43,
+        34
+      ],
+      "confidence": 0.5020536184310913,
+      "category": "suitcase",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 6"
+  ],
+  "raw_count": 6,
+  "after_nms": 3
+}

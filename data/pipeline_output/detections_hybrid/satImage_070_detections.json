@@ -1,0 +1,99 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        279,
+        263,
+        58,
+        23
+      ],
+      "confidence": 0.6897717714309692,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        278,
+        284,
+        58,
+        26
+      ],
+      "confidence": 0.5968131422996521,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        91,
+        303,
+        7,
+        15
+      ],
+      "confidence": 0.5520858764648438,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        277,
+        238,
+        58,
+        22
+      ],
+      "confidence": 0.5318085551261902,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        280,
+        307,
+        58,
+        28
+      ],
+      "confidence": 0.5104256272315979,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        266,
+        212,
+        69,
+        21
+      ],
+      "confidence": 0.49070465564727783,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        0,
+        13,
+        46,
+        23
+      ],
+      "confidence": 0.44343116879463196,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        349,
+        362,
+        8,
+        30
+      ],
+      "confidence": 0.3254784345626831,
+      "category": "traffic light",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 8,
+  "sources": [
+    "SAHI: 12"
+  ],
+  "raw_count": 12,
+  "after_nms": 12
+}

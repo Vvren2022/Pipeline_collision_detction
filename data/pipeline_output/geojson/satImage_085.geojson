@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_085.png",
+    "total_objects": 2,
+    "valid_objects": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              332,
+              136
+            ],
+            [
+              332,
+              159
+            ],
+            [
+              395,
+              159
+            ],
+            [
+              385,
+              155
+            ],
+            [
+              395,
+              148
+            ],
+            [
+              341,
+              144
+            ],
+            [
+              395,
+              136
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1494,
+        "object_class": "obstacle",
+        "confidence": 0.4980102479457855,
+        "validity_score": 0.6846199206793284,
+        "is_valid": true,
+        "area": 1536.0,
+        "centroid": [
+          364.0,
+          148.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              192
+            ],
+            [
+              39,
+              202
+            ],
+            [
+              2,
+              211
+            ],
+            [
+              0,
+              288
+            ],
+            [
+              254,
+              286
+            ],
+            [
+              254,
+              193
+            ],
+            [
+              127,
+              192
+            ],
+            [
+              129,
+              254
+            ],
+            [
+              126,
+              198
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1495,
+        "object_class": "obstacle",
+        "confidence": 0.37248340249061584,
+        "validity_score": 0.6309008754471135,
+        "is_valid": true,
+        "area": 24735.0,
+        "centroid": [
+          127.5,
+          240.5
+        ]
+      }
+    }
+  ]
+}

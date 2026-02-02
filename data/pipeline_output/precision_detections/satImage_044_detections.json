@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\satImage_044.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 1049,
+      "object_class": "vehicle",
+      "bbox": [
+        292,
+        54,
+        27,
+        8
+      ],
+      "centroid": [
+        305.5,
+        58.0
+      ],
+      "area": 216.0,
+      "confidence": 0.21612583100795746,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.22 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1050,
+      "object_class": "vehicle",
+      "bbox": [
+        170,
+        314,
+        9,
+        7
+      ],
+      "centroid": [
+        174.5,
+        317.5
+      ],
+      "area": 63.0,
+      "confidence": 0.20545583963394165,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 63 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1051,
+      "object_class": "vehicle",
+      "bbox": [
+        167,
+        332,
+        19,
+        7
+      ],
+      "centroid": [
+        176.5,
+        335.5
+      ],
+      "area": 133.0,
+      "confidence": 0.1869300752878189,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 133 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1052,
+      "object_class": "vehicle",
+      "bbox": [
+        205,
+        353,
+        12,
+        7
+      ],
+      "centroid": [
+        211.0,
+        356.5
+      ],
+      "area": 84.0,
+      "confidence": 0.16657055914402008,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 84 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 5,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

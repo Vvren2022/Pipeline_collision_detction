@@ -1,0 +1,172 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_43.png",
+    "total_objects": 3,
+    "valid_objects": 3
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              340,
+              284
+            ],
+            [
+              335,
+              311
+            ],
+            [
+              368,
+              313
+            ],
+            [
+              370,
+              287
+            ],
+            [
+              365,
+              283
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 561,
+        "object_class": "obstacle",
+        "confidence": 0.5741989016532898,
+        "validity_score": 0.770652715023732,
+        "is_valid": true,
+        "area": 1116.0,
+        "centroid": [
+          353.0,
+          298.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              330,
+              328
+            ],
+            [
+              326,
+              363
+            ],
+            [
+              347,
+              383
+            ],
+            [
+              326,
+              377
+            ],
+            [
+              339,
+              386
+            ],
+            [
+              355,
+              386
+            ],
+            [
+              359,
+              335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 562,
+        "object_class": "obstacle",
+        "confidence": 0.5451487302780151,
+        "validity_score": 0.762428424150041,
+        "is_valid": true,
+        "area": 2948.0,
+        "centroid": [
+          348.0,
+          353.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              195,
+              352
+            ],
+            [
+              196,
+              382
+            ],
+            [
+              201,
+              373
+            ],
+            [
+              205,
+              382
+            ],
+            [
+              212,
+              378
+            ],
+            [
+              225,
+              382
+            ],
+            [
+              217,
+              379
+            ],
+            [
+              213,
+              363
+            ],
+            [
+              209,
+              364
+            ],
+            [
+              212,
+              375
+            ],
+            [
+              199,
+              368
+            ],
+            [
+              199,
+              353
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 563,
+        "object_class": "pole",
+        "confidence": 0.3764707148075104,
+        "validity_score": 0.5712763593174996,
+        "is_valid": true,
+        "area": 3939.0,
+        "centroid": [
+          214.5,
+          332.5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        233,
+        75,
+        22,
+        37
+      ],
+      "confidence": 0.48529818654060364,
+      "category": "traffic light"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        389,
+        637,
+        91,
+        44
+      ],
+      "confidence": 0.3203637897968292,
+      "category": "car"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        589,
+        646,
+        78,
+        35
+      ],
+      "confidence": 0.2808417081832886,
+      "category": "traffic light"
+    }
+  ],
+  "model": "yolo"
+}

@@ -1,0 +1,276 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_073.png",
+    "total_objects": 5,
+    "valid_objects": 5
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              282,
+              121
+            ],
+            [
+              282,
+              133
+            ],
+            [
+              287,
+              137
+            ],
+            [
+              282,
+              139
+            ],
+            [
+              300,
+              139
+            ],
+            [
+              300,
+              125
+            ],
+            [
+              297,
+              124
+            ],
+            [
+              297,
+              121
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1379,
+        "object_class": "vehicle",
+        "confidence": 0.7201964259147644,
+        "validity_score": 0.7343094701961265,
+        "is_valid": true,
+        "area": 361.0,
+        "centroid": [
+          291.5,
+          130.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              307,
+              144
+            ],
+            [
+              306,
+              160
+            ],
+            [
+              328,
+              160
+            ],
+            [
+              328,
+              153
+            ],
+            [
+              318,
+              143
+            ],
+            [
+              310,
+              141
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1381,
+        "object_class": "vehicle",
+        "confidence": 0.6759691834449768,
+        "validity_score": 0.7519597257797375,
+        "is_valid": true,
+        "area": 460.0,
+        "centroid": [
+          317.5,
+          151.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              154,
+              303
+            ],
+            [
+              156,
+              312
+            ],
+            [
+              158,
+              312
+            ],
+            [
+              159,
+              314
+            ],
+            [
+              169,
+              314
+            ],
+            [
+              169,
+              308
+            ],
+            [
+              166,
+              306
+            ],
+            [
+              166,
+              304
+            ],
+            [
+              163,
+              305
+            ],
+            [
+              162,
+              303
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1384,
+        "object_class": "vehicle",
+        "confidence": 0.50736403465271,
+        "validity_score": 0.6407267688762815,
+        "is_valid": true,
+        "area": 192.0,
+        "centroid": [
+          162.0,
+          309.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              201,
+              334
+            ],
+            [
+              201,
+              342
+            ],
+            [
+              204,
+              345
+            ],
+            [
+              214,
+              345
+            ],
+            [
+              213,
+              343
+            ],
+            [
+              214,
+              339
+            ],
+            [
+              207,
+              334
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1385,
+        "object_class": "vehicle",
+        "confidence": 0.46787846088409424,
+        "validity_score": 0.5788297060319594,
+        "is_valid": true,
+        "area": 168.0,
+        "centroid": [
+          208.0,
+          340.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              158,
+              217
+            ],
+            [
+              157,
+              218
+            ],
+            [
+              157,
+              225
+            ],
+            [
+              159,
+              227
+            ],
+            [
+              159,
+              229
+            ],
+            [
+              169,
+              229
+            ],
+            [
+              169,
+              223
+            ],
+            [
+              163,
+              217
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1386,
+        "object_class": "vehicle",
+        "confidence": 0.39230814576148987,
+        "validity_score": 0.5928323492136869,
+        "is_valid": true,
+        "area": 169.0,
+        "centroid": [
+          163.5,
+          223.5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_01.png",
+    "total_objects": 1,
+    "valid_objects": 1
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              234,
+              75
+            ],
+            [
+              233,
+              111
+            ],
+            [
+              245,
+              111
+            ],
+            [
+              235,
+              103
+            ],
+            [
+              250,
+              100
+            ],
+            [
+              249,
+              96
+            ],
+            [
+              242,
+              97
+            ],
+            [
+              243,
+              86
+            ],
+            [
+              239,
+              85
+            ],
+            [
+              244,
+              75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 1,
+        "object_class": "pole",
+        "confidence": 0.48529818654060364,
+        "validity_score": 0.68269070318767,
+        "is_valid": true,
+        "area": 814.0,
+        "centroid": [
+          244.0,
+          93.5
+        ]
+      }
+    }
+  ]
+}

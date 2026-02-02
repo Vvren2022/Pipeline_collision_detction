@@ -1,0 +1,164 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_020.png",
+    "total_objects": 3,
+    "valid_objects": 3
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              180,
+              279
+            ],
+            [
+              182,
+              295
+            ],
+            [
+              228,
+              296
+            ],
+            [
+              219,
+              291
+            ],
+            [
+              220,
+              280
+            ],
+            [
+              236,
+              280
+            ],
+            [
+              238,
+              286
+            ],
+            [
+              238,
+              277
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 796,
+        "object_class": "obstacle",
+        "confidence": 0.5789120197296143,
+        "validity_score": 0.7451114456358805,
+        "is_valid": true,
+        "area": 1180.0,
+        "centroid": [
+          209.5,
+          287.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              336,
+              204
+            ],
+            [
+              336,
+              226
+            ],
+            [
+              394,
+              226
+            ],
+            [
+              394,
+              204
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 797,
+        "object_class": "obstacle",
+        "confidence": 0.5535541772842407,
+        "validity_score": 0.7697120372637641,
+        "is_valid": true,
+        "area": 1357.0,
+        "centroid": [
+          365.5,
+          215.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              183,
+              254
+            ],
+            [
+              183,
+              274
+            ],
+            [
+              189,
+              255
+            ],
+            [
+              228,
+              255
+            ],
+            [
+              230,
+              263
+            ],
+            [
+              203,
+              263
+            ],
+            [
+              228,
+              273
+            ],
+            [
+              200,
+              274
+            ],
+            [
+              232,
+              274
+            ],
+            [
+              232,
+              254
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 798,
+        "object_class": "obstacle",
+        "confidence": 0.45637476444244385,
+        "validity_score": 0.7455583803532487,
+        "is_valid": true,
+        "area": 1050.0,
+        "centroid": [
+          208.0,
+          264.5
+        ]
+      }
+    }
+  ]
+}

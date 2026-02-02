@@ -1,0 +1,49 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        372,
+        351,
+        90,
+        82
+      ],
+      "confidence": 0.4598584473133087,
+      "category": "traffic light"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        347,
+        477,
+        22,
+        36
+      ],
+      "confidence": 0.4099355936050415,
+      "category": "traffic light"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        371,
+        351,
+        92,
+        115
+      ],
+      "confidence": 0.3625325560569763,
+      "category": "traffic light"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        612,
+        78,
+        63,
+        32
+      ],
+      "confidence": 0.2728954553604126,
+      "category": "cow"
+    }
+  ],
+  "model": "yolo"
+}

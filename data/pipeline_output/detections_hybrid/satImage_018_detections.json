@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        204,
+        181,
+        197,
+        73
+      ],
+      "confidence": 0.5104012489318848,
+      "category": "train",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        0,
+        179,
+        254,
+        76
+      ],
+      "confidence": 0.3202883303165436,
+      "category": "train",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 2"
+  ],
+  "raw_count": 2,
+  "after_nms": 2
+}

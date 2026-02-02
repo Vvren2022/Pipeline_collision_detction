@@ -1,0 +1,97 @@
+{
+  "image": "data\\images\\satImage_075.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 1403,
+      "object_class": "pole",
+      "bbox": [
+        294,
+        301,
+        7,
+        20
+      ],
+      "centroid": [
+        297.5,
+        311.0
+      ],
+      "area": 140.0,
+      "confidence": 0.2336774617433548,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 140 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1404,
+      "object_class": "obstacle",
+      "bbox": [
+        203,
+        251,
+        50,
+        20
+      ],
+      "centroid": [
+        228.0,
+        261.0
+      ],
+      "area": 1000.0,
+      "confidence": 0.19096247851848602,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.19 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1405,
+      "object_class": "obstacle",
+      "bbox": [
+        89,
+        85,
+        26,
+        9
+      ],
+      "centroid": [
+        102.0,
+        89.5
+      ],
+      "area": 234.0,
+      "confidence": 0.16469955444335938,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1406,
+      "object_class": "obstacle",
+      "bbox": [
+        160,
+        0,
+        100,
+        96
+      ],
+      "centroid": [
+        210.0,
+        48.0
+      ],
+      "area": 9600.0,
+      "confidence": 0.16242779791355133,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 5,
+    "after_nms": 4,
+    "valid_count": 0,
+    "rejected_count": 4,
+    "precision_rate": 0.0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        204,
+        359,
+        64,
+        38
+      ],
+      "confidence": 0.43103736639022827,
+      "category": "refrigerator",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        3,
+        4,
+        396,
+        395
+      ],
+      "confidence": 0.38488468527793884,
+      "category": "refrigerator",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        206,
+        8,
+        193,
+        245
+      ],
+      "confidence": 0.30982622504234314,
+      "category": "refrigerator",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 4"
+  ],
+  "raw_count": 4,
+  "after_nms": 4
+}

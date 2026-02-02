@@ -1,0 +1,33 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        92,
+        337,
+        23,
+        22
+      ],
+      "confidence": 0.3773398697376251,
+      "category": "clock",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        652,
+        446,
+        21,
+        14
+      ],
+      "confidence": 0.3188423812389374,
+      "category": "tv",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 2,
+  "sources": [
+    "SAHI: 2"
+  ],
+  "raw_count": 2,
+  "after_nms": 2
+}

@@ -1,0 +1,38 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        306,
+        141,
+        23,
+        20
+      ],
+      "confidence": 0.6235081553459167,
+      "category": "car"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        282,
+        121,
+        19,
+        19
+      ],
+      "confidence": 0.533474326133728,
+      "category": "car"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        311,
+        119,
+        14,
+        10
+      ],
+      "confidence": 0.36269062757492065,
+      "category": "car"
+    }
+  ],
+  "model": "yolo"
+}

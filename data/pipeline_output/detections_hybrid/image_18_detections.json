@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        818,
+        55,
+        5,
+        13
+      ],
+      "confidence": 0.6498417258262634,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        630,
+        204,
+        91,
+        111
+      ],
+      "confidence": 0.31940340995788574,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        889,
+        384,
+        64,
+        75
+      ],
+      "confidence": 0.3081321120262146,
+      "category": "snowboard",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 7"
+  ],
+  "raw_count": 7,
+  "after_nms": 7
+}

@@ -1,0 +1,16 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        83,
+        273,
+        41,
+        23
+      ],
+      "confidence": 0.34181028604507446,
+      "category": "suitcase"
+    }
+  ],
+  "model": "yolo"
+}

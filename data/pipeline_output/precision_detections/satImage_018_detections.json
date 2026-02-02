@@ -1,0 +1,118 @@
+{
+  "image": "data\\images\\satImage_018.png",
+  "valid_objects": [
+    {
+      "object_id": 786,
+      "object_class": "obstacle",
+      "bbox": [
+        196,
+        175,
+        202,
+        80
+      ],
+      "centroid": [
+        297.0,
+        215.0
+      ],
+      "area": 16160.0,
+      "confidence": 0.5367534756660461,
+      "validity_score": 0.6269167187335718,
+      "is_valid": true,
+      "rejection_reason": null,
+      "geometry_type": "polygon",
+      "polygon": [
+        [
+          196,
+          175
+        ],
+        [
+          199,
+          254
+        ],
+        [
+          296,
+          254
+        ],
+        [
+          296,
+          209
+        ],
+        [
+          316,
+          210
+        ],
+        [
+          317,
+          254
+        ],
+        [
+          378,
+          254
+        ],
+        [
+          377,
+          209
+        ],
+        [
+          397,
+          208
+        ],
+        [
+          397,
+          175
+        ]
+      ]
+    }
+  ],
+  "rejected_objects": [
+    {
+      "object_id": 787,
+      "object_class": "obstacle",
+      "bbox": [
+        0,
+        179,
+        254,
+        76
+      ],
+      "centroid": [
+        127.0,
+        217.0
+      ],
+      "area": 19304.0,
+      "confidence": 0.3202883303165436,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.32 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 788,
+      "object_class": "obstacle",
+      "bbox": [
+        62,
+        127,
+        24,
+        20
+      ],
+      "centroid": [
+        74.0,
+        137.0
+      ],
+      "area": 480.0,
+      "confidence": 0.15517887473106384,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.16 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 3,
+    "after_nms": 3,
+    "valid_count": 1,
+    "rejected_count": 2,
+    "precision_rate": 0.3333333333333333
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        310,
+        519,
+        47,
+        87
+      ],
+      "confidence": 0.48299601674079895,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        638,
+        520,
+        54,
+        40
+      ],
+      "confidence": 0.37229371070861816,
+      "category": "tv",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        497,
+        415,
+        32,
+        30
+      ],
+      "confidence": 0.36434125900268555,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        340,
+        377,
+        52,
+        109
+      ],
+      "confidence": 0.3278926610946655,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        469,
+        343,
+        29,
+        49
+      ],
+      "confidence": 0.3239463269710541,
+      "category": "traffic light",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 5,
+  "sources": [
+    "SAHI: 6"
+  ],
+  "raw_count": 6,
+  "after_nms": 6
+}

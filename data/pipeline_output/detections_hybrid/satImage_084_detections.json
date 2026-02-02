@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        117,
+        133,
+        6,
+        12
+      ],
+      "confidence": 0.41014009714126587,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        117,
+        160,
+        6,
+        12
+      ],
+      "confidence": 0.38397133350372314,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        62,
+        61
+      ],
+      "confidence": 0.36743414402008057,
+      "category": "broccoli",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        107,
+        299,
+        6,
+        14
+      ],
+      "confidence": 0.35133814811706543,
+      "category": "traffic light",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 4"
+  ],
+  "raw_count": 4,
+  "after_nms": 4
+}

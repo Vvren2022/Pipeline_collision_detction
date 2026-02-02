@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        0,
+        370,
+        72,
+        29
+      ],
+      "confidence": 0.46887892484664917,
+      "category": "truck",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        252,
+        265,
+        28,
+        46
+      ],
+      "confidence": 0.39961713552474976,
+      "category": "refrigerator",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        307,
+        249,
+        24,
+        54
+      ],
+      "confidence": 0.3185814917087555,
+      "category": "refrigerator",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 3"
+  ],
+  "raw_count": 3,
+  "after_nms": 3
+}

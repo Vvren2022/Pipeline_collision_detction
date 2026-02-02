@@ -1,0 +1,88 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        612,
+        436,
+        164,
+        82
+      ],
+      "confidence": 0.6828674077987671,
+      "category": "train",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        236,
+        20,
+        66,
+        61
+      ],
+      "confidence": 0.4453042149543762,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        3,
+        5,
+        252,
+        247
+      ],
+      "confidence": 0.43214666843414307,
+      "category": "airplane",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        722,
+        0,
+        55,
+        76
+      ],
+      "confidence": 0.3728710412979126,
+      "category": "potted plant",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        282,
+        245,
+        20,
+        24
+      ],
+      "confidence": 0.36065733432769775,
+      "category": "cell phone",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        204,
+        431,
+        59,
+        86
+      ],
+      "confidence": 0.35517311096191406,
+      "category": "bottle",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        588,
+        177,
+        22,
+        21
+      ],
+      "confidence": 0.31399640440940857,
+      "category": "clock",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 7,
+  "sources": [
+    "SAHI: 9"
+  ],
+  "raw_count": 9,
+  "after_nms": 9
+}

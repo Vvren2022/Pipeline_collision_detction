@@ -1,0 +1,295 @@
+[
+  {
+    "object_id": 847,
+    "object_class": "obstacle",
+    "centroid": [
+      249.5,
+      167.0
+    ],
+    "bbox": [
+      224,
+      155,
+      51,
+      24
+    ],
+    "polygon": [
+      [
+        226,
+        155
+      ],
+      [
+        224,
+        178
+      ],
+      [
+        274,
+        177
+      ],
+      [
+        274,
+        156
+      ]
+    ],
+    "confidence": 0.6306,
+    "validity_flag": true,
+    "area_sqpx": 1224.0
+  },
+  {
+    "object_id": 848,
+    "object_class": "obstacle",
+    "centroid": [
+      250.5,
+      140.0
+    ],
+    "bbox": [
+      227,
+      129,
+      47,
+      22
+    ],
+    "polygon": [
+      [
+        227,
+        131
+      ],
+      [
+        227,
+        150
+      ],
+      [
+        273,
+        150
+      ],
+      [
+        266,
+        146
+      ],
+      [
+        273,
+        144
+      ],
+      [
+        273,
+        130
+      ]
+    ],
+    "confidence": 0.6,
+    "validity_flag": true,
+    "area_sqpx": 1034.0
+  },
+  {
+    "object_id": 850,
+    "object_class": "obstacle",
+    "centroid": [
+      373.5,
+      109.0
+    ],
+    "bbox": [
+      349,
+      93,
+      49,
+      32
+    ],
+    "polygon": [
+      [
+        349,
+        93
+      ],
+      [
+        349,
+        120
+      ],
+      [
+        355,
+        124
+      ],
+      [
+        397,
+        124
+      ],
+      [
+        397,
+        93
+      ]
+    ],
+    "confidence": 0.4584,
+    "validity_flag": true,
+    "area_sqpx": 1568.0
+  },
+  {
+    "object_id": 851,
+    "object_class": "obstacle",
+    "centroid": [
+      105.5,
+      278.5
+    ],
+    "bbox": [
+      78,
+      267,
+      55,
+      23
+    ],
+    "polygon": [
+      [
+        78,
+        267
+      ],
+      [
+        78,
+        289
+      ],
+      [
+        88,
+        279
+      ],
+      [
+        83,
+        270
+      ],
+      [
+        130,
+        271
+      ],
+      [
+        125,
+        286
+      ],
+      [
+        85,
+        289
+      ],
+      [
+        132,
+        289
+      ],
+      [
+        132,
+        267
+      ]
+    ],
+    "confidence": 0.4377,
+    "validity_flag": true,
+    "area_sqpx": 1265.0
+  },
+  {
+    "object_id": 852,
+    "object_class": "obstacle",
+    "centroid": [
+      99.0,
+      196.0
+    ],
+    "bbox": [
+      68,
+      185,
+      62,
+      22
+    ],
+    "polygon": [
+      [
+        129,
+        185
+      ],
+      [
+        70,
+        186
+      ],
+      [
+        68,
+        192
+      ],
+      [
+        74,
+        188
+      ],
+      [
+        75,
+        199
+      ],
+      [
+        69,
+        195
+      ],
+      [
+        68,
+        206
+      ],
+      [
+        129,
+        206
+      ]
+    ],
+    "confidence": 0.4081,
+    "validity_flag": true,
+    "area_sqpx": 1364.0
+  },
+  {
+    "object_id": 853,
+    "object_class": "obstacle",
+    "centroid": [
+      103.5,
+      252.0
+    ],
+    "bbox": [
+      75,
+      240,
+      57,
+      24
+    ],
+    "polygon": [
+      [
+        75,
+        241
+      ],
+      [
+        75,
+        263
+      ],
+      [
+        131,
+        263
+      ],
+      [
+        131,
+        240
+      ]
+    ],
+    "confidence": 0.3934,
+    "validity_flag": true,
+    "area_sqpx": 1368.0
+  },
+  {
+    "object_id": 854,
+    "object_class": "obstacle",
+    "centroid": [
+      101.5,
+      224.0
+    ],
+    "bbox": [
+      72,
+      212,
+      59,
+      24
+    ],
+    "polygon": [
+      [
+        130,
+        212
+      ],
+      [
+        77,
+        213
+      ],
+      [
+        72,
+        235
+      ],
+      [
+        130,
+        235
+      ]
+    ],
+    "confidence": 0.385,
+    "validity_flag": true,
+    "area_sqpx": 1416.0
+  }
+]

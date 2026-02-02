@@ -1,0 +1,16 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        270,
+        39,
+        42,
+        43
+      ],
+      "confidence": 0.26955413818359375,
+      "category": "potted plant"
+    }
+  ],
+  "model": "yolo"
+}

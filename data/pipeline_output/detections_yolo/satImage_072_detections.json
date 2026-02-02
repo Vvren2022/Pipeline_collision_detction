@@ -1,0 +1,27 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        96,
+        332,
+        19,
+        20
+      ],
+      "confidence": 0.4408932626247406,
+      "category": "person"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        237,
+        183,
+        16,
+        17
+      ],
+      "confidence": 0.3353691101074219,
+      "category": "person"
+    }
+  ],
+  "model": "yolo"
+}

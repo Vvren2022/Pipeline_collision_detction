@@ -1,0 +1,60 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        242,
+        35,
+        58,
+        28
+      ],
+      "confidence": 0.5074203014373779,
+      "category": "suitcase"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        217,
+        224,
+        79,
+        31
+      ],
+      "confidence": 0.487527459859848,
+      "category": "suitcase"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        241,
+        191,
+        59,
+        26
+      ],
+      "confidence": 0.4603330194950104,
+      "category": "suitcase"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        244,
+        153,
+        54,
+        33
+      ],
+      "confidence": 0.43059176206588745,
+      "category": "suitcase"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        241,
+        62,
+        56,
+        28
+      ],
+      "confidence": 0.37941354513168335,
+      "category": "suitcase"
+    }
+  ],
+  "model": "yolo"
+}

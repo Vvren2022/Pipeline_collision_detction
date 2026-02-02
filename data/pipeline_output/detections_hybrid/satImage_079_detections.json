@@ -1,0 +1,110 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        142,
+        160,
+        54,
+        31
+      ],
+      "confidence": 0.7166875004768372,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        110,
+        217,
+        91,
+        23
+      ],
+      "confidence": 0.7050515413284302,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        141,
+        141,
+        53,
+        22
+      ],
+      "confidence": 0.6421929001808167,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        266,
+        241,
+        45,
+        23
+      ],
+      "confidence": 0.577125072479248,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        266,
+        265,
+        80,
+        24
+      ],
+      "confidence": 0.5311675667762756,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        139,
+        192,
+        55,
+        25
+      ],
+      "confidence": 0.4932539463043213,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        103,
+        241,
+        88,
+        40
+      ],
+      "confidence": 0.47325053811073303,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        139,
+        119,
+        54,
+        22
+      ],
+      "confidence": 0.3736647665500641,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        34,
+        355,
+        11,
+        6
+      ],
+      "confidence": 0.3150731027126312,
+      "category": "car",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 9,
+  "sources": [
+    "SAHI: 17"
+  ],
+  "raw_count": 17,
+  "after_nms": 11
+}

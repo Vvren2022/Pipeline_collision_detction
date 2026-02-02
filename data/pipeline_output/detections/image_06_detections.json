@@ -1,0 +1,918 @@
+{
+  "detections": [
+    {
+      "id": 77,
+      "bbox": [
+        395,
+        492,
+        32,
+        20
+      ],
+      "area": 185.0,
+      "confidence": 0.5622470367330643,
+      "category": "obstacle"
+    },
+    {
+      "id": 91,
+      "bbox": [
+        247,
+        486,
+        136,
+        26
+      ],
+      "area": 238.5,
+      "confidence": 0.501493767108375,
+      "category": "obstacle"
+    },
+    {
+      "id": 112,
+      "bbox": [
+        44,
+        483,
+        36,
+        29
+      ],
+      "area": 226.0,
+      "confidence": 0.5223556956242007,
+      "category": "obstacle"
+    },
+    {
+      "id": 175,
+      "bbox": [
+        508,
+        472,
+        28,
+        34
+      ],
+      "area": 121.5,
+      "confidence": 0.5108957641588857,
+      "category": "obstacle"
+    },
+    {
+      "id": 186,
+      "bbox": [
+        24,
+        471,
+        34,
+        30
+      ],
+      "area": 476.5,
+      "confidence": 0.6299122161717675,
+      "category": "obstacle"
+    },
+    {
+      "id": 256,
+      "bbox": [
+        73,
+        459,
+        18,
+        21
+      ],
+      "area": 113.5,
+      "confidence": 0.5211429182899426,
+      "category": "obstacle"
+    },
+    {
+      "id": 269,
+      "bbox": [
+        453,
+        456,
+        58,
+        56
+      ],
+      "area": 446.0,
+      "confidence": 0.5038237765261632,
+      "category": "obstacle"
+    },
+    {
+      "id": 304,
+      "bbox": [
+        141,
+        452,
+        50,
+        60
+      ],
+      "area": 1181.0,
+      "confidence": 0.5314186887621702,
+      "category": "obstacle"
+    },
+    {
+      "id": 325,
+      "bbox": [
+        91,
+        447,
+        54,
+        65
+      ],
+      "area": 146.5,
+      "confidence": 0.5010156904487274,
+      "category": "obstacle"
+    },
+    {
+      "id": 340,
+      "bbox": [
+        410,
+        443,
+        65,
+        33
+      ],
+      "area": 114.0,
+      "confidence": 0.5012311210644501,
+      "category": "obstacle"
+    },
+    {
+      "id": 365,
+      "bbox": [
+        279,
+        436,
+        32,
+        10
+      ],
+      "area": 230.0,
+      "confidence": 0.691007217784537,
+      "category": "obstacle"
+    },
+    {
+      "id": 381,
+      "bbox": [
+        248,
+        433,
+        96,
+        49
+      ],
+      "area": 358.5,
+      "confidence": 0.503120827793791,
+      "category": "obstacle"
+    },
+    {
+      "id": 404,
+      "bbox": [
+        519,
+        428,
+        50,
+        54
+      ],
+      "area": 253.5,
+      "confidence": 0.5024397860784497,
+      "category": "obstacle"
+    },
+    {
+      "id": 408,
+      "bbox": [
+        197,
+        428,
+        111,
+        84
+      ],
+      "area": 728.5,
+      "confidence": 0.5029045758604677,
+      "category": "obstacle"
+    },
+    {
+      "id": 591,
+      "bbox": [
+        243,
+        386,
+        308,
+        105
+      ],
+      "area": 2920.5,
+      "confidence": 0.5006435384757271,
+      "category": "obstacle"
+    },
+    {
+      "id": 624,
+      "bbox": [
+        421,
+        379,
+        62,
+        18
+      ],
+      "area": 239.0,
+      "confidence": 0.5222221323618246,
+      "category": "obstacle"
+    },
+    {
+      "id": 696,
+      "bbox": [
+        0,
+        366,
+        50,
+        31
+      ],
+      "area": 332.0,
+      "confidence": 0.5063948968487743,
+      "category": "obstacle"
+    },
+    {
+      "id": 757,
+      "bbox": [
+        518,
+        352,
+        15,
+        21
+      ],
+      "area": 105.0,
+      "confidence": 0.5375422415558385,
+      "category": "obstacle"
+    },
+    {
+      "id": 760,
+      "bbox": [
+        257,
+        352,
+        53,
+        32
+      ],
+      "area": 149.5,
+      "confidence": 0.5037806934829082,
+      "category": "obstacle"
+    },
+    {
+      "id": 841,
+      "bbox": [
+        105,
+        336,
+        46,
+        47
+      ],
+      "area": 236.5,
+      "confidence": 0.5067869585317507,
+      "category": "obstacle"
+    },
+    {
+      "id": 882,
+      "bbox": [
+        486,
+        327,
+        84,
+        71
+      ],
+      "area": 520.0,
+      "confidence": 0.5027827111139245,
+      "category": "obstacle"
+    },
+    {
+      "id": 930,
+      "bbox": [
+        592,
+        315,
+        39,
+        85
+      ],
+      "area": 287.0,
+      "confidence": 0.5035901699238078,
+      "category": "obstacle"
+    },
+    {
+      "id": 945,
+      "bbox": [
+        68,
+        312,
+        29,
+        28
+      ],
+      "area": 167.0,
+      "confidence": 0.5147634817236523,
+      "category": "obstacle"
+    },
+    {
+      "id": 968,
+      "bbox": [
+        132,
+        305,
+        156,
+        160
+      ],
+      "area": 2155.0,
+      "confidence": 0.500866438801119,
+      "category": "obstacle"
+    },
+    {
+      "id": 978,
+      "bbox": [
+        24,
+        303,
+        30,
+        18
+      ],
+      "area": 135.0,
+      "confidence": 0.5229310317789871,
+      "category": "obstacle"
+    },
+    {
+      "id": 986,
+      "bbox": [
+        304,
+        301,
+        148,
+        107
+      ],
+      "area": 1749.5,
+      "confidence": 0.5016110482301046,
+      "category": "obstacle"
+    },
+    {
+      "id": 1029,
+      "bbox": [
+        262,
+        289,
+        62,
+        40
+      ],
+      "area": 244.0,
+      "confidence": 0.5067208771718641,
+      "category": "obstacle"
+    },
+    {
+      "id": 1048,
+      "bbox": [
+        21,
+        285,
+        179,
+        206
+      ],
+      "area": 2666.0,
+      "confidence": 0.5009763148264752,
+      "category": "obstacle"
+    },
+    {
+      "id": 1141,
+      "bbox": [
+        294,
+        263,
+        79,
+        52
+      ],
+      "area": 312.5,
+      "confidence": 0.5014742861850103,
+      "category": "obstacle"
+    },
+    {
+      "id": 1152,
+      "bbox": [
+        0,
+        261,
+        72,
+        71
+      ],
+      "area": 490.5,
+      "confidence": 0.5016277546515455,
+      "category": "obstacle"
+    },
+    {
+      "id": 1200,
+      "bbox": [
+        312,
+        251,
+        46,
+        23
+      ],
+      "area": 125.5,
+      "confidence": 0.5125107241360721,
+      "category": "obstacle"
+    },
+    {
+      "id": 1210,
+      "bbox": [
+        113,
+        249,
+        104,
+        98
+      ],
+      "area": 1685.0,
+      "confidence": 0.5038045839828527,
+      "category": "obstacle"
+    },
+    {
+      "id": 1216,
+      "bbox": [
+        484,
+        248,
+        60,
+        44
+      ],
+      "area": 259.0,
+      "confidence": 0.5037980453273824,
+      "category": "obstacle"
+    },
+    {
+      "id": 1295,
+      "bbox": [
+        567,
+        232,
+        43,
+        26
+      ],
+      "area": 137.5,
+      "confidence": 0.5192014128430663,
+      "category": "obstacle"
+    },
+    {
+      "id": 1297,
+      "bbox": [
+        388,
+        232,
+        17,
+        26
+      ],
+      "area": 121.0,
+      "confidence": 0.5330381424210433,
+      "category": "obstacle"
+    },
+    {
+      "id": 1302,
+      "bbox": [
+        516,
+        231,
+        33,
+        24
+      ],
+      "area": 109.0,
+      "confidence": 0.5168790566563541,
+      "category": "obstacle"
+    },
+    {
+      "id": 1323,
+      "bbox": [
+        118,
+        227,
+        50,
+        47
+      ],
+      "area": 353.0,
+      "confidence": 0.5040934445565094,
+      "category": "obstacle"
+    },
+    {
+      "id": 1360,
+      "bbox": [
+        83,
+        218,
+        30,
+        29
+      ],
+      "area": 150.0,
+      "confidence": 0.5123164843077741,
+      "category": "obstacle"
+    },
+    {
+      "id": 1364,
+      "bbox": [
+        30,
+        217,
+        20,
+        33
+      ],
+      "area": 125.0,
+      "confidence": 0.5116973111191221,
+      "category": "obstacle"
+    },
+    {
+      "id": 1370,
+      "bbox": [
+        400,
+        215,
+        199,
+        135
+      ],
+      "area": 2586.5,
+      "confidence": 0.5011996654809631,
+      "category": "obstacle"
+    },
+    {
+      "id": 1399,
+      "bbox": [
+        4,
+        213,
+        135,
+        167
+      ],
+      "area": 1998.0,
+      "confidence": 0.5020787440572058,
+      "category": "obstacle"
+    },
+    {
+      "id": 1414,
+      "bbox": [
+        169,
+        211,
+        63,
+        51
+      ],
+      "area": 344.5,
+      "confidence": 0.501874754055818,
+      "category": "obstacle"
+    },
+    {
+      "id": 1492,
+      "bbox": [
+        425,
+        194,
+        40,
+        26
+      ],
+      "area": 411.0,
+      "confidence": 0.5296627259604365,
+      "category": "obstacle"
+    },
+    {
+      "id": 1499,
+      "bbox": [
+        60,
+        192,
+        103,
+        64
+      ],
+      "area": 198.5,
+      "confidence": 0.5019578562730441,
+      "category": "obstacle"
+    },
+    {
+      "id": 1500,
+      "bbox": [
+        36,
+        192,
+        21,
+        24
+      ],
+      "area": 109.5,
+      "confidence": 0.5202284154991622,
+      "category": "obstacle"
+    },
+    {
+      "id": 1518,
+      "bbox": [
+        0,
+        187,
+        43,
+        66
+      ],
+      "area": 411.0,
+      "confidence": 0.5034504683379938,
+      "category": "obstacle"
+    },
+    {
+      "id": 1535,
+      "bbox": [
+        251,
+        181,
+        27,
+        37
+      ],
+      "area": 243.0,
+      "confidence": 0.5346239689692929,
+      "category": "obstacle"
+    },
+    {
+      "id": 1545,
+      "bbox": [
+        389,
+        179,
+        36,
+        28
+      ],
+      "area": 138.5,
+      "confidence": 0.5074848560430387,
+      "category": "obstacle"
+    },
+    {
+      "id": 1626,
+      "bbox": [
+        50,
+        161,
+        105,
+        59
+      ],
+      "area": 964.5,
+      "confidence": 0.5023800339187695,
+      "category": "obstacle"
+    },
+    {
+      "id": 1629,
+      "bbox": [
+        436,
+        160,
+        13,
+        21
+      ],
+      "area": 118.0,
+      "confidence": 0.6952758436934027,
+      "category": "obstacle"
+    },
+    {
+      "id": 1636,
+      "bbox": [
+        429,
+        158,
+        113,
+        77
+      ],
+      "area": 947.0,
+      "confidence": 0.5058980398478408,
+      "category": "obstacle"
+    },
+    {
+      "id": 1665,
+      "bbox": [
+        305,
+        150,
+        93,
+        59
+      ],
+      "area": 339.0,
+      "confidence": 0.5010850148803591,
+      "category": "obstacle"
+    },
+    {
+      "id": 1788,
+      "bbox": [
+        0,
+        122,
+        69,
+        47
+      ],
+      "area": 249.5,
+      "confidence": 0.5029432325155259,
+      "category": "obstacle"
+    },
+    {
+      "id": 1871,
+      "bbox": [
+        214,
+        103,
+        200,
+        218
+      ],
+      "area": 2321.5,
+      "confidence": 0.50065722555032,
+      "category": "obstacle"
+    },
+    {
+      "id": 1901,
+      "bbox": [
+        345,
+        97,
+        107,
+        61
+      ],
+      "area": 178.0,
+      "confidence": 0.5009346087052073,
+      "category": "obstacle"
+    },
+    {
+      "id": 2030,
+      "bbox": [
+        487,
+        68,
+        144,
+        214
+      ],
+      "area": 4451.0,
+      "confidence": 0.5007357741816606,
+      "category": "obstacle"
+    },
+    {
+      "id": 2034,
+      "bbox": [
+        307,
+        68,
+        24,
+        40
+      ],
+      "area": 215.0,
+      "confidence": 0.528911688283504,
+      "category": "obstacle"
+    },
+    {
+      "id": 2053,
+      "bbox": [
+        189,
+        63,
+        149,
+        164
+      ],
+      "area": 661.5,
+      "confidence": 0.5007085211577273,
+      "category": "obstacle"
+    },
+    {
+      "id": 2072,
+      "bbox": [
+        158,
+        59,
+        28,
+        76
+      ],
+      "area": 103.5,
+      "confidence": 0.5028848926656093,
+      "category": "obstacle"
+    },
+    {
+      "id": 2095,
+      "bbox": [
+        29,
+        54,
+        129,
+        132
+      ],
+      "area": 2309.0,
+      "confidence": 0.5020013018524802,
+      "category": "obstacle"
+    },
+    {
+      "id": 2120,
+      "bbox": [
+        363,
+        50,
+        42,
+        23
+      ],
+      "area": 141.5,
+      "confidence": 0.5209932208770659,
+      "category": "obstacle"
+    },
+    {
+      "id": 2192,
+      "bbox": [
+        33,
+        37,
+        45,
+        72
+      ],
+      "area": 439.0,
+      "confidence": 0.5039925248659375,
+      "category": "obstacle"
+    },
+    {
+      "id": 2239,
+      "bbox": [
+        565,
+        27,
+        37,
+        41
+      ],
+      "area": 105.0,
+      "confidence": 0.5131992412323593,
+      "category": "obstacle"
+    },
+    {
+      "id": 2240,
+      "bbox": [
+        391,
+        27,
+        101,
+        126
+      ],
+      "area": 819.5,
+      "confidence": 0.501238230275665,
+      "category": "obstacle"
+    },
+    {
+      "id": 2252,
+      "bbox": [
+        54,
+        25,
+        62,
+        47
+      ],
+      "area": 347.0,
+      "confidence": 0.5019837411808693,
+      "category": "obstacle"
+    },
+    {
+      "id": 2259,
+      "bbox": [
+        144,
+        23,
+        146,
+        213
+      ],
+      "area": 926.0,
+      "confidence": 0.5006040783435375,
+      "category": "obstacle"
+    },
+    {
+      "id": 2283,
+      "bbox": [
+        139,
+        19,
+        58,
+        38
+      ],
+      "area": 224.0,
+      "confidence": 0.5074161031069726,
+      "category": "obstacle"
+    },
+    {
+      "id": 2299,
+      "bbox": [
+        104,
+        16,
+        42,
+        26
+      ],
+      "area": 187.5,
+      "confidence": 0.5160921758752514,
+      "category": "obstacle"
+    },
+    {
+      "id": 2315,
+      "bbox": [
+        0,
+        12,
+        43,
+        86
+      ],
+      "area": 370.5,
+      "confidence": 0.5055241749667,
+      "category": "obstacle"
+    },
+    {
+      "id": 2338,
+      "bbox": [
+        67,
+        7,
+        31,
+        25
+      ],
+      "area": 152.5,
+      "confidence": 0.5156409820785336,
+      "category": "obstacle"
+    },
+    {
+      "id": 2381,
+      "bbox": [
+        440,
+        0,
+        150,
+        112
+      ],
+      "area": 1868.5,
+      "confidence": 0.5011164879120327,
+      "category": "obstacle"
+    },
+    {
+      "id": 2383,
+      "bbox": [
+        425,
+        0,
+        80,
+        90
+      ],
+      "area": 296.5,
+      "confidence": 0.5017642875643425,
+      "category": "obstacle"
+    },
+    {
+      "id": 2392,
+      "bbox": [
+        316,
+        0,
+        85,
+        127
+      ],
+      "area": 1105.5,
+      "confidence": 0.5015878694396213,
+      "category": "obstacle"
+    },
+    {
+      "id": 2408,
+      "bbox": [
+        170,
+        0,
+        67,
+        114
+      ],
+      "area": 420.0,
+      "confidence": 0.5012014324694574,
+      "category": "obstacle"
+    },
+    {
+      "id": 2425,
+      "bbox": [
+        1,
+        0,
+        57,
+        139
+      ],
+      "area": 389.5,
+      "confidence": 0.5020800107194803,
+      "category": "obstacle"
+    },
+    {
+      "id": 2426,
+      "bbox": [
+        0,
+        0,
+        45,
+        71
+      ],
+      "area": 560.0,
+      "confidence": 0.5185785751562776,
+      "category": "obstacle"
+    }
+  ],
+  "model": "fallback_cv",
+  "total_detections": 76
+}

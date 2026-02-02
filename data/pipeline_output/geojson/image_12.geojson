@@ -1,0 +1,188 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_12.png",
+    "total_objects": 3,
+    "valid_objects": 3
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              199,
+              389
+            ],
+            [
+              272,
+              518
+            ],
+            [
+              195,
+              423
+            ],
+            [
+              192,
+              495
+            ],
+            [
+              263,
+              551
+            ],
+            [
+              202,
+              500
+            ],
+            [
+              192,
+              577
+            ],
+            [
+              258,
+              574
+            ],
+            [
+              274,
+              510
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 136,
+        "object_class": "obstacle",
+        "confidence": 0.519585371017456,
+        "validity_score": 0.7343621254514587,
+        "is_valid": true,
+        "area": 15687.0,
+        "centroid": [
+          233.5,
+          483.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              568,
+              384
+            ],
+            [
+              594,
+              469
+            ],
+            [
+              638,
+              505
+            ],
+            [
+              638,
+              460
+            ],
+            [
+              602,
+              451
+            ],
+            [
+              619,
+              458
+            ],
+            [
+              638,
+              437
+            ],
+            [
+              635,
+              419
+            ],
+            [
+              613,
+              425
+            ],
+            [
+              638,
+              413
+            ],
+            [
+              638,
+              384
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 137,
+        "object_class": "vehicle",
+        "confidence": 0.39763253927230835,
+        "validity_score": 0.7148717930014998,
+        "is_valid": true,
+        "area": 9159.0,
+        "centroid": [
+          603.5,
+          448.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              581,
+              329
+            ],
+            [
+              581,
+              352
+            ],
+            [
+              606,
+              354
+            ],
+            [
+              581,
+              359
+            ],
+            [
+              597,
+              446
+            ],
+            [
+              705,
+              446
+            ],
+            [
+              658,
+              343
+            ],
+            [
+              678,
+              329
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 138,
+        "object_class": "vehicle",
+        "confidence": 0.36305588483810425,
+        "validity_score": 0.5530897934324001,
+        "is_valid": true,
+        "area": 14750.0,
+        "centroid": [
+          643.5,
+          388.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        160,
+        206,
+        112,
+        162
+      ],
+      "confidence": 0.7440618872642517,
+      "category": "traffic light"
+    }
+  ],
+  "model": "yolo"
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "object_id": 129,
+    "object_class": "obstacle",
+    "centroid": [
+      62.5,
+      128.5
+    ],
+    "bbox": [
+      0,
+      3,
+      125,
+      251
+    ],
+    "polygon": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        252
+      ],
+      [
+        123,
+        253
+      ],
+      [
+        124,
+        3
+      ]
+    ],
+    "confidence": 0.4263,
+    "validity_flag": true,
+    "area_sqpx": 31375.0
+  },
+  {
+    "object_id": 130,
+    "object_class": "pole",
+    "centroid": [
+      233.0,
+      420.0
+    ],
+    "bbox": [
+      211,
+      384,
+      44,
+      72
+    ],
+    "polygon": [
+      [
+        213,
+        384
+      ],
+      [
+        211,
+        455
+      ],
+      [
+        224,
+        455
+      ],
+      [
+        217,
+        446
+      ],
+      [
+        218,
+        394
+      ],
+      [
+        225,
+        384
+      ]
+    ],
+    "confidence": 0.4138,
+    "validity_flag": true,
+    "area_sqpx": 3168.0
+  }
+]

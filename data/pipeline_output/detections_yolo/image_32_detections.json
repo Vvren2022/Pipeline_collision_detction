@@ -1,0 +1,16 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        492,
+        257,
+        131,
+        161
+      ],
+      "confidence": 0.2622597813606262,
+      "category": "broccoli"
+    }
+  ],
+  "model": "yolo"
+}

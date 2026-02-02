@@ -1,0 +1,22 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        67,
+        232,
+        28,
+        23
+      ],
+      "confidence": 0.38845348358154297,
+      "category": "bird",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 1,
+  "sources": [
+    "SAHI: 1"
+  ],
+  "raw_count": 1,
+  "after_nms": 1
+}

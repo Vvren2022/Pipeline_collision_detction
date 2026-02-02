@@ -1,0 +1,22 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        208,
+        60,
+        195,
+        195
+      ],
+      "confidence": 0.762782633304596,
+      "category": "refrigerator",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 1,
+  "sources": [
+    "SAHI: 1"
+  ],
+  "raw_count": 1,
+  "after_nms": 1
+}

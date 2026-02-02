@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\satImage_023.png",
+    "total_objects": 2,
+    "valid_objects": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              46,
+              252
+            ],
+            [
+              46,
+              258
+            ],
+            [
+              50,
+              262
+            ],
+            [
+              59,
+              263
+            ],
+            [
+              60,
+              258
+            ],
+            [
+              55,
+              253
+            ],
+            [
+              51,
+              251
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 830,
+        "object_class": "vehicle",
+        "confidence": 0.596136212348938,
+        "validity_score": 0.6455973420824324,
+        "is_valid": true,
+        "area": 195.0,
+        "centroid": [
+          53.5,
+          257.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106,
+              329
+            ],
+            [
+              106,
+              341
+            ],
+            [
+              108,
+              341
+            ],
+            [
+              109,
+              339
+            ],
+            [
+              110,
+              341
+            ],
+            [
+              118,
+              341
+            ],
+            [
+              116,
+              338
+            ],
+            [
+              118,
+              337
+            ],
+            [
+              118,
+              333
+            ],
+            [
+              113,
+              329
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 832,
+        "object_class": "vehicle",
+        "confidence": 0.47644326090812683,
+        "validity_score": 0.7502324767770439,
+        "is_valid": true,
+        "area": 169.0,
+        "centroid": [
+          112.5,
+          335.5
+        ]
+      }
+    }
+  ]
+}

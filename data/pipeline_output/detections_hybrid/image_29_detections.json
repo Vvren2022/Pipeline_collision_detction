@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        333,
+        53,
+        51,
+        102
+      ],
+      "confidence": 0.5448254346847534,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        396,
+        83,
+        55,
+        32
+      ],
+      "confidence": 0.44356992840766907,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        409,
+        132,
+        32,
+        40
+      ],
+      "confidence": 0.30840471386909485,
+      "category": "traffic light",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        15,
+        446,
+        57,
+        52
+      ],
+      "confidence": 0.3051586151123047,
+      "category": "bear",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 5"
+  ],
+  "raw_count": 5,
+  "after_nms": 5
+}

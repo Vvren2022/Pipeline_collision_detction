@@ -1,0 +1,88 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        124,
+        298,
+        12,
+        11
+      ],
+      "confidence": 0.6354449987411499,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        46,
+        251,
+        15,
+        13
+      ],
+      "confidence": 0.6178888082504272,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        106,
+        329,
+        13,
+        13
+      ],
+      "confidence": 0.5145668387413025,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        91,
+        316,
+        16,
+        15
+      ],
+      "confidence": 0.4933640658855438,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        373,
+        380,
+        26,
+        19
+      ],
+      "confidence": 0.48163124918937683,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        102,
+        26,
+        27,
+        51
+      ],
+      "confidence": 0.318242609500885,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        291,
+        237,
+        15,
+        8
+      ],
+      "confidence": 0.31296306848526,
+      "category": "car",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 7,
+  "sources": [
+    "SAHI: 16"
+  ],
+  "raw_count": 16,
+  "after_nms": 13
+}

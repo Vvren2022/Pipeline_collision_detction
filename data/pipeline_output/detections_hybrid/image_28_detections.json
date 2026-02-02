@@ -1,0 +1,55 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        147,
+        84,
+        29,
+        16
+      ],
+      "confidence": 0.43215039372444153,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        181,
+        547,
+        13,
+        25
+      ],
+      "confidence": 0.36234524846076965,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        474,
+        194,
+        76,
+        61
+      ],
+      "confidence": 0.3481405973434448,
+      "category": "broccoli",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        108,
+        189,
+        51,
+        66
+      ],
+      "confidence": 0.341002494096756,
+      "category": "train",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 4,
+  "sources": [
+    "SAHI: 5"
+  ],
+  "raw_count": 5,
+  "after_nms": 5
+}

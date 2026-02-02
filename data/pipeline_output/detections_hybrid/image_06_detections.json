@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        218,
+        414,
+        14,
+        16
+      ],
+      "confidence": 0.7096539735794067,
+      "category": "clock",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        431,
+        357,
+        21,
+        27
+      ],
+      "confidence": 0.5731391310691833,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        423,
+        95,
+        35,
+        38
+      ],
+      "confidence": 0.35353124141693115,
+      "category": "broccoli",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 7"
+  ],
+  "raw_count": 7,
+  "after_nms": 4
+}

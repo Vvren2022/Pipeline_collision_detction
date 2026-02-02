@@ -1,0 +1,164 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_31.png",
+    "total_objects": 3,
+    "valid_objects": 3
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              315,
+              519
+            ],
+            [
+              310,
+              605
+            ],
+            [
+              330,
+              525
+            ],
+            [
+              355,
+              539
+            ],
+            [
+              347,
+              605
+            ],
+            [
+              356,
+              529
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 423,
+        "object_class": "pole",
+        "confidence": 0.48299601674079895,
+        "validity_score": 0.6652729198207904,
+        "is_valid": true,
+        "area": 4089.0,
+        "centroid": [
+          333.5,
+          562.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              320,
+              576
+            ],
+            [
+              310,
+              577
+            ],
+            [
+              310,
+              582
+            ],
+            [
+              313,
+              582
+            ],
+            [
+              310,
+              604
+            ],
+            [
+              312,
+              604
+            ],
+            [
+              315,
+              584
+            ],
+            [
+              320,
+              583
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 424,
+        "object_class": "obstacle",
+        "confidence": 0.37615275382995605,
+        "validity_score": 0.6004611015319825,
+        "is_valid": true,
+        "area": 1073.0,
+        "centroid": [
+          328.5,
+          590.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              497,
+              417
+            ],
+            [
+              497,
+              444
+            ],
+            [
+              506,
+              444
+            ],
+            [
+              508,
+              440
+            ],
+            [
+              512,
+              441
+            ],
+            [
+              510,
+              444
+            ],
+            [
+              527,
+              443
+            ],
+            [
+              528,
+              415
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 425,
+        "object_class": "pole",
+        "confidence": 0.36434125900268555,
+        "validity_score": 0.5524491020262711,
+        "is_valid": true,
+        "area": 960.0,
+        "centroid": [
+          513.0,
+          430.0
+        ]
+      }
+    }
+  ]
+}

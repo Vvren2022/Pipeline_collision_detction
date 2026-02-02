@@ -1,0 +1,222 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_image": "data\\images\\image_33.png",
+    "total_objects": 4,
+    "valid_objects": 4
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11,
+              211
+            ],
+            [
+              2,
+              245
+            ],
+            [
+              16,
+              257
+            ],
+            [
+              46,
+              255
+            ],
+            [
+              53,
+              234
+            ],
+            [
+              31,
+              256
+            ],
+            [
+              10,
+              243
+            ],
+            [
+              53,
+              230
+            ],
+            [
+              52,
+              217
+            ],
+            [
+              34,
+              206
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 443,
+        "object_class": "obstacle",
+        "confidence": 0.6680965423583984,
+        "validity_score": 0.6935703868767091,
+        "is_valid": true,
+        "area": 2704.0,
+        "centroid": [
+          28.0,
+          232.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              394,
+              384
+            ],
+            [
+              418,
+              420
+            ],
+            [
+              384,
+              414
+            ],
+            [
+              384,
+              541
+            ],
+            [
+              515,
+              542
+            ],
+            [
+              515,
+              384
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 444,
+        "object_class": "obstacle",
+        "confidence": 0.5166736841201782,
+        "validity_score": 0.62526395347822,
+        "is_valid": true,
+        "area": 20988.0,
+        "centroid": [
+          450.0,
+          463.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              768,
+              306
+            ],
+            [
+              768,
+              347
+            ],
+            [
+              796,
+              349
+            ],
+            [
+              795,
+              311
+            ],
+            [
+              786,
+              305
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 445,
+        "object_class": "obstacle",
+        "confidence": 0.44275152683258057,
+        "validity_score": 0.5840730133304348,
+        "is_valid": true,
+        "area": 1305.0,
+        "centroid": [
+          782.5,
+          327.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              362,
+              35
+            ],
+            [
+              362,
+              70
+            ],
+            [
+              371,
+              72
+            ],
+            [
+              362,
+              73
+            ],
+            [
+              362,
+              91
+            ],
+            [
+              434,
+              91
+            ],
+            [
+              429,
+              48
+            ],
+            [
+              399,
+              36
+            ],
+            [
+              422,
+              55
+            ],
+            [
+              391,
+              35
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "object_id": 446,
+        "object_class": "pole",
+        "confidence": 0.39484289288520813,
+        "validity_score": 0.6448902458675064,
+        "is_valid": true,
+        "area": 4161.0,
+        "centroid": [
+          398.5,
+          63.5
+        ]
+      }
+    }
+  ]
+}

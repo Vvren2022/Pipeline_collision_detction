@@ -1,0 +1,49 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        0,
+        61,
+        387,
+        297
+      ],
+      "confidence": 0.4192538857460022,
+      "category": "train"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        277,
+        87,
+        13,
+        7
+      ],
+      "confidence": 0.29115843772888184,
+      "category": "car"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        3,
+        20,
+        16,
+        8
+      ],
+      "confidence": 0.28778770565986633,
+      "category": "car"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        22,
+        20,
+        24,
+        8
+      ],
+      "confidence": 0.25072839856147766,
+      "category": "car"
+    }
+  ],
+  "model": "yolo"
+}

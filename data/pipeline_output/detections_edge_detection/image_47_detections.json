@@ -1,0 +1,89 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        163,
+        473,
+        14,
+        24
+      ],
+      "area": 256.0,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        6,
+        471,
+        24,
+        23
+      ],
+      "area": 317.5,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        169,
+        377,
+        14,
+        27
+      ],
+      "area": 285.5,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        173,
+        345,
+        13,
+        26
+      ],
+      "area": 264.0,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        177,
+        316,
+        11,
+        24
+      ],
+      "area": 222.5,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 5,
+      "bbox": [
+        0,
+        15,
+        14,
+        18
+      ],
+      "area": 172.5,
+      "confidence": 0.6,
+      "category": "edge_object"
+    },
+    {
+      "id": 6,
+      "bbox": [
+        0,
+        0,
+        641,
+        546
+      ],
+      "area": 313534.5,
+      "confidence": 0.6,
+      "category": "edge_object"
+    }
+  ],
+  "model": "edge_detection"
+}

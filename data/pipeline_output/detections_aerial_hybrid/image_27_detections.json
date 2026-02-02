@@ -1,0 +1,1272 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        14,
+        22
+      ],
+      "area": 240.0,
+      "confidence": 0.7472621556370216,
+      "category": "edge_object",
+      "method": "edge_multiscale"
+    },
+    {
+      "bbox": [
+        357,
+        465,
+        37,
+        32
+      ],
+      "area": 367.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        399,
+        462,
+        193,
+        65
+      ],
+      "area": 5156.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        385,
+        406,
+        37,
+        49
+      ],
+      "area": 687.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        425,
+        476,
+        29,
+        29
+      ],
+      "area": 537.5,
+      "confidence": 0.6958680142687277,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        388,
+        263,
+        23,
+        23
+      ],
+      "area": 287.5,
+      "confidence": 0.6815217391304348,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        153,
+        300,
+        14,
+        38
+      ],
+      "area": 269.5,
+      "confidence": 0.6759868421052632,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        395,
+        482,
+        24,
+        43
+      ],
+      "area": 482.5,
+      "confidence": 0.6701308139534884,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        445,
+        410,
+        26,
+        24
+      ],
+      "area": 271.0,
+      "confidence": 0.6651442307692308,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        255,
+        469,
+        24,
+        32
+      ],
+      "area": 312.0,
+      "confidence": 0.6609375,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        254,
+        336,
+        23,
+        26
+      ],
+      "area": 238.0,
+      "confidence": 0.6596989966555183,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        647,
+        353,
+        38,
+        20
+      ],
+      "area": 289.0,
+      "confidence": 0.6570394736842105,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        300,
+        282,
+        34,
+        24
+      ],
+      "area": 287.0,
+      "confidence": 0.6527573529411764,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        312,
+        0,
+        29,
+        54
+      ],
+      "area": 540.5,
+      "confidence": 0.6517720306513409,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        235,
+        39,
+        70,
+        35
+      ],
+      "area": 839.0,
+      "confidence": 0.6513673469387755,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        0,
+        62,
+        15,
+        27
+      ],
+      "area": 230.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        12,
+        49,
+        21,
+        29
+      ],
+      "area": 354.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        7,
+        14
+      ],
+      "area": 61.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        384,
+        0,
+        14,
+        25
+      ],
+      "area": 165.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        576,
+        107,
+        7,
+        18
+      ],
+      "area": 64.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        708,
+        99,
+        9,
+        10
+      ],
+      "area": 54.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        576,
+        0,
+        154,
+        256
+      ],
+      "area": 32027.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        250,
+        437,
+        16,
+        11
+      ],
+      "area": 95.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        414,
+        417,
+        34,
+        31
+      ],
+      "area": 200.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        192,
+        363,
+        11,
+        12
+      ],
+      "area": 78.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        277,
+        192,
+        19,
+        13
+      ],
+      "area": 94.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        522,
+        433,
+        14,
+        15
+      ],
+      "area": 64.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        0,
+        384,
+        256,
+        143
+      ],
+      "area": 31265.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        437,
+        456,
+        11,
+        11
+      ],
+      "area": 51.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        192,
+        384,
+        256,
+        143
+      ],
+      "area": 30610.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        384,
+        384,
+        256,
+        143
+      ],
+      "area": 30710.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        576,
+        507,
+        19,
+        20
+      ],
+      "area": 204.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        576,
+        384,
+        154,
+        135
+      ],
+      "area": 17792.5,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        376,
+        0,
+        31,
+        50
+      ],
+      "area": 515.5,
+      "confidence": 0.6498870967741935,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        14,
+        332,
+        22,
+        30
+      ],
+      "area": 213.5,
+      "confidence": 0.6485227272727272,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        208,
+        491,
+        25,
+        36
+      ],
+      "area": 284.5,
+      "confidence": 0.6474166666666666,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        648,
+        130,
+        39,
+        26
+      ],
+      "area": 319.0,
+      "confidence": 0.647189349112426,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        116,
+        50,
+        26,
+        26
+      ],
+      "area": 211.5,
+      "confidence": 0.6469304733727811,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        459,
+        309,
+        25,
+        51
+      ],
+      "area": 396.0,
+      "confidence": 0.6465882352941176,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        314,
+        200,
+        39,
+        30
+      ],
+      "area": 361.0,
+      "confidence": 0.6462820512820513,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        270,
+        367,
+        38,
+        23
+      ],
+      "area": 262.5,
+      "confidence": 0.6450514874141876,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        42,
+        319,
+        35,
+        22
+      ],
+      "area": 231.0,
+      "confidence": 0.645,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        397,
+        88,
+        25,
+        29
+      ],
+      "area": 217.0,
+      "confidence": 0.644896551724138,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        578,
+        193,
+        27,
+        26
+      ],
+      "area": 209.5,
+      "confidence": 0.6447649572649572,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        26,
+        283,
+        40,
+        27
+      ],
+      "area": 316.0,
+      "confidence": 0.6438888888888888,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        680,
+        361,
+        44,
+        17
+      ],
+      "area": 218.0,
+      "confidence": 0.6437165775401069,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        340,
+        65,
+        31,
+        30
+      ],
+      "area": 269.5,
+      "confidence": 0.6434677419354838,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        592,
+        373,
+        39,
+        41
+      ],
+      "area": 460.0,
+      "confidence": 0.6431519699812382,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        694,
+        183,
+        21,
+        42
+      ],
+      "area": 253.0,
+      "confidence": 0.6430272108843538,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        442,
+        11,
+        43,
+        66
+      ],
+      "area": 813.5,
+      "confidence": 0.6429968287526426,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        545,
+        440,
+        17,
+        45
+      ],
+      "area": 208.0,
+      "confidence": 0.6407843137254902,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        553,
+        199,
+        29,
+        30
+      ],
+      "area": 233.5,
+      "confidence": 0.6402586206896551,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        139,
+        480,
+        26,
+        38
+      ],
+      "area": 263.0,
+      "confidence": 0.6399291497975709,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        581,
+        133,
+        36,
+        42
+      ],
+      "area": 399.0,
+      "confidence": 0.6395833333333333,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        690,
+        314,
+        28,
+        31
+      ],
+      "area": 228.5,
+      "confidence": 0.6394873271889401,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        361,
+        115,
+        42,
+        52
+      ],
+      "area": 574.0,
+      "confidence": 0.6394230769230769,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        415,
+        228,
+        28,
+        45
+      ],
+      "area": 327.0,
+      "confidence": 0.6389285714285714,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        14,
+        356,
+        68,
+        41
+      ],
+      "area": 703.0,
+      "confidence": 0.6378228120516499,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        460,
+        239,
+        32,
+        61
+      ],
+      "area": 480.0,
+      "confidence": 0.6368852459016393,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        255,
+        478,
+        53,
+        43
+      ],
+      "area": 558.0,
+      "confidence": 0.6367266344888108,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        180,
+        327,
+        36,
+        26
+      ],
+      "area": 228.0,
+      "confidence": 0.6365384615384615,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        233,
+        0,
+        27,
+        41
+      ],
+      "area": 269.0,
+      "confidence": 0.6364498644986449,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        140,
+        148,
+        28,
+        40
+      ],
+      "area": 268.5,
+      "confidence": 0.6359598214285714,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        436,
+        179,
+        53,
+        56
+      ],
+      "area": 710.5,
+      "confidence": 0.6359080188679245,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        314,
+        501,
+        36,
+        26
+      ],
+      "area": 224.0,
+      "confidence": 0.6358974358974359,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        626,
+        0,
+        64,
+        42
+      ],
+      "area": 619.0,
+      "confidence": 0.6345424107142856,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        242,
+        403,
+        53,
+        38
+      ],
+      "area": 462.0,
+      "confidence": 0.6344091360476664,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        477,
+        82,
+        59,
+        51
+      ],
+      "area": 677.5,
+      "confidence": 0.6337736789631107,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        160,
+        0,
+        42,
+        83
+      ],
+      "area": 783.0,
+      "confidence": 0.6336919104991394,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        73,
+        16,
+        31,
+        44
+      ],
+      "area": 306.0,
+      "confidence": 0.6336510263929619,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        536,
+        283,
+        49,
+        42
+      ],
+      "area": 458.0,
+      "confidence": 0.6333819241982507,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        639,
+        447,
+        51,
+        35
+      ],
+      "area": 395.0,
+      "confidence": 0.6331932773109243,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        602,
+        166,
+        37,
+        57
+      ],
+      "area": 464.0,
+      "confidence": 0.6330014224751067,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        536,
+        228,
+        63,
+        36
+      ],
+      "area": 489.5,
+      "confidence": 0.6323743386243386,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        554,
+        143,
+        35,
+        35
+      ],
+      "area": 262.5,
+      "confidence": 0.6321428571428571,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        349,
+        337,
+        38,
+        53
+      ],
+      "area": 424.0,
+      "confidence": 0.631578947368421,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        481,
+        307,
+        40,
+        30
+      ],
+      "area": 248.5,
+      "confidence": 0.6310625,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        524,
+        392,
+        50,
+        42
+      ],
+      "area": 426.5,
+      "confidence": 0.6304642857142857,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        11,
+        110,
+        31,
+        57
+      ],
+      "area": 357.5,
+      "confidence": 0.6303480475382003,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        457,
+        463,
+        45,
+        24
+      ],
+      "area": 218.0,
+      "confidence": 0.6302777777777777,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        18,
+        150,
+        31,
+        41
+      ],
+      "area": 255.0,
+      "confidence": 0.6300944138473643,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        162,
+        469,
+        40,
+        36
+      ],
+      "area": 280.5,
+      "confidence": 0.6292187499999999,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        325,
+        248,
+        45,
+        55
+      ],
+      "area": 473.0,
+      "confidence": 0.6286666666666666,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        530,
+        77,
+        48,
+        26
+      ],
+      "area": 238.5,
+      "confidence": 0.6286658653846153,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        344,
+        495,
+        46,
+        32
+      ],
+      "area": 281.0,
+      "confidence": 0.6286345108695652,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        362,
+        227,
+        28,
+        43
+      ],
+      "area": 223.0,
+      "confidence": 0.627782392026578,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        548,
+        93,
+        35,
+        45
+      ],
+      "area": 279.5,
+      "confidence": 0.6266190476190476,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        258,
+        0,
+        46,
+        39
+      ],
+      "area": 311.5,
+      "confidence": 0.6260451505016722,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        286,
+        157,
+        39,
+        51
+      ],
+      "area": 333.5,
+      "confidence": 0.6251508295625943,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        304,
+        365,
+        81,
+        76
+      ],
+      "area": 1023.0,
+      "confidence": 0.6249269005847953,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        78,
+        76,
+        39,
+        39
+      ],
+      "area": 250.0,
+      "confidence": 0.62465483234714,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        85,
+        207,
+        58,
+        79
+      ],
+      "area": 752.0,
+      "confidence": 0.6246180707114797,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        0,
+        399,
+        61,
+        77
+      ],
+      "area": 763.5,
+      "confidence": 0.6243825846284863,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        643,
+        163,
+        40,
+        66
+      ],
+      "area": 422.5,
+      "confidence": 0.6240056818181818,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        484,
+        6,
+        33,
+        50
+      ],
+      "area": 263.0,
+      "confidence": 0.6239090909090909,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        331,
+        122,
+        41,
+        55
+      ],
+      "area": 347.0,
+      "confidence": 0.6230820399113082,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        182,
+        29,
+        47,
+        82
+      ],
+      "area": 562.0,
+      "confidence": 0.6218733783082512,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        241,
+        111,
+        56,
+        126
+      ],
+      "area": 1018.5,
+      "confidence": 0.6216517857142857,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        104,
+        84,
+        61,
+        62
+      ],
+      "area": 542.5,
+      "confidence": 0.6215163934426229,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        70,
+        440,
+        47,
+        48
+      ],
+      "area": 319.5,
+      "confidence": 0.6212433510638298,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        310,
+        76,
+        41,
+        70
+      ],
+      "area": 404.0,
+      "confidence": 0.6211149825783971,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        299,
+        436,
+        72,
+        50
+      ],
+      "area": 500.0,
+      "confidence": 0.6208333333333333,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        193,
+        242,
+        88,
+        106
+      ],
+      "area": 1223.0,
+      "confidence": 0.6196665951972555,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        87,
+        333,
+        184,
+        93
+      ],
+      "area": 2085.0,
+      "confidence": 0.6182766479663394,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        324,
+        278,
+        104,
+        118
+      ],
+      "area": 1070.0,
+      "confidence": 0.6130785528031291,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    }
+  ],
+  "model": "aerial_hybrid",
+  "total_detections": 105,
+  "breakdown": {
+    "edge": 2,
+    "structure": 84,
+    "vegetation": 4,
+    "sliced": 20
+  }
+}

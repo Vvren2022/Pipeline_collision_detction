@@ -1,0 +1,372 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        332,
+        367,
+        38,
+        16
+      ],
+      "area": 352.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        335,
+        293,
+        54,
+        17
+      ],
+      "area": 367.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        268,
+        286,
+        41,
+        26
+      ],
+      "area": 571.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        257,
+        206,
+        71,
+        40
+      ],
+      "area": 1586.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        180,
+        164,
+        62,
+        71
+      ],
+      "area": 1856.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        182,
+        97,
+        43,
+        29
+      ],
+      "area": 581.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        271,
+        78,
+        51,
+        70
+      ],
+      "area": 1642.0,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        261,
+        5,
+        139,
+        39
+      ],
+      "area": 2466.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        83,
+        4,
+        24,
+        29
+      ],
+      "area": 401.5,
+      "confidence": 0.7,
+      "category": "vegetation",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        380,
+        43,
+        17
+      ],
+      "area": 411.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        143,
+        353,
+        27,
+        43
+      ],
+      "area": 587.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        369,
+        351,
+        25,
+        44
+      ],
+      "area": 673.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        144,
+        140,
+        40,
+        56
+      ],
+      "area": 806.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        313,
+        124,
+        50,
+        83
+      ],
+      "area": 1712.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        112,
+        23,
+        53,
+        20
+      ],
+      "area": 785.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        0,
+        0,
+        37,
+        15
+      ],
+      "area": 381.5,
+      "confidence": 0.7,
+      "category": "earth_feature",
+      "method": "color_segmentation"
+    },
+    {
+      "bbox": [
+        267,
+        384,
+        38,
+        16
+      ],
+      "area": 225.5,
+      "confidence": 0.6556332236842105,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        14,
+        242,
+        27,
+        14
+      ],
+      "area": 190.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        0,
+        205,
+        27,
+        51
+      ],
+      "area": 679.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        383,
+        156,
+        16,
+        17
+      ],
+      "area": 124.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        75,
+        289,
+        14,
+        30
+      ],
+      "area": 208.0,
+      "confidence": 0.65,
+      "category": "small_object",
+      "method": "sliced_detection"
+    },
+    {
+      "bbox": [
+        227,
+        106,
+        31,
+        24
+      ],
+      "area": 243.5,
+      "confidence": 0.6490927419354838,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        317,
+        99,
+        28,
+        31
+      ],
+      "area": 228.5,
+      "confidence": 0.6394873271889401,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        141,
+        89,
+        46,
+        57
+      ],
+      "area": 498.0,
+      "confidence": 0.6284897025171624,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        103,
+        371,
+        41,
+        29
+      ],
+      "area": 222.5,
+      "confidence": 0.6280698065601346,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        17,
+        248,
+        22,
+        64
+      ],
+      "area": 246.0,
+      "confidence": 0.6262073863636364,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        171,
+        226,
+        42,
+        56
+      ],
+      "area": 377.0,
+      "confidence": 0.6240433673469388,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        288,
+        305,
+        60,
+        27
+      ],
+      "area": 218.0,
+      "confidence": 0.6201851851851852,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        348,
+        233,
+        44,
+        58
+      ],
+      "area": 283.0,
+      "confidence": 0.6166340125391849,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    },
+    {
+      "bbox": [
+        95,
+        0,
+        65,
+        46
+      ],
+      "area": 325.0,
+      "confidence": 0.6163043478260869,
+      "category": "structure",
+      "method": "adaptive_threshold"
+    }
+  ],
+  "model": "aerial_hybrid",
+  "total_detections": 30,
+  "breakdown": {
+    "edge": 0,
+    "structure": 10,
+    "vegetation": 16,
+    "sliced": 4
+  }
+}

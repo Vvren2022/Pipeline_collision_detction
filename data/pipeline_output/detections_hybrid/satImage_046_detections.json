@@ -1,0 +1,132 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        268,
+        193,
+        89,
+        25
+      ],
+      "confidence": 0.699693500995636,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        272,
+        218,
+        86,
+        25
+      ],
+      "confidence": 0.6232806444168091,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        266,
+        168,
+        87,
+        28
+      ],
+      "confidence": 0.4694209098815918,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        271,
+        318,
+        45,
+        24
+      ],
+      "confidence": 0.4452691078186035,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        269,
+        269,
+        47,
+        25
+      ],
+      "confidence": 0.4167023301124573,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        142,
+        196,
+        43,
+        23
+      ],
+      "confidence": 0.40290072560310364,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        257,
+        243,
+        50,
+        25
+      ],
+      "confidence": 0.3572799861431122,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        146,
+        122,
+        35,
+        25
+      ],
+      "confidence": 0.3338032066822052,
+      "category": "suitcase",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        219,
+        290,
+        5,
+        13
+      ],
+      "confidence": 0.3259202539920807,
+      "category": "traffic light",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        145,
+        173,
+        39,
+        22
+      ],
+      "confidence": 0.3211270868778229,
+      "category": "suitcase",
+      "source": "yolo_full"
+    },
+    {
+      "bbox": [
+        274,
+        344,
+        38,
+        24
+      ],
+      "confidence": 0.32051536440849304,
+      "category": "suitcase",
+      "source": "yolo_full"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 11,
+  "sources": [
+    "SAHI: 16"
+  ],
+  "raw_count": 16,
+  "after_nms": 13
+}

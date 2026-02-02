@@ -1,0 +1,7870 @@
+[
+  {
+    "model": "yolo",
+    "iou_threshold": 0.5,
+    "total_images": 150,
+    "aggregate_metrics": {
+      "TP": 2,
+      "FP": 216,
+      "FN": 303,
+      "TN": 0,
+      "precision": 0.0092,
+      "recall": 0.0066,
+      "f1_score": 0.0076,
+      "accuracy": 0.0038
+    },
+    "per_image_results": [
+      {
+        "image": "image_01",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_02",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_03",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_04",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 4,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_05",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_06",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_07",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_08",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_09",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 11,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_10",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_11",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 42,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_12",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_13",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_14",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_15",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_16",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_17",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_18",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_19",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 8,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_20",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_21",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_22",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_23",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_24",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_25",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_26",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_27",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_28",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_29",
+        "metrics": {
+          "TP": 0,
+          "FP": 5,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_30",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_31",
+        "metrics": {
+          "TP": 0,
+          "FP": 5,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_32",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_33",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_34",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_35",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_36",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_37",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_38",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_39",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_40",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_41",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_42",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_43",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_44",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_45",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 7,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_46",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_47",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_48",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_49",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 15,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_50",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_001",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_002",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_003",
+        "metrics": {
+          "TP": 0,
+          "FP": 6,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_004",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_005",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_006",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_007",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_008",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_009",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_010",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_011",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_012",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_013",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_014",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_015",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_016",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_017",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_018",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_019",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_020",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_021",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_022",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_023",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_024",
+        "metrics": {
+          "TP": 0,
+          "FP": 15,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_025",
+        "metrics": {
+          "TP": 0,
+          "FP": 8,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_026",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_027",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_028",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_029",
+        "metrics": {
+          "TP": 0,
+          "FP": 6,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_030",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_031",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_032",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_033",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "satImage_034",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_035",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_036",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_037",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_038",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_039",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_040",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_041",
+        "metrics": {
+          "TP": 0,
+          "FP": 5,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_042",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_043",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_044",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_045",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_046",
+        "metrics": {
+          "TP": 0,
+          "FP": 9,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_047",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_048",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_049",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_050",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_051",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_052",
+        "metrics": {
+          "TP": 0,
+          "FP": 6,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_053",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_054",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_055",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_056",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_057",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_058",
+        "metrics": {
+          "TP": 1,
+          "FP": 3,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "satImage_059",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_060",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_061",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_062",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_063",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_064",
+        "metrics": {
+          "TP": 0,
+          "FP": 5,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_065",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_066",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_067",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_068",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_069",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_070",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_071",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_072",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_073",
+        "metrics": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_074",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_075",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_076",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_077",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_078",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_079",
+        "metrics": {
+          "TP": 0,
+          "FP": 8,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_080",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_081",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_082",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_083",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_084",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_085",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_086",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_087",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_088",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_089",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_090",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_091",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 12,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_092",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_093",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_094",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_095",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_096",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_097",
+        "metrics": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_098",
+        "metrics": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_099",
+        "metrics": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_100",
+        "metrics": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "model": "classical_cv",
+    "iou_threshold": 0.5,
+    "total_images": 150,
+    "aggregate_metrics": {
+      "TP": 158,
+      "FP": 87,
+      "FN": 147,
+      "TN": 0,
+      "precision": 0.6449,
+      "recall": 0.518,
+      "f1_score": 0.5745,
+      "accuracy": 0.4031
+    },
+    "per_image_results": [
+      {
+        "image": "image_01",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_02",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_03",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_04",
+        "metrics": {
+          "TP": 3,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1_score": 0.75,
+          "accuracy": 0.6
+        }
+      },
+      {
+        "image": "image_05",
+        "metrics": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_06",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_07",
+        "metrics": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.2,
+          "recall": 0.3333,
+          "f1_score": 0.25,
+          "accuracy": 0.1429
+        }
+      },
+      {
+        "image": "image_08",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1_score": 0.3333,
+          "accuracy": 0.2
+        }
+      },
+      {
+        "image": "image_09",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 10,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.0909,
+          "f1_score": 0.1429,
+          "accuracy": 0.0769
+        }
+      },
+      {
+        "image": "image_10",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_11",
+        "metrics": {
+          "TP": 1,
+          "FP": 3,
+          "FN": 41,
+          "TN": 0,
+          "precision": 0.25,
+          "recall": 0.0238,
+          "f1_score": 0.0435,
+          "accuracy": 0.0222
+        }
+      },
+      {
+        "image": "image_12",
+        "metrics": {
+          "TP": 1,
+          "FP": 12,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0769,
+          "recall": 0.5,
+          "f1_score": 0.1333,
+          "accuracy": 0.0714
+        }
+      },
+      {
+        "image": "image_13",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_14",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_15",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_16",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_17",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_18",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "image_19",
+        "metrics": {
+          "TP": 3,
+          "FP": 4,
+          "FN": 5,
+          "TN": 0,
+          "precision": 0.4286,
+          "recall": 0.375,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "image_20",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_21",
+        "metrics": {
+          "TP": 1,
+          "FP": 5,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.1667,
+          "recall": 0.5,
+          "f1_score": 0.25,
+          "accuracy": 0.1429
+        }
+      },
+      {
+        "image": "image_22",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_23",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_24",
+        "metrics": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.2,
+          "recall": 0.3333,
+          "f1_score": 0.25,
+          "accuracy": 0.1429
+        }
+      },
+      {
+        "image": "image_25",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_26",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_27",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_28",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.3333,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "image_29",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_30",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_31",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_32",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_33",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_34",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_35",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_36",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_37",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.3333,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "image_38",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_39",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_40",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.3333,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "image_41",
+        "metrics": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1_score": 0.8,
+          "accuracy": 0.6667
+        }
+      },
+      {
+        "image": "image_42",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_43",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_44",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_45",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.1429,
+          "f1_score": 0.2222,
+          "accuracy": 0.125
+        }
+      },
+      {
+        "image": "image_46",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_47",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_48",
+        "metrics": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1_score": 0.3333,
+          "accuracy": 0.2
+        }
+      },
+      {
+        "image": "image_49",
+        "metrics": {
+          "TP": 2,
+          "FP": 21,
+          "FN": 13,
+          "TN": 0,
+          "precision": 0.087,
+          "recall": 0.1333,
+          "f1_score": 0.1053,
+          "accuracy": 0.0556
+        }
+      },
+      {
+        "image": "image_50",
+        "metrics": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_001",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_002",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_003",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_004",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_005",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_006",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_007",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_008",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_009",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_010",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_011",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_012",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_013",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_014",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_015",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_016",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_017",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_018",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_019",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_020",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_021",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 5,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1_score": 0.2857,
+          "accuracy": 0.1667
+        }
+      },
+      {
+        "image": "satImage_022",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_023",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_024",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_025",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_026",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_027",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_028",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_029",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_030",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_031",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_032",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_033",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 3,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "satImage_034",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_035",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_036",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_037",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_038",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_039",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_040",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_041",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_042",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_043",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_044",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_045",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_046",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_047",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_048",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_049",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_050",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_051",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_052",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_053",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_054",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_055",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_056",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_057",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_058",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_059",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_060",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_061",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_062",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_063",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_064",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_065",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 5,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1_score": 0.2857,
+          "accuracy": 0.1667
+        }
+      },
+      {
+        "image": "satImage_066",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_067",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_068",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_069",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_070",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_071",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_072",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_073",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_074",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_075",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_076",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_077",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_078",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_079",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_080",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_081",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_082",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_083",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_084",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_085",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_086",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_087",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_088",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_089",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_090",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_091",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 11,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.0833,
+          "f1_score": 0.1538,
+          "accuracy": 0.0833
+        }
+      },
+      {
+        "image": "satImage_092",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_093",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_094",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_095",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_096",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_097",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_098",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_099",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_100",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      }
+    ]
+  },
+  {
+    "model": "edge_detection",
+    "iou_threshold": 0.5,
+    "total_images": 150,
+    "aggregate_metrics": {
+      "TP": 168,
+      "FP": 84,
+      "FN": 137,
+      "TN": 0,
+      "precision": 0.6667,
+      "recall": 0.5508,
+      "f1_score": 0.6032,
+      "accuracy": 0.4319
+    },
+    "per_image_results": [
+      {
+        "image": "image_01",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_02",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_03",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_04",
+        "metrics": {
+          "TP": 3,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1_score": 0.8571,
+          "accuracy": 0.75
+        }
+      },
+      {
+        "image": "image_05",
+        "metrics": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_06",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_07",
+        "metrics": {
+          "TP": 2,
+          "FP": 3,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.4,
+          "recall": 0.6667,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_08",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1_score": 0.3333,
+          "accuracy": 0.2
+        }
+      },
+      {
+        "image": "image_09",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 10,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.0909,
+          "f1_score": 0.1429,
+          "accuracy": 0.0769
+        }
+      },
+      {
+        "image": "image_10",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_11",
+        "metrics": {
+          "TP": 3,
+          "FP": 23,
+          "FN": 39,
+          "TN": 0,
+          "precision": 0.1154,
+          "recall": 0.0714,
+          "f1_score": 0.0882,
+          "accuracy": 0.0462
+        }
+      },
+      {
+        "image": "image_12",
+        "metrics": {
+          "TP": 2,
+          "FP": 4,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_13",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_14",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_15",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_16",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_17",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_18",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_19",
+        "metrics": {
+          "TP": 2,
+          "FP": 7,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.2222,
+          "recall": 0.25,
+          "f1_score": 0.2353,
+          "accuracy": 0.1333
+        }
+      },
+      {
+        "image": "image_20",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_21",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_22",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_23",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_24",
+        "metrics": {
+          "TP": 1,
+          "FP": 3,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1_score": 0.2857,
+          "accuracy": 0.1667
+        }
+      },
+      {
+        "image": "image_25",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_26",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_27",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_28",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_29",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_30",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_31",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_32",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "f1_score": 0.4,
+          "accuracy": 0.25
+        }
+      },
+      {
+        "image": "image_33",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_34",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_35",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_36",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_37",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1_score": 0.3333,
+          "accuracy": 0.2
+        }
+      },
+      {
+        "image": "image_38",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_39",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_40",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_41",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "image_42",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_43",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_44",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_45",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 6,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.1429,
+          "f1_score": 0.25,
+          "accuracy": 0.1429
+        }
+      },
+      {
+        "image": "image_46",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "image_47",
+        "metrics": {
+          "TP": 1,
+          "FP": 6,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.1429,
+          "recall": 1.0,
+          "f1_score": 0.25,
+          "accuracy": 0.1429
+        }
+      },
+      {
+        "image": "image_48",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "image_49",
+        "metrics": {
+          "TP": 3,
+          "FP": 12,
+          "FN": 12,
+          "TN": 0,
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1_score": 0.2,
+          "accuracy": 0.1111
+        }
+      },
+      {
+        "image": "image_50",
+        "metrics": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1_score": 0.8,
+          "accuracy": 0.6667
+        }
+      },
+      {
+        "image": "satImage_001",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_002",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_003",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_004",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_005",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_006",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_007",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_008",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_009",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_010",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_011",
+        "metrics": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_012",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_013",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_014",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_015",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_016",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_017",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_018",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_019",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_020",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_021",
+        "metrics": {
+          "TP": 1,
+          "FP": 2,
+          "FN": 5,
+          "TN": 0,
+          "precision": 0.3333,
+          "recall": 0.1667,
+          "f1_score": 0.2222,
+          "accuracy": 0.125
+        }
+      },
+      {
+        "image": "satImage_022",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_023",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_024",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_025",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_026",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_027",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_028",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_029",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_030",
+        "metrics": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1_score": 0.8,
+          "accuracy": 0.6667
+        }
+      },
+      {
+        "image": "satImage_031",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_032",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_033",
+        "metrics": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_034",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_035",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_036",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_037",
+        "metrics": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_038",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_039",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_040",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_041",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_042",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_043",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_044",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_045",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_046",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_047",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_048",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_049",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_050",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_051",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_052",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_053",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_054",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_055",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_056",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_057",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_058",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_059",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_060",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_061",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_062",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_063",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_064",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_065",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 5,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1_score": 0.2857,
+          "accuracy": 0.1667
+        }
+      },
+      {
+        "image": "satImage_066",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_067",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_068",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_069",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_070",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_071",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_072",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_073",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_074",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_075",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_076",
+        "metrics": {
+          "TP": 1,
+          "FP": 1,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_077",
+        "metrics": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1_score": 0.8,
+          "accuracy": 0.6667
+        }
+      },
+      {
+        "image": "satImage_078",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_079",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_080",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_081",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_082",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_083",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_084",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_085",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_086",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_087",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_088",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_089",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_090",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_091",
+        "metrics": {
+          "TP": 2,
+          "FP": 1,
+          "FN": 10,
+          "TN": 0,
+          "precision": 0.6667,
+          "recall": 0.1667,
+          "f1_score": 0.2667,
+          "accuracy": 0.1538
+        }
+      },
+      {
+        "image": "satImage_092",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 2,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "accuracy": 0.3333
+        }
+      },
+      {
+        "image": "satImage_093",
+        "metrics": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_094",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_095",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "image": "satImage_096",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_097",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_098",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_099",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      {
+        "image": "satImage_100",
+        "metrics": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1_score": 0.6667,
+          "accuracy": 0.5
+        }
+      }
+    ]
+  },
+  {
+    "model": "contour_detection",
+    "iou_threshold": 0.5,
+    "total_images": 150,
+    "aggregate_metrics": {
+      "TP": 45,
+      "FP": 4596,
+      "FN": 260,
+      "TN": 0,
+      "precision": 0.0097,
+      "recall": 0.1475,
+      "f1_score": 0.0182,
+      "accuracy": 0.0092
+    },
+    "per_image_results": [
+      {
+        "image": "image_01",
+        "metrics": {
+          "TP": 1,
+          "FP": 61,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0161,
+          "recall": 0.5,
+          "f1_score": 0.0312,
+          "accuracy": 0.0159
+        }
+      },
+      {
+        "image": "image_02",
+        "metrics": {
+          "TP": 0,
+          "FP": 55,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_03",
+        "metrics": {
+          "TP": 0,
+          "FP": 65,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_04",
+        "metrics": {
+          "TP": 0,
+          "FP": 70,
+          "FN": 4,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_05",
+        "metrics": {
+          "TP": 0,
+          "FP": 49,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_06",
+        "metrics": {
+          "TP": 1,
+          "FP": 47,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0208,
+          "recall": 1.0,
+          "f1_score": 0.0408,
+          "accuracy": 0.0208
+        }
+      },
+      {
+        "image": "image_07",
+        "metrics": {
+          "TP": 1,
+          "FP": 35,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0278,
+          "recall": 0.3333,
+          "f1_score": 0.0513,
+          "accuracy": 0.0263
+        }
+      },
+      {
+        "image": "image_08",
+        "metrics": {
+          "TP": 1,
+          "FP": 55,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0179,
+          "recall": 0.3333,
+          "f1_score": 0.0339,
+          "accuracy": 0.0172
+        }
+      },
+      {
+        "image": "image_09",
+        "metrics": {
+          "TP": 0,
+          "FP": 32,
+          "FN": 11,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_10",
+        "metrics": {
+          "TP": 0,
+          "FP": 47,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_11",
+        "metrics": {
+          "TP": 2,
+          "FP": 13,
+          "FN": 40,
+          "TN": 0,
+          "precision": 0.1333,
+          "recall": 0.0476,
+          "f1_score": 0.0702,
+          "accuracy": 0.0364
+        }
+      },
+      {
+        "image": "image_12",
+        "metrics": {
+          "TP": 0,
+          "FP": 42,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_13",
+        "metrics": {
+          "TP": 0,
+          "FP": 65,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_14",
+        "metrics": {
+          "TP": 1,
+          "FP": 63,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0156,
+          "recall": 1.0,
+          "f1_score": 0.0308,
+          "accuracy": 0.0156
+        }
+      },
+      {
+        "image": "image_15",
+        "metrics": {
+          "TP": 1,
+          "FP": 59,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0167,
+          "recall": 1.0,
+          "f1_score": 0.0328,
+          "accuracy": 0.0167
+        }
+      },
+      {
+        "image": "image_16",
+        "metrics": {
+          "TP": 0,
+          "FP": 69,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_17",
+        "metrics": {
+          "TP": 0,
+          "FP": 64,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_18",
+        "metrics": {
+          "TP": 0,
+          "FP": 77,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_19",
+        "metrics": {
+          "TP": 1,
+          "FP": 52,
+          "FN": 7,
+          "TN": 0,
+          "precision": 0.0189,
+          "recall": 0.125,
+          "f1_score": 0.0328,
+          "accuracy": 0.0167
+        }
+      },
+      {
+        "image": "image_20",
+        "metrics": {
+          "TP": 0,
+          "FP": 69,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_21",
+        "metrics": {
+          "TP": 1,
+          "FP": 44,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0222,
+          "recall": 0.5,
+          "f1_score": 0.0426,
+          "accuracy": 0.0217
+        }
+      },
+      {
+        "image": "image_22",
+        "metrics": {
+          "TP": 0,
+          "FP": 45,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_23",
+        "metrics": {
+          "TP": 0,
+          "FP": 43,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_24",
+        "metrics": {
+          "TP": 0,
+          "FP": 38,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_25",
+        "metrics": {
+          "TP": 1,
+          "FP": 35,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0278,
+          "recall": 1.0,
+          "f1_score": 0.0541,
+          "accuracy": 0.0278
+        }
+      },
+      {
+        "image": "image_26",
+        "metrics": {
+          "TP": 0,
+          "FP": 43,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_27",
+        "metrics": {
+          "TP": 1,
+          "FP": 43,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0227,
+          "recall": 1.0,
+          "f1_score": 0.0444,
+          "accuracy": 0.0227
+        }
+      },
+      {
+        "image": "image_28",
+        "metrics": {
+          "TP": 0,
+          "FP": 47,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_29",
+        "metrics": {
+          "TP": 0,
+          "FP": 59,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_30",
+        "metrics": {
+          "TP": 1,
+          "FP": 61,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0161,
+          "recall": 1.0,
+          "f1_score": 0.0317,
+          "accuracy": 0.0161
+        }
+      },
+      {
+        "image": "image_31",
+        "metrics": {
+          "TP": 0,
+          "FP": 60,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_32",
+        "metrics": {
+          "TP": 1,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0385,
+          "recall": 0.5,
+          "f1_score": 0.0714,
+          "accuracy": 0.037
+        }
+      },
+      {
+        "image": "image_33",
+        "metrics": {
+          "TP": 0,
+          "FP": 56,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_34",
+        "metrics": {
+          "TP": 1,
+          "FP": 72,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0137,
+          "recall": 0.5,
+          "f1_score": 0.0267,
+          "accuracy": 0.0135
+        }
+      },
+      {
+        "image": "image_35",
+        "metrics": {
+          "TP": 2,
+          "FP": 36,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0526,
+          "recall": 1.0,
+          "f1_score": 0.1,
+          "accuracy": 0.0526
+        }
+      },
+      {
+        "image": "image_36",
+        "metrics": {
+          "TP": 1,
+          "FP": 76,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.013,
+          "recall": 1.0,
+          "f1_score": 0.0256,
+          "accuracy": 0.013
+        }
+      },
+      {
+        "image": "image_37",
+        "metrics": {
+          "TP": 0,
+          "FP": 62,
+          "FN": 3,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_38",
+        "metrics": {
+          "TP": 0,
+          "FP": 51,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_39",
+        "metrics": {
+          "TP": 1,
+          "FP": 52,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0189,
+          "recall": 0.5,
+          "f1_score": 0.0364,
+          "accuracy": 0.0185
+        }
+      },
+      {
+        "image": "image_40",
+        "metrics": {
+          "TP": 1,
+          "FP": 61,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0161,
+          "recall": 0.3333,
+          "f1_score": 0.0308,
+          "accuracy": 0.0156
+        }
+      },
+      {
+        "image": "image_41",
+        "metrics": {
+          "TP": 0,
+          "FP": 79,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_42",
+        "metrics": {
+          "TP": 0,
+          "FP": 48,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_43",
+        "metrics": {
+          "TP": 1,
+          "FP": 60,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0164,
+          "recall": 1.0,
+          "f1_score": 0.0323,
+          "accuracy": 0.0164
+        }
+      },
+      {
+        "image": "image_44",
+        "metrics": {
+          "TP": 1,
+          "FP": 37,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0263,
+          "recall": 1.0,
+          "f1_score": 0.0513,
+          "accuracy": 0.0263
+        }
+      },
+      {
+        "image": "image_45",
+        "metrics": {
+          "TP": 1,
+          "FP": 44,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.0222,
+          "recall": 0.1429,
+          "f1_score": 0.0385,
+          "accuracy": 0.0196
+        }
+      },
+      {
+        "image": "image_46",
+        "metrics": {
+          "TP": 1,
+          "FP": 46,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0213,
+          "recall": 1.0,
+          "f1_score": 0.0417,
+          "accuracy": 0.0213
+        }
+      },
+      {
+        "image": "image_47",
+        "metrics": {
+          "TP": 1,
+          "FP": 34,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0286,
+          "recall": 1.0,
+          "f1_score": 0.0556,
+          "accuracy": 0.0286
+        }
+      },
+      {
+        "image": "image_48",
+        "metrics": {
+          "TP": 1,
+          "FP": 43,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0227,
+          "recall": 1.0,
+          "f1_score": 0.0444,
+          "accuracy": 0.0227
+        }
+      },
+      {
+        "image": "image_49",
+        "metrics": {
+          "TP": 0,
+          "FP": 12,
+          "FN": 15,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "image_50",
+        "metrics": {
+          "TP": 1,
+          "FP": 26,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.037,
+          "recall": 0.3333,
+          "f1_score": 0.0667,
+          "accuracy": 0.0345
+        }
+      },
+      {
+        "image": "satImage_001",
+        "metrics": {
+          "TP": 0,
+          "FP": 21,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_002",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_003",
+        "metrics": {
+          "TP": 0,
+          "FP": 23,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_004",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_005",
+        "metrics": {
+          "TP": 0,
+          "FP": 12,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_006",
+        "metrics": {
+          "TP": 0,
+          "FP": 20,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_007",
+        "metrics": {
+          "TP": 0,
+          "FP": 14,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_008",
+        "metrics": {
+          "TP": 0,
+          "FP": 17,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_009",
+        "metrics": {
+          "TP": 1,
+          "FP": 18,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0526,
+          "recall": 1.0,
+          "f1_score": 0.1,
+          "accuracy": 0.0526
+        }
+      },
+      {
+        "image": "satImage_010",
+        "metrics": {
+          "TP": 0,
+          "FP": 21,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_011",
+        "metrics": {
+          "TP": 0,
+          "FP": 7,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_012",
+        "metrics": {
+          "TP": 0,
+          "FP": 17,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_013",
+        "metrics": {
+          "TP": 0,
+          "FP": 21,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_014",
+        "metrics": {
+          "TP": 1,
+          "FP": 20,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0476,
+          "recall": 1.0,
+          "f1_score": 0.0909,
+          "accuracy": 0.0476
+        }
+      },
+      {
+        "image": "satImage_015",
+        "metrics": {
+          "TP": 0,
+          "FP": 20,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_016",
+        "metrics": {
+          "TP": 0,
+          "FP": 29,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_017",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_018",
+        "metrics": {
+          "TP": 0,
+          "FP": 33,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_019",
+        "metrics": {
+          "TP": 0,
+          "FP": 24,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_020",
+        "metrics": {
+          "TP": 0,
+          "FP": 27,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_021",
+        "metrics": {
+          "TP": 0,
+          "FP": 5,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_022",
+        "metrics": {
+          "TP": 0,
+          "FP": 21,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_023",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_024",
+        "metrics": {
+          "TP": 0,
+          "FP": 42,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_025",
+        "metrics": {
+          "TP": 0,
+          "FP": 30,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_026",
+        "metrics": {
+          "TP": 1,
+          "FP": 30,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0323,
+          "recall": 0.5,
+          "f1_score": 0.0606,
+          "accuracy": 0.0312
+        }
+      },
+      {
+        "image": "satImage_027",
+        "metrics": {
+          "TP": 1,
+          "FP": 10,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0909,
+          "recall": 0.5,
+          "f1_score": 0.1538,
+          "accuracy": 0.0833
+        }
+      },
+      {
+        "image": "satImage_028",
+        "metrics": {
+          "TP": 0,
+          "FP": 18,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_029",
+        "metrics": {
+          "TP": 0,
+          "FP": 18,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_030",
+        "metrics": {
+          "TP": 0,
+          "FP": 9,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_031",
+        "metrics": {
+          "TP": 1,
+          "FP": 13,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0714,
+          "recall": 0.5,
+          "f1_score": 0.125,
+          "accuracy": 0.0667
+        }
+      },
+      {
+        "image": "satImage_032",
+        "metrics": {
+          "TP": 1,
+          "FP": 7,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.125,
+          "recall": 1.0,
+          "f1_score": 0.2222,
+          "accuracy": 0.125
+        }
+      },
+      {
+        "image": "satImage_033",
+        "metrics": {
+          "TP": 0,
+          "FP": 8,
+          "FN": 4,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_034",
+        "metrics": {
+          "TP": 0,
+          "FP": 31,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_035",
+        "metrics": {
+          "TP": 0,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_036",
+        "metrics": {
+          "TP": 0,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_037",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_038",
+        "metrics": {
+          "TP": 0,
+          "FP": 30,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_039",
+        "metrics": {
+          "TP": 0,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_040",
+        "metrics": {
+          "TP": 0,
+          "FP": 28,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_041",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_042",
+        "metrics": {
+          "TP": 0,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_043",
+        "metrics": {
+          "TP": 1,
+          "FP": 24,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.04,
+          "recall": 0.5,
+          "f1_score": 0.0741,
+          "accuracy": 0.0385
+        }
+      },
+      {
+        "image": "satImage_044",
+        "metrics": {
+          "TP": 0,
+          "FP": 32,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_045",
+        "metrics": {
+          "TP": 0,
+          "FP": 36,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_046",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_047",
+        "metrics": {
+          "TP": 0,
+          "FP": 15,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_048",
+        "metrics": {
+          "TP": 0,
+          "FP": 15,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_049",
+        "metrics": {
+          "TP": 0,
+          "FP": 13,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_050",
+        "metrics": {
+          "TP": 1,
+          "FP": 12,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0769,
+          "recall": 1.0,
+          "f1_score": 0.1429,
+          "accuracy": 0.0769
+        }
+      },
+      {
+        "image": "satImage_051",
+        "metrics": {
+          "TP": 0,
+          "FP": 23,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_052",
+        "metrics": {
+          "TP": 0,
+          "FP": 17,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_053",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_054",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_055",
+        "metrics": {
+          "TP": 0,
+          "FP": 11,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_056",
+        "metrics": {
+          "TP": 0,
+          "FP": 18,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_057",
+        "metrics": {
+          "TP": 0,
+          "FP": 13,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_058",
+        "metrics": {
+          "TP": 0,
+          "FP": 20,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_059",
+        "metrics": {
+          "TP": 0,
+          "FP": 20,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_060",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_061",
+        "metrics": {
+          "TP": 0,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_062",
+        "metrics": {
+          "TP": 0,
+          "FP": 21,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_063",
+        "metrics": {
+          "TP": 0,
+          "FP": 35,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_064",
+        "metrics": {
+          "TP": 1,
+          "FP": 13,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0714,
+          "recall": 0.3333,
+          "f1_score": 0.1176,
+          "accuracy": 0.0625
+        }
+      },
+      {
+        "image": "satImage_065",
+        "metrics": {
+          "TP": 0,
+          "FP": 14,
+          "FN": 6,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_066",
+        "metrics": {
+          "TP": 0,
+          "FP": 23,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_067",
+        "metrics": {
+          "TP": 0,
+          "FP": 15,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_068",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_069",
+        "metrics": {
+          "TP": 0,
+          "FP": 24,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_070",
+        "metrics": {
+          "TP": 0,
+          "FP": 25,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_071",
+        "metrics": {
+          "TP": 0,
+          "FP": 28,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_072",
+        "metrics": {
+          "TP": 1,
+          "FP": 21,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0455,
+          "recall": 1.0,
+          "f1_score": 0.087,
+          "accuracy": 0.0455
+        }
+      },
+      {
+        "image": "satImage_073",
+        "metrics": {
+          "TP": 2,
+          "FP": 7,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.2222,
+          "recall": 1.0,
+          "f1_score": 0.3636,
+          "accuracy": 0.2222
+        }
+      },
+      {
+        "image": "satImage_074",
+        "metrics": {
+          "TP": 0,
+          "FP": 26,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_075",
+        "metrics": {
+          "TP": 0,
+          "FP": 15,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_076",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_077",
+        "metrics": {
+          "TP": 1,
+          "FP": 3,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1_score": 0.2857,
+          "accuracy": 0.1667
+        }
+      },
+      {
+        "image": "satImage_078",
+        "metrics": {
+          "TP": 0,
+          "FP": 9,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_079",
+        "metrics": {
+          "TP": 0,
+          "FP": 28,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_080",
+        "metrics": {
+          "TP": 0,
+          "FP": 21,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_081",
+        "metrics": {
+          "TP": 0,
+          "FP": 28,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_082",
+        "metrics": {
+          "TP": 0,
+          "FP": 19,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_083",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_084",
+        "metrics": {
+          "TP": 0,
+          "FP": 17,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_085",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_086",
+        "metrics": {
+          "TP": 0,
+          "FP": 40,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_087",
+        "metrics": {
+          "TP": 0,
+          "FP": 34,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_088",
+        "metrics": {
+          "TP": 0,
+          "FP": 24,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_089",
+        "metrics": {
+          "TP": 0,
+          "FP": 27,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_090",
+        "metrics": {
+          "TP": 0,
+          "FP": 30,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_091",
+        "metrics": {
+          "TP": 2,
+          "FP": 3,
+          "FN": 10,
+          "TN": 0,
+          "precision": 0.4,
+          "recall": 0.1667,
+          "f1_score": 0.2353,
+          "accuracy": 0.1333
+        }
+      },
+      {
+        "image": "satImage_092",
+        "metrics": {
+          "TP": 1,
+          "FP": 9,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.1,
+          "recall": 0.3333,
+          "f1_score": 0.1538,
+          "accuracy": 0.0833
+        }
+      },
+      {
+        "image": "satImage_093",
+        "metrics": {
+          "TP": 1,
+          "FP": 17,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0556,
+          "recall": 0.5,
+          "f1_score": 0.1,
+          "accuracy": 0.0526
+        }
+      },
+      {
+        "image": "satImage_094",
+        "metrics": {
+          "TP": 0,
+          "FP": 26,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_095",
+        "metrics": {
+          "TP": 0,
+          "FP": 28,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_096",
+        "metrics": {
+          "TP": 1,
+          "FP": 23,
+          "FN": 0,
+          "TN": 0,
+          "precision": 0.0417,
+          "recall": 1.0,
+          "f1_score": 0.08,
+          "accuracy": 0.0417
+        }
+      },
+      {
+        "image": "satImage_097",
+        "metrics": {
+          "TP": 0,
+          "FP": 24,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_098",
+        "metrics": {
+          "TP": 0,
+          "FP": 22,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_099",
+        "metrics": {
+          "TP": 0,
+          "FP": 18,
+          "FN": 1,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "image": "satImage_100",
+        "metrics": {
+          "TP": 0,
+          "FP": 27,
+          "FN": 2,
+          "TN": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "accuracy": 0.0
+        }
+      }
+    ]
+  }
+]

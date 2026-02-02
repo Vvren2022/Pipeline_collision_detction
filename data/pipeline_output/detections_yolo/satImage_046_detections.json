@@ -1,0 +1,104 @@
+{
+  "detections": [
+    {
+      "id": 0,
+      "bbox": [
+        268,
+        193,
+        89,
+        25
+      ],
+      "confidence": 0.699693500995636,
+      "category": "suitcase"
+    },
+    {
+      "id": 1,
+      "bbox": [
+        272,
+        218,
+        86,
+        25
+      ],
+      "confidence": 0.6232806444168091,
+      "category": "suitcase"
+    },
+    {
+      "id": 2,
+      "bbox": [
+        266,
+        168,
+        87,
+        28
+      ],
+      "confidence": 0.4694209098815918,
+      "category": "suitcase"
+    },
+    {
+      "id": 3,
+      "bbox": [
+        271,
+        318,
+        45,
+        24
+      ],
+      "confidence": 0.4452691078186035,
+      "category": "suitcase"
+    },
+    {
+      "id": 4,
+      "bbox": [
+        269,
+        269,
+        47,
+        25
+      ],
+      "confidence": 0.4167023301124573,
+      "category": "suitcase"
+    },
+    {
+      "id": 5,
+      "bbox": [
+        257,
+        243,
+        50,
+        25
+      ],
+      "confidence": 0.3572799861431122,
+      "category": "suitcase"
+    },
+    {
+      "id": 6,
+      "bbox": [
+        142,
+        196,
+        44,
+        24
+      ],
+      "confidence": 0.35636353492736816,
+      "category": "suitcase"
+    },
+    {
+      "id": 7,
+      "bbox": [
+        145,
+        173,
+        39,
+        22
+      ],
+      "confidence": 0.3211270868778229,
+      "category": "suitcase"
+    },
+    {
+      "id": 8,
+      "bbox": [
+        274,
+        344,
+        38,
+        24
+      ],
+      "confidence": 0.32051536440849304,
+      "category": "suitcase"
+    }
+  ],
+  "model": "yolo"
+}

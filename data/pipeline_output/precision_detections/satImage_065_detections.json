@@ -1,0 +1,76 @@
+{
+  "image": "data\\images\\satImage_065.png",
+  "valid_objects": [],
+  "rejected_objects": [
+    {
+      "object_id": 1276,
+      "object_class": "obstacle",
+      "bbox": [
+        192,
+        60,
+        210,
+        195
+      ],
+      "centroid": [
+        297.0,
+        157.5
+      ],
+      "area": 40950.0,
+      "confidence": 0.8176258206367493,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_large: 0.26 > 0.25",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1277,
+      "object_class": "pole",
+      "bbox": [
+        388,
+        263,
+        7,
+        16
+      ],
+      "centroid": [
+        391.5,
+        271.0
+      ],
+      "area": 112.0,
+      "confidence": 0.26766738295555115,
+      "validity_score": 0.0,
+      "is_valid": false,
+      "rejection_reason": "too_small: 112 < 150",
+      "geometry_type": "polygon",
+      "polygon": null
+    },
+    {
+      "object_id": 1278,
+      "object_class": "vehicle",
+      "bbox": [
+        0,
+        316,
+        23,
+        13
+      ],
+      "centroid": [
+        11.5,
+        322.5
+      ],
+      "area": 299.0,
+      "confidence": 0.2672463655471802,
+      "validity_score": 0.2,
+      "is_valid": false,
+      "rejection_reason": "low_confidence: 0.27 < 0.35",
+      "geometry_type": "polygon",
+      "polygon": null
+    }
+  ],
+  "statistics": {
+    "raw_detections": 3,
+    "after_nms": 3,
+    "valid_count": 0,
+    "rejected_count": 3,
+    "precision_rate": 0.0
+  }
+}

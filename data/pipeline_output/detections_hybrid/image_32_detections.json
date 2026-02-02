@@ -1,0 +1,44 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        684,
+        408,
+        35,
+        47
+      ],
+      "confidence": 0.5799033045768738,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        353,
+        14,
+        25,
+        12
+      ],
+      "confidence": 0.4446178078651428,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        660,
+        410,
+        37,
+        45
+      ],
+      "confidence": 0.37009191513061523,
+      "category": "potted plant",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 3,
+  "sources": [
+    "SAHI: 6"
+  ],
+  "raw_count": 6,
+  "after_nms": 5
+}

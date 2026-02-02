@@ -1,0 +1,77 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        612,
+        53,
+        25,
+        28
+      ],
+      "confidence": 0.5956282019615173,
+      "category": "frisbee",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        354,
+        162,
+        12,
+        23
+      ],
+      "confidence": 0.45397281646728516,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        612,
+        423,
+        129,
+        136
+      ],
+      "confidence": 0.4430643916130066,
+      "category": "truck",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        516,
+        563,
+        27,
+        16
+      ],
+      "confidence": 0.4196324050426483,
+      "category": "car",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        455,
+        0,
+        19,
+        32
+      ],
+      "confidence": 0.3654366135597229,
+      "category": "person",
+      "source": "sahi"
+    },
+    {
+      "bbox": [
+        0,
+        408,
+        54,
+        113
+      ],
+      "confidence": 0.3645205497741699,
+      "category": "person",
+      "source": "sahi"
+    }
+  ],
+  "model": "hybrid_yolo_sahi_sam",
+  "total_detections": 6,
+  "sources": [
+    "SAHI: 6"
+  ],
+  "raw_count": 6,
+  "after_nms": 6
+}
